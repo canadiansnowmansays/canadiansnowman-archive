@@ -43,6 +43,10 @@ def thumb(src, w=480, h=300):
     return cdn(src, w, h, crop=True) if src else ""
 
 
+# Visitor counting (GoatCounter: cookieless, dashboard at canadiansnowman.goatcounter.com)
+GOATCOUNTER = '<script data-goatcounter="https://canadiansnowman.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>'
+
+
 def page(rel, title, body, desc="", extra_head="", active=""):
     """Wrap body in the site chrome. rel = path prefix back to site root."""
     nav = [("", "Home"), ("sections/", "Series"), ("ledgers/", "Ledgers"), ("chronological/", "By date"), ("search/", "Search"), ("about/", "About")]
@@ -59,6 +63,7 @@ def page(rel, title, body, desc="", extra_head="", active=""):
 <link rel="stylesheet" href="{rel}assets/site.css">
 <link rel="icon" href="{rel}assets/snowflake.svg" type="image/svg+xml">
 {extra_head}
+{GOATCOUNTER}
 </head>
 <body>
 <header class="masthead">
@@ -138,7 +143,7 @@ def build(out):
         if not l.get("file"):
             continue
         h = open(os.path.join(ldir, l["file"] + ".html"), encoding="utf-8").read()
-        h = re.sub(r"(<body[^>]*>)", lambda m: m.group(1) + bar, h, count=1, flags=re.I)
+        h = re.sub(r"(<body[^>]*>)", lambda m: m.group(1) + bar + GOATCOUNTER, h, count=1, flags=re.I)
         write(f"ledgers/{l['file']}/index.html", h)
 
     # ---------- essay pages ----------
