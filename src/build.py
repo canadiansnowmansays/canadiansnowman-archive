@@ -74,7 +74,7 @@ def page(rel, title, body, desc="", extra_head="", active=""):
 {body}
 </main>
 <footer class="foot">
-  <p>Essays by {AUTHOR}, written in open collaboration with Claude. First published on Substack at <a href="{SUBSTACK}">CanadianSnowmanSays</a> and <a href="https://stephengordon1951.substack.com">Sketches of Elsinore</a>; this archive is an independent backup, rebuilt automatically every day.</p>
+  <p>Essays by {AUTHOR}, written in open collaboration with Claude. First published on Substack at <a href="{SUBSTACK}">CanadianSnowmanSays</a> and <a href="https://stephengordon1951.substack.com">Sketches of Elsinore</a>; this archive is an independent backup, rebuilt automatically every week.</p>
 </footer>
 </body>
 </html>
@@ -318,7 +318,7 @@ window.addEventListener('DOMContentLoaded', () => {
     first_year = fmt_date(posts[0]["date"]).split(" ", 1)[1]
     body = f"""<section class="hero">
 <h1>Every essay. Every series. One snowman.</h1>
-<p class="tally">{len(posts):,} essays in {len(by)} series · updated daily</p>
+<p class="tally">{len(posts):,} essays in {len(by)} series · updated weekly</p>
 <p>The complete writing of {AUTHOR} at CanadianSnowmanSays, since {first_year}: American political accountability, AI governance, geopolitics, history, satire and fiction.</p>
 <p class="aboutlink"><a href="about/">More about this archive →</a></p>
 <form class="homesearch" action="search/" method="get"><input type="search" name="q" placeholder="Search every essay…" aria-label="Search"><button>Search</button></form>
