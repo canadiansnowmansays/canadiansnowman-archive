@@ -1,0 +1,43 @@
+name: Fetch essay photos from Wikimedia Commons
+
+# Downloads the photos listed in images/*/urls.txt (one "filename url" per line)
+# so essays can be pasted into Substack with their images. Runs when a list changes.
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['images/*/urls.txt']
+
+permissions:
+  contents: write
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download missing photos
+        run: |
+          UA="CanadianSnowmanArchive/1.0 (https://canadiansnowmansays.github.io/canadiansnowman-archive/; github-actions)"
+          for list in images/*/urls.txt; do
+            dir=$(dirname "$list")
+            while read -r name url; do
+              [ -z "$name" ] && continue
+              [ -s "$dir/$name" ] && continue
+              for wait in 0 10 30 60; do
+                sleep $wait
+                code=$(curl -sL -A "$UA" -o "$dir/$name" -w '%{http_code}' "$url")
+                [ "$code" = "200" ] && break
+                rm -f "$dir/$name"
+              done
+              echo "$code $name"
+              sleep 2
+            done < "$list"
+          done
+      - name: Commit photos
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add images
+          git diff --cached --quiet || git commit -m "Add essay photos from Wikimedia Commons"
+          git pull --rebase origin main && git push origin HEAD:main
