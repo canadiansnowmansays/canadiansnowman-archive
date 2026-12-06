@@ -10,7 +10,7 @@ or-02-4.jpg https://upload.wikimedia.org/wikipedia/commons/9/9e/Ida_M._Tarbell.j
 or-03-1.jpg https://upload.wikimedia.org/wikipedia/commons/4/44/Administrator_Isaacman_Visits_Blue_Origin_%28NHQ20260529_admin_0001%29.jpg
 or-03-2.jpg https://upload.wikimedia.org/wikipedia/commons/7/7f/The_Washington_Post_Headquarters_%2853844901799%29.jpg
 or-03-3.jpg https://upload.wikimedia.org/wikipedia/commons/9/95/NASA%E2%80%99s_SpaceX_Crew-10_Splashdown_%28NHQ202508090027%29.jpg
-or-03-4.webp https://upload.wikimedia.org/wikipedia/commons/8/83/Blue_Moon_Mk_2_lander_full-size_prototype_May_2026.webp
+or-03-4.jpg https://upload.wikimedia.org/wikipedia/commons/8/83/Blue_Moon_Mk_2_lander_full-size_prototype_May_2026.webp
 or-04-1.jpg https://upload.wikimedia.org/wikipedia/commons/8/81/Mark_Zuckerberg_F8_2019_Keynote_%2832830578717%29_%28cropped_2%29.jpg
 or-04-2.jpg https://upload.wikimedia.org/wikipedia/commons/4/43/Meta_Headquarters_Sign.jpg
 or-04-3.jpg https://upload.wikimedia.org/wikipedia/commons/e/e5/Fires_in_Canada_force_yet_another_evacuation.jpg
