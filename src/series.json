@@ -369,8 +369,21 @@
   "parent": null,
   "order": "oldest",
   "slug": "nation-bullies",
-  "description": "A conversation about Trump and Britain's gunboat diplomacy sparked this one — then the same comparison turned up, independently, in the New York Times' own reporting on his UN speech the same week. This series asks whether that comparison holds up under scrutiny, and how far back it actually goes. A five-point test — overwhelming power, coercion before negotiation, extraction dressed as a higher cause, punishment for resistance — sorts genuine bullying from ordinary great-power self-interest (the Marshall Plan, tested against the same five points, doesn't qualify; Ireland's famine exports do). The history runs from Rome's tribute system through five full chapters on Britain's empire — Ireland, the Opium Wars, the Raj, the Boer War, Suez — into Germany's catastrophic overreach, Soviet client-state discipline, and two distinct eras of American conduct, before closing on Trump's second term and the same question in miniature: is anything here actually new, or just faster?",
+  "description": "Every empire likes to believe its own bullying was different: necessary, civilising, a burden reluctantly carried. Nation Bullies tests that belief against the historical record. Across fifteen essays, the series holds the great powers to a single five-point test (overwhelming asymmetry, coercion as first resort, extraction, self-justifying rhetoric and punishment of resistance), from Rome's subjugation of its neighbours to Britain's long run of gunboat diplomacy (Ireland, the Opium Wars, the Raj, the Boer War, Suez), through the Scramble for Africa, Wilhelmine and Nazi Germany, the Soviet Union, and three eras of American power: Roosevelt's Big Stick, the Cold War coups and the invasion of Iraq. It closes with Trump's second term, scored on exactly the same terms, and a final essay tallying the results side by side, with an interactive scorecard of every case. The question isn't whether America is a bully nation. It's whether it's an unusually honest one about it.",
   "image": "https://substack-post-media.s3.amazonaws.com/public/images/6bd95ee4-4bda-451c-b4f1-d50837b8b6dc_784x784.png"
+ },
+ {
+  "name": "Nature Isn't Classical",
+  "short": "Nature Isn't Classical",
+  "sections": [
+   "Nature Isn't Classical"
+  ],
+  "aliases": [],
+  "parent": null,
+  "order": "oldest",
+  "slug": "nature-isnt-classical",
+  "description": "In 1981, the physicist Richard Feynman told a room of computer scientists that if you want to simulate nature, you had better build a computer that works the way nature does. Forty-five years later, Google, IBM, Microsoft, Amazon and the Chinese state are racing to build one, and many experts now expect a usable machine before the decade is out.\n\nMost people have no idea what a quantum computer is. This series starts there. It follows the idea from the physics that baffled Einstein, through a swim off Puerto Rico and a seminar at Bell Labs, to the laboratories now sprinting to finish it, and to the day such a machine could break the encryption that guards nearly everything online.\n\nIt is a story about strange science, enormous money, a quiet Canadian role, and a clock that may be running faster than we think.",
+  "image": "https://substack-post-media.s3.amazonaws.com/public/images/52bee931-39fd-47e9-967b-010f3167d7ad_784x784.png"
  },
  {
   "name": "O SAY CAN YOU SEE: Mine Eyes on America at 250",
@@ -1961,6 +1974,19 @@
   "slug": "vietnam-the-river-that-would-not",
   "description": "I have never been to Vietnam. It sits on my bucket list alongside Japan — two countries I've long wanted to see and haven't yet managed to reach, even though Thailand, their neighbour on my list, I have. So this series comes without the lived vantage point I brought to India, built over two decades of conversation with my roommates. What draws me to Vietnam instead is the shape of its story: a country that spent a thousand years administered by an empire and somehow didn't become that empire, then went on to repel the Mongols, the Ming, the French, and the Americans, in that order, using a doctrine of patience and local knowledge it kept refining across two millennia. Canada even has a quiet footnote in the middle of it. This is a history of small countries and large ones, and of what \"outlasting\" actually costs the people who do it.",
   "image": "https://substack-post-media.s3.amazonaws.com/public/images/a5f9063c-e1ce-445b-8593-1e69ece2b7a5_509x509.png"
+ },
+ {
+  "name": "Warren Buffett and the Price of Being Admired",
+  "short": "Warren Buffett and the Price of Being Admired",
+  "sections": [
+   "Warren Buffett and the Price of Being Admired"
+  ],
+  "aliases": [],
+  "parent": null,
+  "order": "oldest",
+  "slug": "americas-oracle-warren-buffett-and",
+  "description": "Warren Buffett died on December 1, 2026, at the age of 96. The tributes agreed on one thing: his was a distinctly American story. This series takes that claim seriously, then reads it against the record.\n\nIt follows the stockbroker's son from Omaha who turned a failing textile mill into a company worth more than $1 trillion, and examines the machinery beneath the folksy image: the insurance float, the hard-edged deals, the shareholder letters and the annual pilgrimage to Omaha.\n\nIt also counts what the legend leaves out: the tax crusade, the dynastic wealth he said he opposed, the break with the Gates Foundation, and the advice he gave everyone else to stop picking stocks.\n\nTen parts and an Epilogue. Start with the Introduction, which includes the full index.",
+  "image": "https://substack-post-media.s3.amazonaws.com/public/images/6d004818-9296-43bf-bb12-a49b91eb5fae_784x784.png"
  },
  {
   "name": "When Democracy Fights Back",

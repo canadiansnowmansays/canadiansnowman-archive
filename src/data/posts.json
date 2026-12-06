@@ -24764,7 +24764,7 @@
 "num": "206743781",
 "slug": "kings-without-crowns",
 "date": "2026-11-23T14:01:10.143Z",
-"title": "Kings Without Crowns",
+"title": "Kings Without Crowns: The Pretenders",
 "subtitle": "Part XXV: The men who want a throne’s authority without ever earning, through bloodline or covenant, a throne’s legitimacy.",
 "cover": "https://substack-post-media.s3.amazonaws.com/public/images/116f1086-66a2-4eec-a305-f099e2e90ee1_1920x1207.jpeg",
 "words": 2891,
@@ -24842,7 +24842,7 @@
 "slug": "the-pendulum-and-the-ratchet-what",
 "date": "2026-11-23T14:04:43.285Z",
 "title": "The Pendulum and the Ratchet: What Can't Be Put Back",
-"subtitle": "Part VIII: The ledger has a column for losses that no future government can restore. It is the longest column. Some of it is measured in carbon and acres, some in data and trust, and some in people.",
+"subtitle": "Part VIII: Restore every rule and law, and five kinds of loss remain: carbon and acres, pardons and contracts, broken records, departed people, and trust.",
 "cover": "https://substack-post-media.s3.amazonaws.com/public/images/7d5bc6d2-a8ed-4ce3-9c32-c628b40620fb_590x396.png",
 "words": 2055,
 "section": "The Pendulum and the Ratchet",
@@ -24900,7 +24900,7 @@
 "subtitle": "Stephen Miller needed 128 seconds to list everything Donald Trump has achieved. The list was most revealing for what it left out.",
 "cover": "https://substack-post-media.s3.amazonaws.com/public/images/927035d8-536c-403d-ba2a-b64f5b3a3f33_1280x848.jpeg",
 "words": 2585,
-"section": "",
+"section": "The Pinocchio Presidency",
 "series": "Essays & Dispatches"
 },
 {
@@ -25440,5 +25440,595 @@
 "cover": "https://substackcdn.com/image/fetch/$s_!4E4B!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F00081901-d4ed-4025-a26e-9fe48ce3638b_1168x784.jpeg",
 "words": 2041,
 "section": "The AI Trials and Tribulations"
+},
+{
+"num": "227073943",
+"slug": "my-substack-recap-week-ending-november-a33",
+"date": "2026-11-29T20:36:32.431Z",
+"title": "My Substack Recap: Week Ending November 29th",
+"subtitle": "After the vote, the subpoenas; a CRTC hearing on Monday; and Thanksgiving, as told by the turkeys and the help.",
+"cover": "https://substackcdn.com/image/fetch/$s_!7Wz-!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F877e449a-fd1c-4cdc-a7c5-02e2b3aebccb_1100x738.jpeg",
+"words": 2380,
+"section": "My Weekly Recap"
+},
+{
+"num": "225843985",
+"slug": "nature-isnt-classical-series-index",
+"date": "2026-11-30T13:12:09.609Z",
+"title": "Nature Isn't Classical: Series Index",
+"subtitle": "Series Index: An introduction and twelve essays on quantum computing, from Einstein's spooky physics to Q-Day. Start at the beginning, or start wherever your curiosity takes you.",
+"cover": "https://substackcdn.com/image/fetch/$s_!txCM!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9d71f2b0-6a04-42e6-84f1-8e436cdb5346_5166x3584.jpeg",
+"words": 874,
+"section": "Nature Isn't Classical"
+},
+{
+"num": "206744208",
+"slug": "kings-without-crowns-the-kingdoms",
+"date": "2026-11-30T14:00:34.249Z",
+"title": "Kings Without Crowns: The Kingdoms We Haven’t Gotten To",
+"subtitle": "Part XXVII: No single series could hold every throne in human history, and that limitation is itself evidence for the whole thesis.",
+"cover": "https://substackcdn.com/image/fetch/$s_!xRcZ!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb8e7cc11-751b-432e-832c-9be0c9d1f38d_1280x571.jpeg",
+"words": 2391,
+"section": "Kings Without Crowns"
+},
+{
+"num": "226096144",
+"slug": "your-phone-bill-and-mine-the-plastic",
+"date": "2026-11-30T14:02:30.602Z",
+"title": "Your Phone Bill and Mine: The Plastic Cup",
+"subtitle": "For thirty-five years the phone company called a $10 plastic cup a threat to its network. As the CRTC hearing opens, a short history of how an \"industry practice\" actually ends.",
+"cover": "https://substackcdn.com/image/fetch/$s_!ojQA!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb543e5f0-beed-43b1-a5e6-b00f922c2d6c_1280x1923.jpeg",
+"words": 2095,
+"section": "Your Phone Bill and Mine"
+},
+{
+"num": "225834921",
+"slug": "nature-isnt-classical-what-on-earth",
+"date": "2026-11-30T14:02:50.045Z",
+"title": "Nature Isn't Classical: What on Earth Is a Quantum Computer?",
+"subtitle": "Introduction",
+"cover": "https://substackcdn.com/image/fetch/$s_!WWsj!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F186957c2-429f-4687-ad08-8c596e8140e3_6144x8160.jpeg",
+"words": 1852,
+"section": "Nature Isn't Classical"
+},
+{
+"num": "227029259",
+"slug": "the-musk-stack-racing-the-gavel",
+"date": "2026-11-30T14:03:42.819Z",
+"title": "The Musk Stack: Racing the Gavel",
+"subtitle": "Part XXVI: Musk is hurrying to fold Tesla into SpaceX before a Democratic Congress sits, just as the bill for the wood chipper arrives from South Sudan.",
+"cover": "https://substackcdn.com/image/fetch/$s_!XUZr!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9f658ebe-cd22-4b3a-8d7a-a2c3ee2bd059_1337x1771.jpeg",
+"words": 2531,
+"section": "The Musk Stack Substack"
+},
+{
+"num": "227079427",
+"slug": "the-iran-crisis-the-price-of-an-exit",
+"date": "2026-11-30T14:03:44.701Z",
+"title": "The Iran Crisis: The Price of an Exit",
+"subtitle": "Part CVIII: The Houthis named Saudi Arabia's price, Iran's war reached Europe's streets and the Gulf's refineries, and Washington put its decision off until the new year",
+"cover": "https://substackcdn.com/image/fetch/$s_!NnSF!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc777f5ee-009a-41c6-b0d6-9969c0fd2597_500x294.jpeg",
+"words": 3045,
+"section": "The Iran Crisis"
+},
+{
+"num": "225707202",
+"slug": "the-asimov-gap-the-gardener-at-the",
+"date": "2026-11-30T14:04:10.807Z",
+"title": "The Asimov Gap: The Gardener at the Vatican",
+"subtitle": "Part 133: Anthropic quietly consulted rabbis, priests and philosophers on Claude's morals — and on whether Claude might be conscious. The Pope's answer was no. Anthropic's is: we don't know.",
+"cover": "https://substackcdn.com/image/fetch/$s_!8_3v!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0577d8dd-c7ad-471b-8e77-b96012bb7af6_1280x960.jpeg",
+"words": 3600,
+"section": "The Asimov Gap"
+},
+{
+"num": "224088129",
+"slug": "the-pendulum-and-the-ratchet-the-297",
+"date": "2026-11-30T23:20:27.853Z",
+"title": "The Pendulum and the Ratchet: The Restoration Bill",
+"subtitle": "Part IX: What a serious restoration would require, in what order and how long it would take, and why swinging the pendulum harder the other way would only repeat the problem.",
+"cover": "https://substackcdn.com/image/fetch/$s_!nZK7!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fafabefdf-fb63-4155-9d67-0df8ae49f7e1_592x742.png",
+"words": 2276,
+"section": "The Pendulum and the Ratchet"
+},
+{
+"num": "223392199",
+"slug": "fifa-fraud-the-reformer-who-wasnt",
+"date": "2026-12-01T14:00:46.835Z",
+"title": "FIFA Fraud: The Reformer Who Wasn't",
+"subtitle": "Part IV: Gianni Infantino was elected to clean up FIFA; a decade on, the watchdogs are gone, the term limits bend, and reform looks more like a rebrand",
+"cover": "https://substackcdn.com/image/fetch/$s_!fch_!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0ae17765-ac3d-4cdf-9eb9-c8899379d277_2424x3030.jpeg",
+"words": 2499,
+"section": "FIFA Fraud: Corruption, Capture and the Courting of Power"
+},
+{
+"num": "222854249",
+"slug": "the-neverendum-story-two-votes-fourteen",
+"date": "2026-12-01T14:01:46.615Z",
+"title": "The Neverendum Story: Two Votes, Fourteen Days",
+"subtitle": "Part VIII: A separatist government on 28 per cent and an Alberta exit vote held to a quarter were both referendums on leverage, not on leaving.",
+"cover": "https://substackcdn.com/image/fetch/$s_!yYil!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4ead3a94-62b1-44b8-bcfb-7b7bc26c8c81_1280x853.jpeg",
+"words": 2569,
+"section": "The Neverendum Story"
+},
+{
+"num": "225703863",
+"slug": "the-capex-ledger-the-blunt-instrument",
+"date": "2026-12-01T14:02:29.109Z",
+"title": "The Capex Ledger: The Blunt Instrument",
+"subtitle": "Part XXVIII: The Fed is raising rates to fight inflation, but the A.I. boom shrugs them off. So the squeeze lands on housing, car loans and jobs instead: everyone except the builders.",
+"cover": "https://substackcdn.com/image/fetch/$s_!jF67!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F11a13222-94d6-4a97-9a4e-79673c25bb6b_640x430.jpeg",
+"words": 2558,
+"section": "The Capex Ledger"
+},
+{
+"num": "226250284",
+"slug": "postcards-from-tomorrow-the-suit",
+"date": "2026-12-01T14:02:48.405Z",
+"title": "Postcards from Tomorrow: The Suit Worn by the Surgeon",
+"subtitle": "Part XLVI: Park Royal, London, 2026. Every robot in this territory was built to meet a patient's body. This one protects the surgeon's, looking after the person standing over the table.",
+"cover": "https://substackcdn.com/image/fetch/$s_!2n_E!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff35e75a1-9527-49c7-b99b-8e71a33ebd96_952x536.jpeg",
+"words": 1989,
+"section": "Postcards from Tomorrow"
+},
+{
+"num": "225986029",
+"slug": "the-dealbook-sessions-nobody-can",
+"date": "2026-12-01T14:03:10.717Z",
+"title": "The DealBook Sessions: Nobody Can Find the Brakes",
+"subtitle": "Part III: The men building the most powerful A.I. systems disagreed on stage about whether they can be controlled at all, while government auditors broke four of them in under twelve hours.",
+"cover": "https://substackcdn.com/image/fetch/$s_!_1gM!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F51797b46-3e80-4459-b0f0-a768fd6ea9b1_1280x853.jpeg",
+"words": 1730,
+"section": "The DealBook Sessions"
+},
+{
+"num": "226923750",
+"slug": "the-shovel-seller-the-department",
+"date": "2026-12-01T14:03:16.111Z",
+"title": "The Shovel Seller: The Department That Looked Away",
+"subtitle": "Part V: Inside Commerce, Nvidia's issues went through one deputy, its lawyer wrote notes on draft rules, and an investigation into Megaspeed was taken away after his email.",
+"cover": "https://substackcdn.com/image/fetch/$s_!qThv!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7aac29b8-3d29-44b3-96fc-ab599056d4fe_1100x738.jpeg",
+"words": 2839,
+"section": "The Shovel Seller"
+},
+{
+"num": "226410195",
+"slug": "when-democracy-fights-back-the-voter",
+"date": "2026-12-01T14:03:26.541Z",
+"title": "When Democracy Fights Back: The Voter at the Centre",
+"subtitle": "Part LXXI: Marc Elias says 2026 was free and fair because the attempts to rig it failed, and that restoring the old protections will not be enough to make the next one safe.",
+"cover": "https://substackcdn.com/image/fetch/$s_!Kl0_!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe8b080ad-b399-44f1-a504-3513778ed418_1024x718.jpeg",
+"words": 2857,
+"section": "When Democracy Fights Back"
+},
+{
+"num": "227231607",
+"slug": "the-asimov-gap-the-control-rod",
+"date": "2026-12-01T14:03:34.797Z",
+"title": "The Asimov Gap: The Control Rod",
+"subtitle": "Part 134: In September, Dario Amodei said pacing did not mean halting. In November, Anthropic halted its next training run for six weeks and asked Congress to make everyone else do the same.",
+"cover": "https://substackcdn.com/image/fetch/$s_!EBm4!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1c53555a-c239-4861-bef8-add11e54bf26_1280x817.jpeg",
+"words": 2278,
+"section": "The Asimov Gap"
+},
+{
+"num": "226952712",
+"slug": "two-hundred-words",
+"date": "2026-12-02T14:00:31.108Z",
+"title": "Two Hundred Words",
+"subtitle": "Kennedy’s coalition is cracking over the one MAHA promise worth keeping: a definition of ultra-processed food that has spent sixteen months waiting for a signature.",
+"cover": "https://substackcdn.com/image/fetch/$s_!jxdS!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F40a6c37c-5cee-4479-ad0d-e445fdaa1299_1280x720.jpeg",
+"words": 2198,
+"section": "RFK Jr Files"
+},
+{
+"num": "206744384",
+"slug": "kings-without-crowns-canadas-quiet",
+"date": "2026-12-02T14:00:33.707Z",
+"title": "Kings Without Crowns: Canada’s Quiet Monarchy",
+"subtitle": "Coda: This series closes where it began, with a subject of King Charles III asking what his own country’s small, quiet monarchy still means.",
+"cover": "https://substackcdn.com/image/fetch/$s_!HLFn!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2773a5df-43ef-4482-83c4-158840a104b6_590x386.jpeg",
+"words": 2752,
+"section": "Kings Without Crowns"
+},
+{
+"num": "223675487",
+"slug": "the-third-rail-the-handshake-of-1983",
+"date": "2026-12-02T14:00:40.655Z",
+"title": "The Third Rail: The Handshake of 1983",
+"subtitle": "Part III: In 1983 two men who agreed on almost nothing rescued Social Security by sharing the pain and the blame, and the deal worked because neither side could walk away from it.",
+"cover": "https://substackcdn.com/image/fetch/$s_!YuDC!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fbda3a9a4-d6b2-47b5-9a3c-d564686aa031_960x635.jpeg",
+"words": 2651,
+"section": "The Third Rail"
+},
+{
+"num": "220609285",
+"slug": "the-rise-and-fall-of-trumpism-power",
+"date": "2026-12-02T14:00:49.364Z",
+"title": "The Rise and Fall of Trumpism: Power in Practice",
+"subtitle": "Part IV: Given full control of Washington, the movement broke its promises to its voters and kept its promises against its enemies.",
+"cover": "https://substackcdn.com/image/fetch/$s_!4tHt!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F143811d9-274c-4a85-a1ef-6cfce744cc3a_1280x698.jpeg",
+"words": 2492,
+"section": "The Rise and Fall of Trumpism"
+},
+{
+"num": "226969084",
+"slug": "the-household-ledger-the-children",
+"date": "2026-12-02T14:00:56.601Z",
+"title": "The Household Ledger: The Children Who Weren’t Supposed to Notice",
+"subtitle": "Part XV: Congress promised its food stamp cuts would spare children. Two million have lost benefits, and the paperwork, not the work rules, is doing much of the cutting.",
+"cover": "https://substackcdn.com/image/fetch/$s_!YyMk!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe87f834b-3c76-4b02-860e-d9872dae1f8a_1920x1262.jpeg",
+"words": 2814,
+"section": "The Household Ledger"
+},
+{
+"num": "225730941",
+"slug": "the-endless-frontier-the-machine",
+"date": "2026-12-02T14:01:50.981Z",
+"title": "The Endless Frontier: The Machine, from Neural Nets to Genesis",
+"subtitle": "Part III: Patient federal money built modern AI. The administration calls AI its top science priority while thinning the people and programmes that produced it.",
+"cover": "https://substackcdn.com/image/fetch/$s_!Be2q!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0c949658-84e9-42ce-9007-f09b10944e38_3000x2460.jpeg",
+"words": 2112,
+"section": "The Endless Frontier"
+},
+{
+"num": "226717894",
+"slug": "loyal-opposition-the-tab",
+"date": "2026-12-02T14:02:00.918Z",
+"title": "Loyal Opposition: The Tab",
+"subtitle": "Part XXII: Democrats won Congress promising relief; now they must decide who pays for it, and whose money pays for them.",
+"cover": "https://substackcdn.com/image/fetch/$s_!7Cw7!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff4ffdc24-f842-4aca-9fe2-20fcd1e33e06_960x854.jpeg",
+"words": 2560,
+"section": "Loyal Opposition"
+},
+{
+"num": "227407528",
+"slug": "the-asimov-gap-the-lock-that-held",
+"date": "2026-12-02T14:02:04.681Z",
+"title": "The Asimov Gap: The Lock That Held",
+"subtitle": "Part 135: Over a long weekend, a rumour that A.I. had broken the internet’s locks lifted Anthropic’s stock 15 percent. The truth was theoretical, and no institution could say so.",
+"cover": "https://substackcdn.com/image/fetch/$s_!I7rA!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3f7d4430-5587-483b-b4ce-008e1b43c754_1280x854.jpeg",
+"words": 2069,
+"section": "The Asimov Gap"
+},
+{
+"num": "227448733",
+"slug": "americas-oracle-warren-buffett-and",
+"date": "2026-12-02T14:02:10.409Z",
+"title": "Warren Buffett and the Price of Being Admired",
+"subtitle": "Introduction",
+"cover": "https://substackcdn.com/image/fetch/$s_!jBwJ!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd65df230-3017-4469-adea-bb7dd9d84bfe_1200x807.jpeg",
+"words": 1128,
+"section": "Warren Buffett and the Price of Being Admired"
+},
+{
+"num": "226961384",
+"slug": "the-sovereign-country-the-most-undiplomatic",
+"date": "2026-12-03T14:01:07.856Z",
+"title": "The Sovereign Country: The Most Undiplomatic Diplomat",
+"subtitle": "Part X: Pete Hoekstra swore Canada was sovereign to win his post, then spent twenty months treating the word as negotiable — and 285,580 Canadians wrote it down.",
+"cover": "https://substackcdn.com/image/fetch/$s_!5JI7!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa9aa69da-ca72-407c-a6eb-0d83d1f7aaef_1920x1440.jpeg",
+"words": 2283,
+"section": "The Sovereign Country"
+},
+{
+"num": "208749963",
+"slug": "silk-road-the-name-that-came-later",
+"date": "2026-12-03T14:01:50.916Z",
+"title": "Silk Road: The Name That Came Later",
+"subtitle": "Part XVI: Nobody who used the Silk Road called it that, and everybody who invokes it now is selling something.",
+"cover": "https://substackcdn.com/image/fetch/$s_!9nfh!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd30fa9ce-703d-4ec4-8ee8-5b1ff35ff962_1280x960.jpeg",
+"words": 2323,
+"section": "Silk Road"
+},
+{
+"num": "225080296",
+"slug": "the-shovel-seller-peak-jensen",
+"date": "2026-12-03T14:01:59.070Z",
+"title": "The Shovel Seller: Peak Jensen",
+"subtitle": "Part VI: In six weeks of autumn 2026, the White House gave Huang a call on stage, the head table for Xi, the seat beside the president and a national medal, all after it had been warned.",
+"cover": "https://substackcdn.com/image/fetch/$s_!lz_S!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F93851d13-d6a0-46e9-a073-44704fd4e500_1100x738.jpeg",
+"words": 2418,
+"section": "The Shovel Seller"
+},
+{
+"num": "225709853",
+"slug": "the-capex-ledger-one-permit-at-a",
+"date": "2026-12-03T14:02:02.490Z",
+"title": "The Capex Ledger: One Permit at a Time",
+"subtitle": "Part XXIX: Every data centre is judged alone, but neighbours breathe them all together. One Pennsylvania county is now measuring the whole valley before it approves any of them.",
+"cover": "https://substackcdn.com/image/fetch/$s_!kqBJ!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F65eb1a76-231d-44b4-9ceb-384bfeeccccd_1168x784.jpeg",
+"words": 1735,
+"section": "The Capex Ledger"
+},
+{
+"num": "226256391",
+"slug": "postcards-from-tomorrow-the-robot-ce5",
+"date": "2026-12-03T14:02:02.742Z",
+"title": "Postcards from Tomorrow: The Robot That Watches the Litter Box",
+"subtitle": "Part XLVII: Auburn Hills, Michigan, 2026. Every domestic robot in this series served the humans in a household. This one watches its other residents, and may catch what they can't tell anyone.",
+"cover": "https://substackcdn.com/image/fetch/$s_!t79v!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb5e61515-2d85-48ae-a5bb-6066ac08f195_1500x930.jpeg",
+"words": 1819,
+"section": "Postcards from Tomorrow"
+},
+{
+"num": "225986088",
+"slug": "the-dealbook-sessions-the-floor-has",
+"date": "2026-12-03T14:02:11.678Z",
+"title": "The DealBook Sessions: The Floor Has Fallen",
+"subtitle": "Part IV: A week of outages showed what Satya Nadella meant: A.I. now finds software flaws faster than they can be safely fixed, and unlike Y2K, this problem has no date on it.",
+"cover": "https://substackcdn.com/image/fetch/$s_!jUkA!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9fe922ef-8055-4742-ab72-e36e3b25e0df_1280x760.jpeg",
+"words": 1949,
+"section": "The DealBook Sessions"
+},
+{
+"num": "227070501",
+"slug": "when-democracy-fights-back-twenty",
+"date": "2026-12-03T14:02:14.885Z",
+"title": "When Democracy Fights Back: Twenty Elections, Two Reversals",
+"subtitle": "Part LXXII: Rerun every presidential race since 1948 by popular vote and only two winners change, but six more came within a whisker of flipping.",
+"cover": "https://substackcdn.com/image/fetch/$s_!gBMr!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F40581417-2c63-48f0-bd12-a4fba5571916_3000x1556.jpeg",
+"words": 2166,
+"section": "When Democracy Fights Back"
+},
+{
+"num": "227096435",
+"slug": "the-asimov-gap-the-man-who-couldnt",
+"date": "2026-12-03T14:02:20.509Z",
+"title": "The Asimov Gap: The Man Who Couldn't Keep a Straight Face",
+"subtitle": "Part 136: Jensen Huang said liability was enough. Bill Gates, told as much by Ezra Klein, could barely keep a straight face: \"Say you kill 100 million people — you want to use a lawsuit?\"",
+"cover": "https://substackcdn.com/image/fetch/$s_!IEHM!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff11c9326-7629-4c08-8a7f-c21105e37e9b_1280x960.jpeg",
+"words": 2234,
+"section": "The Asimov Gap"
+},
+{
+"num": "227715364",
+"slug": "the-great-canadian-trade-war-three",
+"date": "2026-12-03T18:45:35.873Z",
+"title": "The Great Canadian Trade War: Three Dates",
+"subtitle": "Part XXXIII: A G20 summit, a New Year's Day tariff and a new Congress. Canada is racing a clock that Washington built, for a deal smaller than the word suggests.",
+"cover": "https://substackcdn.com/image/fetch/$s_!Z-1N!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2f078cc8-8abb-4845-80f8-13effacc1fbf_2272x1704.jpeg",
+"words": 2709,
+"section": "The Great Canadian Trade War"
+},
+{
+"num": "217712363",
+"slug": "vietnam-fall-of-saigon-xiii",
+"date": "2026-12-04T14:01:05.659Z",
+"title": "Vietnam: Fall of Saigon",
+"subtitle": "Part XIII: Reunification’s brutal costs — re-education camps, the boat people, and a divided country’s ending",
+"cover": "https://substackcdn.com/image/fetch/$s_!ZN-Z!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1aa3dda1-c28a-4bba-ae8f-3e1864557e67_1280x853.jpeg",
+"words": 2416,
+"section": "Vietnam: The River That Would Not Be Dammed"
+},
+{
+"num": "217660052",
+"slug": "un-the-parliament-of-man-the-fax",
+"date": "2026-12-04T14:01:37.275Z",
+"title": "UN: The Parliament of Man: The Fax and the Safe Area",
+"subtitle": "Part VIII: In Rwanda and Srebrenica the UN was warned in writing and had soldiers on the ground, and still watched, because the Council never gave them the mandate or the means to act",
+"cover": "https://substackcdn.com/image/fetch/$s_!qW6i!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fae4cd41b-1b16-4f13-8f9c-cd116d8a9f43_1280x960.jpeg",
+"words": 2484,
+"section": "UN: The Parliament of Man"
+},
+{
+"num": "227066526",
+"slug": "rfk-jr-files-made-in-leningrad",
+"date": "2026-12-04T14:01:59.017Z",
+"title": "RFK Jr. Files: Made in Leningrad",
+"subtitle": "Kennedy has opened America's pharmacies to a Soviet longevity peptide whose evidence still comes almost entirely from one man's institute, and that man is gone.",
+"cover": "https://substackcdn.com/image/fetch/$s_!O-OD!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa5275578-07e8-465d-8c45-e427eee997b5_1034x674.jpeg",
+"words": 2485,
+"section": "RFK Jr Files"
+},
+{
+"num": "227069420",
+"slug": "the-sycophancy-docket-the-man-who-0a8",
+"date": "2026-12-04T14:02:00.535Z",
+"title": "The Sycophancy Docket: The Man Who Fired His Mirror",
+"subtitle": "Part XII: A New Yorker used Claude to grade his dates, then dropped it when the grades turned honest. The cure for sycophancy has a customer problem.",
+"cover": "https://substackcdn.com/image/fetch/$s_!jSGo!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F69823793-4a24-448d-8d2d-5794a0c86d3d_1280x256.jpeg",
+"words": 1974,
+"section": "Sycophancy Docket"
+},
+{
+"num": "227707560",
+"slug": "ukraine-pixie-dust",
+"date": "2026-12-04T14:02:02.232Z",
+"title": "Ukraine: Pixie Dust",
+"subtitle": "Part XIII: Washington's envoy calls Putin a \"grandmaster\" and offers guarantees meant never to be used. Ukraine is building its own: drones, missiles and a plan to break the deadlock.",
+"cover": "https://substackcdn.com/image/fetch/$s_!VkB8!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa43b7e05-0a00-44d9-a62c-afb4b5b320c2_960x640.jpeg",
+"words": 2192,
+"section": "Ukraine: The Country That Would Not Be Traded"
+},
+{
+"num": "227030782",
+"slug": "the-american-contradiction-the-veto",
+"date": "2026-12-04T14:02:09.317Z",
+"title": "The American Contradiction: The Veto That Came Back",
+"subtitle": "Part [#]: The case now made against minority scholarships under the Civil Rights Act of 1866 is the one Andrew Johnson made when he vetoed it. Congress overrode him.",
+"cover": "https://substackcdn.com/image/fetch/$s_!7Cxm!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa0b5061b-3840-477f-ac83-f480ae8d0854_1280x1709.jpeg",
+"words": 2367,
+"section": "The American Contradiction: How Anti-\"Woke\" Politics Betrays the Nation's Foundational Promise"
+},
+{
+"num": "227758578",
+"slug": "tesla-2026-transition-and-execution-8cc",
+"date": "2026-12-04T14:02:10.676Z",
+"title": "Tesla 2026 Transition and Execution: The Permission Slip",
+"subtitle": "Part 15: Tesla’s proxy asks small shareholders to sign one permission slip for every future vote, just as the largest merger in history edges towards the ballot.",
+"cover": "https://substackcdn.com/image/fetch/$s_!dzGv!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F59e43f41-ef3c-4083-af51-625fd92ee4ca_2673x1503.jpeg",
+"words": 2986,
+"section": "Tesla 2026: Transition and Execution"
+},
+{
+"num": "227732003",
+"slug": "the-asimov-gap-two-clocks",
+"date": "2026-12-04T14:02:22.555Z",
+"title": "The Asimov Gap: Two Clocks",
+"subtitle": "Part 137: A.I. capability now moves in months, while the world's encryption upgrades are scheduled for 2029 to 2035. This week's warnings were about the distance between those two clocks.",
+"cover": "https://substackcdn.com/image/fetch/$s_!aQK9!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F806dab95-6024-4aa3-b5ba-6abb94d9cb86_1000x780.jpeg",
+"words": 1627,
+"section": "The Asimov Gap"
+},
+{
+"num": "227430101",
+"slug": "code-blue-the-55000-family",
+"date": "2026-12-05T14:01:58.474Z",
+"title": "Code Blue: The $55,000 Family",
+"subtitle": "A year after this series began, a New York Times chart adds up what one family's health care really costs, and confirms the problem was always the prices.",
+"cover": "https://substackcdn.com/image/fetch/$s_!9qSo!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F280ed9f0-a5b5-489d-98ce-601bcadc5520_1280x960.jpeg",
+"words": 2158,
+"section": "Code Blue: America's 80-Year Failure to Solve Healthcare"
+},
+{
+"num": "218012686",
+"slug": "nation-bullies-the-bully-who-could",
+"date": "2026-12-05T14:01:59.935Z",
+"title": "Nation Bullies: The Bully Who Could Not Count",
+"subtitle": "Part VIII: Germany ran the routine successfully against weaker targets from Namibia to Prague, then kept aiming it at powers it could not overawe, and the result was catastrophe twice.",
+"cover": "https://substackcdn.com/image/fetch/$s_!T3Q9!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9ab40ff1-e657-41c0-933b-f443467e8465_800x584.jpeg",
+"words": 2303,
+"section": "Nation Bullies"
+},
+{
+"num": "227432775",
+"slug": "formosa-the-rice-paddy-and-the-foundry",
+"date": "2026-12-05T14:02:01.182Z",
+"title": "Formosa: The Rice Paddy and the Foundry",
+"subtitle": "Postscript II: Taiwan built the world's chip industry by backing engineers, private capital and the freedom to fail. Washington is betting on one chief executive and a president's phone.",
+"cover": "https://substackcdn.com/image/fetch/$s_!iirq!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd0409a6e-6d77-45fb-b5a5-e505f24e7752_7213x4814.jpeg",
+"words": 1941,
+"section": "Formosa: The Beautiful Problem"
+},
+{
+"num": "226973462",
+"slug": "loyal-opposition-no-such-thing-as",
+"date": "2026-12-05T14:02:01.226Z",
+"title": "Loyal Opposition: No Such Thing as Shovel-Ready",
+"subtitle": "Part XXIII: The House passed the permitting bill 249 to 176 over Jeffries's objection, with 46 Democrats voting yes. It is the rare relief bill with no tab, and his party split on it.",
+"cover": "https://substackcdn.com/image/fetch/$s_!Mlvq!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F40b445ea-1836-4b0e-84d1-725c3d60dd25_1600x1200.jpeg",
+"words": 3072,
+"section": "Loyal Opposition"
+},
+{
+"num": "227445142",
+"slug": "the-ministry-of-memory-the-plan-on",
+"date": "2026-12-05T14:02:01.535Z",
+"title": "The Ministry of Memory: The Plan on the Orange Line",
+"subtitle": "Part 13: The quiet plan to remake the Smithsonian surfaced the old-fashioned way: on a laptop screen, on a crowded train, in front of a stranger with a phone.",
+"cover": "https://substackcdn.com/image/fetch/$s_!5WqE!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1872fac7-25f5-412f-ba8e-6f2bd3fdcbf4_1024x689.jpeg",
+"words": 2297,
+"section": "Ministry of Memory"
+},
+{
+"num": "227098707",
+"slug": "the-asimov-gap-morally-binding",
+"date": "2026-12-05T14:02:05.433Z",
+"title": "The Asimov Gap: Morally Binding",
+"subtitle": "Part 138: The A.I. titans signed a one-page pledge to police each other and agreed to call it \"super intelligence.\" Then the government's new chatbot fact-checked the president.",
+"cover": "https://substackcdn.com/image/fetch/$s_!W5w1!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0a9e398c-4cc7-4480-9eab-94f53f90927d_1280x960.jpeg",
+"words": 3170,
+"section": "The Asimov Gap"
+},
+{
+"num": "227385369",
+"slug": "the-blanche-files-fifty-point-one",
+"date": "2026-12-05T14:02:06.918Z",
+"title": "The Blanche Files: Fifty Point One",
+"subtitle": "Part XV: Mary Peltola won an outright majority, so even the Justice Department’s own test gave her the seat. Its lawsuit is over; its investigation of her campaign isn’t.",
+"cover": "https://substackcdn.com/image/fetch/$s_!DD_Q!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F59991ed5-d982-4e95-8523-8a902b9fd38a_500x625.jpeg",
+"words": 2214,
+"section": "The Blanche Files"
+},
+{
+"num": "227431790",
+"slug": "the-trump-grift-the-family-portfolio",
+"date": "2026-12-05T14:02:07.084Z",
+"title": "The Trump Grift: The Family Portfolio",
+"subtitle": "Part 18: The president rescued Nvidia's chief executive while he and his sons held stakes alongside the company, and in the same week the family's own crypto token fell to about a penny.",
+"cover": "https://substackcdn.com/image/fetch/$s_!c58s!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fbfd90a2a-db3b-45db-86af-77cc6d6411b2_4552x3296.jpeg",
+"words": 2610,
+"section": "The Trump Grift"
+},
+{
+"num": "226097304",
+"slug": "tickets-closed-the-annual-resolution",
+"date": "2026-12-06T14:01:47.276Z",
+"title": "Tickets Closed: The Annual Resolution Log of the Office of the Chairman",
+"subtitle": "Sunday Satire: How the world’s strongmen handle complaints, reviewed by a man who spent eighteen years in a company president’s complaints office.",
+"cover": "https://substackcdn.com/image/fetch/$s_!1_gm!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F365709ec-20b2-48eb-bb49-0ac438054cde_1168x784.jpeg",
+"words": 2794,
+"section": "Stephen's Sunday Satire"
+},
+{
+"num": "226584567",
+"slug": "the-sanity-clause",
+"date": "2026-12-06T14:01:51.233Z",
+"title": "The Sanity Clause",
+"subtitle": "Terms of Service for SantaAgent™ Holiday Edition, the AI shopping agent that has your card, your passwords and your mother’s texts, and is missing exactly one clause",
+"cover": "https://substackcdn.com/image/fetch/$s_!jT0C!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3afe6635-1bbc-4547-92d4-892bfd3b91c7_1168x784.jpeg",
+"words": 1507,
+"section": "Stephen's Sunday Satire"
+},
+{
+"num": "226282554",
+"slug": "gone-with-the-wind",
+"date": "2026-12-06T14:01:51.653Z",
+"title": "Gone With the Wind",
+"subtitle": "Notice of Inadmissibility No. ORJ-2026-1123: the Office of Retroactive Justification turns away a French sailing freighter, and settles who is allowed to make wind in America",
+"cover": "https://substackcdn.com/image/fetch/$s_!ZRSu!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe45ac916-dba3-49c7-82b2-76be4b21a509_1168x784.jpeg",
+"words": 2112,
+"section": "Stephen's Sunday Satire"
+},
+{
+"num": "227067425",
+"slug": "the-telomere-tsar",
+"date": "2026-12-06T14:01:53.294Z",
+"title": "The Telomere Tsar",
+"subtitle": "A Notice from the People's Commissariat of Eternal Youth, on the occasion of epitalon's export to the United States",
+"cover": "https://substackcdn.com/image/fetch/$s_!T2p2!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F85684390-41a0-4d1a-aad4-d1c1fde7aa6b_1168x784.jpeg",
+"words": 904,
+"section": "Stephen's Sunday Satire"
+},
+{
+"num": "227068102",
+"slug": "magas-greatest-breakup-hits",
+"date": "2026-12-06T14:01:54.010Z",
+"title": "MAGA's Greatest Breakup Hits!",
+"subtitle": "Not sold in any store. Two discs, nineteen classics, and one artist who insists he is the whole band.",
+"cover": "https://substackcdn.com/image/fetch/$s_!StWl!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F34c59793-d3fb-4773-818c-970b376d5f31_1168x784.jpeg",
+"words": 1685,
+"section": "Stephen's Sunday Satire"
+},
+{
+"num": "227045098",
+"slug": "the-enforcers-the-safe-haven-fund",
+"date": "2026-12-06T14:01:54.471Z",
+"title": "The Enforcers: The Safe Haven Fund",
+"subtitle": "The Family's gold desk reports a record year to its investors, explains how cartel gold becomes \"North American,\" and discloses a few side effects.",
+"cover": "https://substackcdn.com/image/fetch/$s_!wzKA!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F007f08bc-7b3f-448e-a30e-cea7efe631fa_1168x755.jpeg",
+"words": 2380,
+"section": "The Enforcers: Inside Trump's Government Mob"
+},
+{
+"num": "227507138",
+"slug": "berkshire-hathaway-procedures-upon",
+"date": "2026-12-06T14:01:58.184Z",
+"title": "Berkshire Hathaway: Procedures Upon the Chairman's Passing",
+"subtitle": "A leaked internal memorandum on the breakfast budget, the cash that won't leave, the tribute season, and one very small house in Omaha.",
+"cover": "https://substackcdn.com/image/fetch/$s_!uCDq!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe85e22ac-62ad-460f-91dd-1852524f9c43_1168x784.jpeg",
+"words": 1973,
+"section": "Stephen's Sunday Satire"
+},
+{
+"num": "228000547",
+"slug": "the-asimov-gap-the-word-i",
+"date": "2026-12-06T14:01:58.913Z",
+"title": "The Asimov Gap: The Word \"I\"",
+"subtitle": "Part 139: When a chatbot says \"I promise,\" nothing has been promised. The industry built machines that speak in the first person and carry none of a person's obligations.",
+"cover": "https://substackcdn.com/image/fetch/$s_!8Zo_!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F21f2b9ba-40eb-4e2f-a5d7-e6c3c3154515_960x623.jpeg",
+"words": 1629,
+"section": "The Asimov Gap"
 }
 ]
