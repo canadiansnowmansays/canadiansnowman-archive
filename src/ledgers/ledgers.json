@@ -44,9 +44,10 @@
  {
   "file": "asimov-gap-ledger",
   "title": "The Asimov Gap: A Thematic Ledger",
-  "slug": "G2iLM5dGNtDd3W7n2mDTxq",
   "series": "The Asimov Gap",
-  "about": "Every essay in The Asimov Gap, sorted by the question it asks rather than the day it appeared, with a start-here list and a search box."
+  "about": "Every essay in The Asimov Gap, sorted by the question it asks rather than the day it appeared, with a start-here list and a search box.",
+  "live": "https://claude.ai/artifact/G2iLM5dGNtDd3W7n2mDTxq",
+  "built": "src/ledgers/asimov/build_ledger.py"
  },
  {
   "title": "The Overlord Ledger",
