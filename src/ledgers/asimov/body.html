@@ -23,6 +23,7 @@
       <div class="stats">
         <div><b id="st-n">151</b><span>essays posted</span></div>
         <div><b id="st-p">144</b><span>numbered parts</span></div>
+        <div><b id="st-q">64</b><span>more in the queue</span></div>
         <div><b>12</b><span>thematic tracks</span></div>
         <div><b>Daily</b><span>since 1 October 2026</span></div>
       </div>
@@ -61,7 +62,7 @@
       <p>The volume of news did not grow steadily; it compounded. By mid-September more than forty finished essays were waiting in the queue, and the gap between an event and the essay about it was stretching into months. On 1 October 2026 the series moved to one essay a day. October alone brought 35 essays, more than January, February and March combined, and the cadence has held since. Short items that do not need a full essay now go into occasional Dispatches.</p>
 
       <h3>How to use this ledger</h3>
-      <p>Each essay is filed once, under the track where it does most of its work. Essays that clearly bridge two tracks carry an “Also in” note and are listed again, briefly, under “Also relevant here” at the foot of the other track. Search across every title and hook, jump to a track, or start with the short list below. The chronological list remains on the <a href="https://canadiansnowmansays.substack.com/p/the-asimov-gap-series-navigation">Series Navigation</a> page. Readers who want the counterweight to all the bad news should go straight to <a href="#t-J">The Pushback</a>.</p>
+      <p>Each essay is filed once, under the track where it does most of its work. Essays that clearly bridge two tracks carry an “Also in” note and are listed again, briefly, under “Also relevant here” at the foot of the other track. Search across every title and hook, jump to a track, or start with the short list below. The chronological list remains on the <a href="https://canadiansnowmansays.substack.com/p/the-asimov-gap-series-navigation">Series Navigation</a> page. Parts still in the queue appear in grey under their tracks, with the date they are due to post; they become links the week they go up. Titles and dates of forthcoming parts may change. Readers who want the counterweight to all the bad news should go straight to <a href="#t-J">The Pushback</a>.</p>
     </div>
     <aside>
       <h3>The tracks</h3>
@@ -117,13 +118,14 @@
 .track.work .tag{color:var(--warm)}
 .track.work header{border-color:var(--warm)}
 ol.list{list-style:none;margin:0;padding:0}
-ol.list li{display:grid;grid-template-columns:88px minmax(0,1fr) 92px;gap:4px 16px;padding:11px 0;border-bottom:1px solid var(--rule)}
+ol.list li{display:grid;grid-template-columns:88px minmax(0,1fr) 124px;gap:4px 16px;padding:11px 0;border-bottom:1px solid var(--rule)}
 ol.list .p{font-size:13px;font-weight:600;color:var(--acc);padding-top:3px}
 ol.list a{font-family:Newsreader,Georgia,serif;font-size:19px;font-weight:600;line-height:1.25;text-decoration:none}
 ol.list a:hover{text-decoration:underline}
 ol.list .h{margin:3px 0 0;font-size:14.5px;color:var(--muted)}
 ol.list .d{font-size:13px;color:var(--muted);text-align:end;padding-top:4px}
 .empty{padding:30px 0;color:var(--muted)}
+ol.list li.q a,ol.list .qt{color:var(--muted)}ol.list .qt{font-family:Newsreader,Georgia,serif;font-size:19px;font-weight:600;line-height:1.25}ol.list li.q .p{color:var(--muted)}.rel .qt{font-family:Newsreader,Georgia,serif;font-size:17px;font-weight:600;color:var(--muted)}
 ol.list .also{margin:4px 0 0;font-size:13px;color:var(--muted)}ol.list .also a{font:inherit;font-size:13px;text-decoration:underline}
 .rel{margin-top:14px;background:var(--card);border:1px solid var(--rule);border-radius:6px;padding:12px 16px}
 .rel h3{font-size:17px;margin:0 0 6px}.rel ul{margin:0;padding-left:18px}.rel li{margin:5px 0}.rel li>a{font-family:Newsreader,Georgia,serif;font-size:17px;font-weight:600}.rel span{font-size:13px;color:var(--muted)}

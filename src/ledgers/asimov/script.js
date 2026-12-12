@@ -16,6 +16,7 @@ const T=[
  ["X","Dispatches","Short posts for items that do not need a full essay."]
 ];
 const D=__DATA__;
+const P=D.filter(o=>!o.q),Q=D.filter(o=>o.q);
 const NM=Object.fromEntries(T.map(([k,n])=>[k,n]));
 const START=["Introduction","The November Warning","The Glasswing Threshold","The Room Where It Happens","Neither Law Applies","The Field Guide Nobody Wanted to Need","The Inspectors They Get to Choose","The Contract Language Nobody Thought to Write Until Now","Who Chose the Words"];
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
@@ -25,23 +26,24 @@ const lab=o=>o.p==="Intro"?"Introduction":o.p==="Dispatch"?"Dispatch":o.p==="Spe
 
 
 /* live counts */
-{const nums=D.filter(o=>/^\d+$/.test(o.p)).map(o=>+o.p),mp=Math.max(...nums),last=D.reduce((a,o)=>o.d>a?o.d:a,"");
-document.getElementById("st-n").textContent=D.length;document.getElementById("st-p").textContent=mp;
+{const nums=P.filter(o=>/^\d+$/.test(o.p)).map(o=>+o.p),mp=Math.max(...nums),last=P.reduce((a,o)=>o.d>a?o.d:a,"");
+document.getElementById("st-n").textContent=P.length;document.getElementById("st-q").textContent=Q.length;document.getElementById("st-p").textContent=mp;
 const lm=last.slice(0,7),[ly,lmo,ld]=last.split("-");
 document.getElementById("st-last").textContent=MN[lmo-1]+" "+ly+" runs to the "+(+ld)+(["th","st","nd","rd"][(+ld%100>10&&+ld%100<14)?0:(+ld%10<4?+ld%10:0)])+".";
-document.getElementById("st-foot").textContent="Ledger current to Part "+mp+", "+fmt(last)+".";}
+const lq=Q.reduce((a,o)=>o.d>a?o.d:a,"");
+document.getElementById("st-foot").textContent="Ledger current to Part "+mp+", "+fmt(last)+(Q.length?", with "+Q.length+" more parts queued to "+fmt(lq):"")+".";}
 /* cadence bars */
-const mc={};D.forEach(o=>{const k=o.d.slice(0,7);mc[k]=(mc[k]||0)+1});mc["2025-12"]=(mc["2025-12"]||0)+1;
+const mc={};P.forEach(o=>{const k=o.d.slice(0,7);mc[k]=(mc[k]||0)+1});mc["2025-12"]=(mc["2025-12"]||0)+1;
 const ks=Object.keys(mc).sort(),mx=Math.max(...ks.map(k=>mc[k]));
 document.getElementById("bars").innerHTML=ks.map(k=>`<div class="${k>="2026-10"?"hi":""}" style="height:${mc[k]/mx*100}%"><i>${mc[k]}</i></div>`).join("");
 document.getElementById("lbl").innerHTML=ks.map(k=>`<span>${MN[k.slice(5)-1]}${k.slice(5)==="01"||k==="2025-12"?" "+k.slice(2,4):""}</span>`).join("");
 
 /* start here */
-document.getElementById("cards").innerHTML=START.map(t=>{const o=D.find(x=>x.t===t);return o?`<div class="card"><span class="n">${esc(lab(o))}</span><a href="${esc(o.u)}">${esc(o.t)}</a><p>${esc(o.h)}</p></div>`:""}).join("");
+document.getElementById("cards").innerHTML=START.map(t=>{const o=P.find(x=>x.t===t);return o?`<div class="card"><span class="n">${esc(lab(o))}</span><a href="${esc(o.u)}">${esc(o.t)}</a><p>${esc(o.h)}</p></div>`:""}).join("");
 
 /* toc + nav */
-const cnt=k=>D.filter(o=>o.k===k).length;
-document.getElementById("toc").innerHTML=T.map(([k,n])=>`<li><a href="#t-${k}">${esc(n)}</a> (${cnt(k)})</li>`).join("");
+const cnt=k=>P.filter(o=>o.k===k).length,cq=k=>Q.filter(o=>o.k===k).length;
+document.getElementById("toc").innerHTML=T.map(([k,n])=>`<li><a href="#t-${k}">${esc(n)}</a> (${cnt(k)}${cq(k)?`, ${cq(k)} coming`:""})</li>`).join("");
 document.getElementById("nav").innerHTML=T.map(([k,n])=>`<a href="#t-${k}">${esc(n)}</a>`).join("");
 
 /* tracks */
@@ -52,8 +54,8 @@ const draw=q=>{
     const rows=D.filter(o=>o.k===k&&(!q||(o.t+" "+o.h+" "+lab(o)).toLowerCase().includes(q)));
     const rel=D.filter(o=>(o.x||[]).includes(k)&&(!q||(o.t+" "+o.h+" "+lab(o)).toLowerCase().includes(q)));
     total+=rows.length;if(!rows.length&&!rel.length)return"";
-    return `<section class="track${k==="J"?" work":""}" id="t-${k}"><header><span class="tag">${k==="X"?"&#8226;":k}</span><h2>${esc(n)} <small style="font-size:.6em;color:var(--muted);font-weight:400">${rows.length}${rel.length?` + ${rel.length} related`:""}</small></h2><p class="blurb">${esc(b)}</p></header><ol class="list">${rows.map(o=>`<li><span class="p">${esc(lab(o))}</span><div><a href="${esc(o.u)}">${esc(o.t)}</a>${o.h?`<p class="h">${esc(o.h)}</p>`:""}${o.x&&o.x.length?`<p class="also">Also in ${o.x.map(k=>`<a href="#t-${k}">${esc(NM[k])}</a>`).join(", ")}</p>`:""}</div><span class="d">${fmt(o.d)}</span></li>`).join("")}</ol>${rel.length?`<div class="rel"><h3>Also relevant here</h3><ul>${rel.map(o=>`<li><a href="${esc(o.u)}">${esc(o.t)}</a> <span>${esc(lab(o))}, filed under <a href="#t-${o.k}">${esc(NM[o.k])}</a></span></li>`).join("")}</ul></div>`:""}</section>`}).join("");
-  empty.hidden=total>0;count.textContent=q?`${total} of ${D.length} essays`:`${D.length} essays`;
+    return `<section class="track${k==="J"?" work":""}" id="t-${k}"><header><span class="tag">${k==="X"?"&#8226;":k}</span><h2>${esc(n)} <small style="font-size:.6em;color:var(--muted);font-weight:400">${(()=>{const np=rows.filter(o=>!o.q).length,nq=rows.length-np;return np+" posted"+(nq?" · "+nq+" coming":"")+(rel.length?" · "+rel.length+" related":"")})()}</small></h2><p class="blurb">${esc(b)}</p></header><ol class="list">${rows.map(o=>`<li${o.q?' class="q"':""}><span class="p">${esc(lab(o))}</span><div>${o.q?`<span class="qt">${esc(o.t)}</span>`:`<a href="${esc(o.u)}">${esc(o.t)}</a>`}${o.h?`<p class="h">${esc(o.h)}</p>`:""}${o.x&&o.x.length?`<p class="also">Also in ${o.x.map(k=>`<a href="#t-${k}">${esc(NM[k])}</a>`).join(", ")}</p>`:""}</div><span class="d">${o.q?"Coming "+fmt(o.d):fmt(o.d)}</span></li>`).join("")}</ol>${rel.length?`<div class="rel"><h3>Also relevant here</h3><ul>${rel.map(o=>`<li>${o.q?`<span class="qt">${esc(o.t)}</span>`:`<a href="${esc(o.u)}">${esc(o.t)}</a>`} <span>${esc(lab(o))}${o.q?", coming "+esc(fmt(o.d)):""}, filed under <a href="#t-${o.k}">${esc(NM[o.k])}</a></span></li>`).join("")}</ul></div>`:""}</section>`}).join("");
+  empty.hidden=total>0;count.textContent=q?`${total} of ${D.length} essays and queued parts`:`${P.length} essays posted · ${Q.length} queued`;
 };
 draw("");
 document.getElementById("q").addEventListener("input",e=>draw(e.target.value));

@@ -7,6 +7,8 @@
   python3 src/ledgers/asimov/build_ledger.py build [artifact_out.html]
       writes src/ledgers/asimov-gap-ledger.html for the archive and, if given, the page for the live artifact
 
+Queued (not yet posted) parts come from queued.json, which queue_sync.py refreshes from the queue page.
+
 Tracks: A Big Questions, B Containment Files, C Washington/Lobby/Money, D Builders, E China & World,
 F Work/Skill/Cognitive Cost, G Truth/Elections/Information, H Harms Close to Home, I Risk Debate,
 J Pushback, K Minds/Morals/Machine, L Writing With the Machine, X Dispatches.
@@ -44,7 +46,16 @@ elif cmd == "add":
     p = next(p for p in pending() if p["slug"] == slug)
     d = load(); d.append(entry(p, k, also)); save(d); print("added", p["title"], "->", k, also)
 else:
-    d = json.dumps(load(), ensure_ascii=False)
+    posted = load()
+    have = {int(o["p"]) for o in posted if str(o["p"]).isdigit()}
+    qf = os.path.join(HERE, "queued.json")
+    queued = json.load(open(qf, encoding="utf-8")) if os.path.exists(qf) else []
+    skipped = [o for o in queued if not o.get("k")]
+    queued = sorted([dict(d=o["d"], t=o["t"], u="", h="", p=str(o["n"]), k=o["k"], q=1, **({"x": o["x"]} if o.get("x") else {}))
+                     for o in queued if o.get("k") and o["n"] not in have], key=lambda o: int(o["p"]))
+    for o in skipped:
+        print("not shown, needs a track (queue_sync.py setq):", o["n"], o["t"])
+    d = json.dumps(sorted(posted, key=lambda o: o["d"]) + queued, ensure_ascii=False)
     rd = lambda f: open(os.path.join(HERE, f), encoding="utf-8").read()
     page = rd("head.html") + rd("body.html") + rd("script.js").replace("__DATA__", d)
     if len(sys.argv) > 2:
@@ -52,4 +63,4 @@ else:
     # the archive adds its own sticky bar at the top; move the ledger's search bar below it
     arch = page.replace("</head>", "<style>.bar{top:34px}</style>\n</head>", 1)
     open(os.path.join(HERE, "..", "asimov-gap-ledger.html"), "w", encoding="utf-8").write(arch)
-    print("built", len(load()), "entries")
+    print("built", len(posted), "posted and", len(queued), "queued entries")
