@@ -42,6 +42,13 @@
   "about": "The Social Security Solvency and Fairness Act of 2027: a neighbour's draft bill, section by section, with estimates."
  },
  {
+  "file": "asimov-gap-ledger",
+  "title": "The Asimov Gap: A Thematic Ledger",
+  "slug": "G2iLM5dGNtDd3W7n2mDTxq",
+  "series": "The Asimov Gap",
+  "about": "Every essay in The Asimov Gap, sorted by the question it asks rather than the day it appeared, with a start-here list and a search box."
+ },
+ {
   "title": "The Overlord Ledger",
   "external": "https://claude.ai/artifact/V6AP713EhiGr3QdKzzQKDL",
   "about": "Kept as a live page in Claude; opens there."
