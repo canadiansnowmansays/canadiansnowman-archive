@@ -263,7 +263,7 @@ document.querySelectorAll('.order button').forEach(b => b.addEventListener('clic
         ser = l.get("series")
         ser_link = f' · <a href="../sections/{sslug(ser)}/">{e(meta.get(ser, {}).get("short", ser))}</a>' if ser in by else ""
         if l.get("file"):
-            href, live = f'{l["file"]}/', f' · <a href="https://claude.ai/artifact/{l["slug"]}">Live version in Claude</a>'
+            href, live = f'{l["file"]}/', (f' · <a href="{l.get("live") or "https://claude.ai/artifact/" + l["slug"]}">Live version in Claude</a>' if (l.get("live") or l.get("slug")) else "")
         else:
             href, live = l["external"], ""
         items.append(f'<li><h3><a href="{e(href)}">{e(l["title"])}</a></h3><p>{e(l["about"])}</p><p class="meta">{ser_link.lstrip(" ·")}{live}</p></li>')
