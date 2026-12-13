@@ -1122,9 +1122,9 @@
 },
 {
 "d": "2026-11-23",
-"t": "Dispatch No. 3",
+"t": "The Jockey and the Horse",
 "u": "https://canadiansnowmansays.substack.com/p/the-asimov-gap-dispatch-no-3",
-"h": "The Jockey and the Horse: an Anthropic mathematician says he and Claude have proved the Riemann hypothesis, unsolved since 1859. Experts think it is probably right. Nobody yet fully understands why.",
+"h": "An Anthropic mathematician says he and Claude have proved the Riemann hypothesis, unsolved since 1859. Experts think it is probably right. Nobody yet fully understands why.",
 "p": "Dispatch",
 "k": "X"
 },
@@ -1308,5 +1308,13 @@
 "h": "Anthropic says small A.I. models may soon copy themselves across smart ovens and cheap TV boxes. A kill switch needs a building. A worm living in a million appliances has none.",
 "p": "145",
 "k": "B"
+},
+{
+"d": "2026-12-13",
+"t": "Twelve Questions",
+"u": "https://canadiansnowmansays.substack.com/p/the-asimov-gap-twelve-questions",
+"h": "The Times editorial board asked readers twelve questions about governing A.I. After 145 parts, this series has evidence for most of the answers, and an honest doubt about a few.",
+"p": "146",
+"k": "C"
 }
 ]

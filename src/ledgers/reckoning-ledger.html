@@ -108,7 +108,7 @@ details p{margin:6px 0 0}
 <header>
   <div class="kicker"><span class="live"><i aria-hidden="true"></i>Live ledger</span>He Loves War: The Hegseth Files · Companion ledger</div>
   <h1>The Reckoning Ledger</h1>
-  <p class="updated">Edition 3 · Last updated <time datetime="2026-11-25">25 November 2026</time> · Updated as Congress, the courts and the Pentagon act</p>
+  <p class="updated">Edition 3 · Last updated <time datetime="2026-12-09">9 December 2026</time> · Updated as Congress, the courts and the Pentagon act</p>
   <p class="dek">On 10 November 2026 the House voted to send Thomas Massie's eight articles of impeachment to committee instead of debating them. The questions behind those articles remain open. This ledger sets them out as a working agenda for the Democratic Congress that takes office in January 2027. Each entry names what Hegseth did, what Congress can do about it, which lever moves it, and whether Republicans are likely to help.</p>
 </header>
 
@@ -123,6 +123,7 @@ details p{margin:6px 0 0}
   <h2>Update log</h2>
   <p style="margin:0 0 6px;color:var(--muted)">This ledger is a living document. Entries are added, revised and re-statused as hearings are held, riders are attached, courts rule and the Pentagon acts. The newest change is listed first.</p>
   <ul>
+    <li><time datetime="2026-12-09">9 Dec 2026</time> · New section, Allies, with a new entry: "Stop using joint exercises to punish Canada". Hegseth's classified November memo restricting contact with the Canadian military has grown into plans, reported by The New York Times on 7 December, to remove Canadian forces from some US-hosted exercises and war games. NORAD, NATO and intelligence sharing are exempt. 25 entries.</li>
     <li><time datetime="2026-11-25">25 Nov 2026</time> · "Cut off funds for unauthorised war with Iran" updated: the Senate rejected a House-passed Iran war-powers resolution 51–48 on 19 November, and four Democratic senators have tied their votes on the 11 December stopgap to limits on war funding. "Decide impeachment on the record" updated: Hegseth's first chief of staff, Joe Kasper, called on him to resign (23 November), and Massie has turned from impeachment to forcing a mid-December Iran war-powers vote (H.Con.Res. 126). 24 entries.</li>
     <li><time datetime="2026-11-18">18 Nov 2026</time> · "Hear from the fired commanders" updated: the April firing of Army chief of staff Gen. Randy George, and the 17 November nomination of Hegseth's former aide Gen. Christopher LaNeve to replace him, now before Senate Armed Services. "Condition the $1.5 trillion budget" updated with the $350 billion reconciliation push and the 11 December funding deadline. 24 entries.</li>
     <li><time datetime="2026-11-16">16 Nov 2026</time> · Edition 3. Senate tile corrected to at least 55 Democratic seats. Referral tile now notes the 11 absent Democrats, whose votes would have defeated the motion on paper. "Decide impeachment on the record" updated: Trump publicly backed Hegseth after his defiant 10 November news conference, having spent weeks asking outside advisers whether to replace him (The Atlantic, 16 Nov). 24 entries.</li>
@@ -195,6 +196,9 @@ details p{margin:6px 0 0}
     <li>Military.com, Haley Fuller, "Massie Pivots from Hegseth Impeachment to Lame-Duck Iran War Powers Vote", 23 Nov 2026.</li>
     <li>Air &amp; Space Forces Magazine, Greg Hadley, "After Midterms, Congress Returns to Reckon with Defense Funding, NDAA", 9 Nov 2026.</li>
     <li>Defense One, Shaun McDougall, "Blue wave presages a defense-spending showdown", 6 Nov 2026.</li>
+    <li>The Washington Post, Dan Lamothe and Noah Robertson, "In secret memo, Hegseth restricts U.S.-Canada defense relationship", 21 Nov 2026.</li>
+    <li>The Globe and Mail, "No change to Canada-U.S. defence co-operation, military sources say", Nov 2026.</li>
+    <li>The New York Times, Matina Stevis-Gridneff and Jane Bradley, "U.S. Plans to Oust Canadian Military From Key American-Led Exercises", 7 Dec 2026.</li>
   </ol>
   <p>Proposals in this ledger are editorial suggestions, not drafted legislation. Casualty and strike figures are as stated in the cited source; several are disputed. Statuses show where each entry stood at the edition date above.</p>
 </section>
@@ -323,6 +327,13 @@ const ITEMS = [
  fix:"Release the report, and use the NDAA to protect civilian faculty tenure and academic freedom at the academies and war colleges.",
  lev:["NDAA","Oversight"],g:"split",pr:3,
  why:"Members who nominate cadets to the academies have a stake in what they are taught. See Part IX of the series, The Magic Marker."},
+
+// ---------- ALLIES ----------
+{p:"Allies",k:"reverse",t:"Stop using joint exercises to punish Canada",
+ did:"Signed a classified memo in November 2026, drafted months earlier, that bars Department of War personnel from Canadian-hosted receptions, ceremonies and conferences in the United States, Canadian embassy receptions included. A Pentagon briefing card dated 23 November and a press-office email of 3 December say that selected combatant commands will remove Canadian forces from US-hosted exercises and war games; which ones is classified. NORAD, NATO operations and defence intelligence sharing are exempt. The stated reason is Canada's 'defense underinvestment, military readiness and capability shortfalls', although Canada reached NATO's 2 per cent target in March. On 20 November Trump said Canadians 'feel emboldened' over trade. Two senior Defense officials, speaking anonymously to Canadian reporters, threatened 'significant measures' and urged Canada to buy the F-35 as it weighs the jet against Sweden's Gripen. A Five Eyes official says US intelligence sharing with Canada has already thinned over the past year.",
+ fix:"Require the Pentagon to tell the Armed Services Committees which exercises Canada is being removed from, and why. Use the NDAA to require advance notice and a written readiness justification before any treaty ally is excluded from US-hosted exercises. Hold a hearing on whether the exclusions are tied to the fighter purchase or the trade talks.",
+ lev:["Oversight","NDAA"],g:"ally",pr:2,
+ why:"Senators of both parties, led by Republican Mike Rounds, spent the 21 November Halifax Security Forum assuring Canadian counterparts that the memo would have a 'negligible impact'; sixteen days later the exercise plans became public. Northern-border Republicans campaigned in the midterms on ending the fight with Canada, and Canadian forces have trained and fought beside American troops for decades, including in Afghanistan, where at least 158 Canadians were killed. Joint exercises are where readiness is built, so excluding an ally for poor readiness undercuts the Pentagon's own argument. Using training to push an arms sale may also cost the F-35 its Canadian order. See The Sovereign Country, Part XI, Benched."},
 
 // ---------- ACCOUNTABILITY ----------
 {p:"The Secretary himself",k:"build",t:"Decide impeachment on the record",
