@@ -7,11 +7,11 @@
 .mast .stats b{display:block;font-family:Newsreader,Georgia,serif;font-size:34px;line-height:1}
 .mast .stats span{font-size:13px;opacity:.85}
 .cad h3{font-size:18px;margin-bottom:10px}
-.bars{display:grid;grid-template-columns:repeat(13,minmax(0,1fr));gap:5px;align-items:end;height:170px;border-bottom:1px solid currentColor;padding-bottom:2px}
+.bars{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:5px;align-items:end;height:170px;border-bottom:1px solid currentColor;padding-bottom:2px}
 .bars div{background:light-dark(rgba(255,255,255,.55),rgba(15,22,25,.45));border-radius:3px 3px 0 0;position:relative}
 .bars div.hi{background:light-dark(#fff,#0f1619)}
 .bars div i{position:absolute;top:-19px;left:0;right:0;text-align:center;font-style:normal;font-size:12px;font-weight:600}
-.lbl{display:grid;grid-template-columns:repeat(13,minmax(0,1fr));gap:5px;font-size:11px;text-align:center;margin-top:4px;opacity:.85}
+.lbl{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:5px;font-size:11px;text-align:center;margin-top:4px;opacity:.85}
 .cad p{font-size:13px;margin:10px 0 0;opacity:.85}
 @media(max-width:760px){.mast .wrap{grid-template-columns:minmax(0,1fr)}}
 </style>
