@@ -14,6 +14,8 @@ F Work/Skill/Cognitive Cost, G Truth/Elections/Information, H Harms Close to Hom
 J Pushback, K Minds/Morals/Machine, L Writing With the Machine, X Dispatches.
 """
 import json, os, re, sys
+from datetime import datetime
+from zoneinfo import ZoneInfo
 HERE = os.path.dirname(os.path.abspath(__file__))
 DATA = os.path.join(HERE, "data.json")
 POSTS = os.path.join(HERE, "..", "..", "data", "posts.json")
@@ -58,6 +60,9 @@ else:
     d = json.dumps(sorted(posted, key=lambda o: o["d"]) + queued, ensure_ascii=False)
     rd = lambda f: open(os.path.join(HERE, f), encoding="utf-8").read()
     page = rd("head.html") + rd("body.html") + rd("script.js").replace("__DATA__", d)
+    # the "Last updated" line at the top carries the date of this build, Toronto time
+    now = datetime.now(ZoneInfo("America/Toronto"))
+    page = page.replace("__UPDATED__", f"{now.day} {now:%B %Y}", 1)
     if len(sys.argv) > 2:
         open(sys.argv[2], "w", encoding="utf-8").write(page)
     # the archive adds its own sticky bar at the top; move the ledger's search bar below it
