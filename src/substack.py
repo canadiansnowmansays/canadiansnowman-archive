@@ -1,6 +1,7 @@
 """Read Stephen's public Substack archive (no login needed)."""
 import json
 import time
+import urllib.error
 import urllib.parse
 import urllib.request
 
@@ -42,6 +43,20 @@ def archive(stop_at=None, max_pages=1000, pub=None):
 def post(slug, pub=None):
     """One post with its full body_html."""
     return _get(f"{pub or PUB}/api/v1/posts/{urllib.parse.quote(slug)}")
+
+
+def last_changed(pub=None):
+    """{slug: "YYYY-MM-DD"}: the day each post was last changed, from the public
+    sitemap. None if the publication has no sitemap."""
+    import re
+    req = urllib.request.Request(f"{pub or PUB}/sitemap.xml", headers={"User-Agent": UA})
+    try:
+        t = urllib.request.urlopen(req, timeout=60).read().decode("utf-8", "replace")
+    except urllib.error.HTTPError as e:
+        if e.code == 404:
+            return None
+        raise
+    return dict(re.findall(r"<loc>[^<]*/p/([^<]+)</loc><lastmod>(\d{4}-\d\d-\d\d)", t))
 
 
 def feed(pub=None):

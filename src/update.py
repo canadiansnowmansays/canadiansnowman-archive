@@ -3,7 +3,9 @@
 Usage:
   python src/update.py          add essays published since the last run
   python src/update.py --full   also re-check every essay's title, subtitle and
-                                series, and refresh series descriptions/images
+                                series, refresh series descriptions/images, and
+                                re-copy any essay revised on Substack since the
+                                archive last read it
 
 Runs automatically on GitHub (see .github/workflows/publish.yml).
 """
@@ -11,11 +13,13 @@ import json
 import os
 import re
 import sys
+import time
 import urllib.request
+from datetime import datetime, timezone
 
 sys.path.insert(0, os.path.dirname(__file__))
 from clean import clean  # noqa: E402
-from substack import PUB, UA, archive, feed, post  # noqa: E402
+from substack import PUB, UA, archive, feed, last_changed, post  # noqa: E402
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 DATA = os.path.join(HERE, "data")
@@ -71,6 +75,15 @@ PUBLICATIONS = [
 ]
 
 
+# Essays with no "synced" date came from the export of late November 2026, or were
+# fetched in the weeks after it: compare them from here (or their post date, if later).
+BASELINE = "2026-11-23"
+
+
+def today():
+    return datetime.now(timezone.utc).strftime("%Y-%m-%d")
+
+
 def to_post(api, pubinfo):
     pub = pubinfo["url"]
     html_body = api.get("body_html") or ""
@@ -89,6 +102,7 @@ def to_post(api, pubinfo):
         "cover": cover or api.get("cover_image") or "",
         "words": words or api.get("wordcount") or 0,
         "section": pubinfo["series"] or (api.get("section_name") or "").strip(),
+        "synced": today(),
     }
     if pub != PUB:
         p["pub"] = pub
@@ -140,6 +154,46 @@ def update_pub(pubinfo, known, full):
     return added
 
 
+def refresh_revised(pubinfo, known):
+    """Re-copy the text of every essay changed on Substack since it was last read here."""
+    pub = pubinfo["url"]
+    mine = [p for p in known.values() if p.get("pub", PUB) == pub]
+    changed_on = last_changed(pub)  # None: no sitemap, so re-read them all
+    revised, failed = [], []
+    for p in mine:
+        if changed_on is not None:
+            # Same-day counts as changed: the sitemap gives days, not times
+            if changed_on.get(p["slug"], "") < (p.get("synced") or max(BASELINE, p["date"][:10])):
+                continue
+        try:
+            api = post(p["slug"], pub)
+            html_body = api.get("body_html") or ""
+            if api.get("audience", "everyone") != "everyone" or not html_body.strip():
+                raise ValueError("no full public text")  # never replace a good copy with a stub
+            body, cover, words = clean(html_body)
+        except Exception as e:
+            failed.append(f"{p['slug']} ({e})")
+            continue
+        f = os.path.join(DATA, "posts", p["num"] + ".html")
+        old = open(f, encoding="utf-8").read() if os.path.exists(f) else ""
+        if body != old:
+            with open(f, "w", encoding="utf-8") as fh:
+                fh.write(body)
+            revised.append(f"{p['title']} ({p.get('words', 0)} -> {words} words)")
+            p["words"] = words or p.get("words", 0)
+        p["cover"] = cover or api.get("cover_image") or p.get("cover", "")
+        for k in ("title", "subtitle"):
+            if (api.get(k) or "").strip():
+                p[k] = api[k].strip()
+        p["synced"] = today()
+        time.sleep(0.4)
+    print(f"{pub}: {len(revised)} revised essay(s) re-copied")
+    for r in revised:
+        print("  revised:", r)
+    if failed:
+        print("  could not re-read (old copy kept):", "; ".join(failed))
+
+
 def main(full=False):
     posts = json.load(open(PJ, encoding="utf-8"))
     known = {p["num"]: p for p in posts}
@@ -149,6 +203,11 @@ def main(full=False):
             added += update_pub(pubinfo, known, full)
         except Exception as e:
             print(f"{pubinfo['url']}: not updated ({e})")
+        if full:
+            try:
+                refresh_revised(pubinfo, known)
+            except Exception as e:
+                print(f"{pubinfo['url']}: revised essays not checked ({e})")
     posts = sorted(known.values(), key=lambda p: p["date"])
     json.dump(posts, open(PJ, "w", encoding="utf-8"), ensure_ascii=False, indent=0)
     try:
