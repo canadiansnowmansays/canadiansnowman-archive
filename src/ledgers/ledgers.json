@@ -57,6 +57,34 @@
     "about": "The Sanders–Casar bill (S. 5493 / H.R. 10538) read section by section, with the author's proposed amendments: contained and capped, not paused."
   },
   {
+    "file": "veto-ledger",
+    "title": "The Veto Ledger",
+    "slug": "4TJwvBFBdLsLq5MUu838VQ",
+    "series": "When Democracy Fights Back",
+    "about": "Every bill Donald Trump has vetoed in both terms: what it did, why he said no, and how close Congress came to overruling him."
+  },
+  {
+    "file": "compliance-ledger",
+    "title": "The Compliance Ledger",
+    "slug": "MCAJxMk8JTvMXmeyhuH6Br",
+    "series": "The Epstein Files",
+    "about": "What the two Epstein files laws require of the U.S. Justice Department, what it has done, and who is making it answer."
+  },
+  {
+    "file": "precedent-ledger",
+    "title": "The Precedent Ledger",
+    "slug": "D5zL9gDobEd64dje5AbtGZ",
+    "series": "The Rule of Five",
+    "about": "The precedents the Roberts Court has overruled or hollowed out, the cases pending this term, and the emergency orders decided without argument."
+  },
+  {
+    "file": "break-even-ledger",
+    "title": "The Missing Workers: The Break-Even Ledger",
+    "slug": "JqFHu6hFBxrLc7wozmJoX3",
+    "series": "The Missing Workers",
+    "about": "How many jobs the U.S. economy needs each month to hold unemployment steady, set against what it is actually adding."
+  },
+  {
     "title": "The Overlord Ledger",
     "external": "https://claude.ai/artifact/V6AP713EhiGr3QdKzzQKDL",
     "about": "Kept as a live page in Claude; opens there."

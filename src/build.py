@@ -267,7 +267,7 @@ document.querySelectorAll('.order button').forEach(b => b.addEventListener('clic
         else:
             href, live = l["external"], ""
         items.append(f'<li><h3><a href="{e(href)}">{e(l["title"])}</a></h3><p>{e(l["about"])}</p><p class="meta">{ser_link.lstrip(" ·")}{live}</p></li>')
-    body = f"""<header class="serieshead"><h1>Public ledgers</h1><p class="meta">The running records behind the series: what was undone, what can be repaired, and the draft bills offered from north of the border. Copies here are refreshed daily from the live versions.</p></header>
+    body = f"""<header class="serieshead"><h1>Public ledgers</h1><p class="meta">The running records behind the series: what was undone, what can be repaired, and the draft bills offered from north of the border. Copies here are refreshed weekly from the live versions.</p></header>
 <ul class="ledgers">{''.join(items)}</ul>"""
     write("ledgers/index.html", page("../", f"Ledgers · {SITE_NAME}", body, active="Ledgers"))
 

@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en-CA"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Compliance Ledger</title>
+<meta name="claude:search" content="A ledger of what two Epstein files laws require of the U.S. Justice Department and what it has done. Each duty has a status, the evidence and sources. Also lists the department’s own legal moves against the laws, releases, official claims set against the record, court cases and upcoming dates. Filter by law or status. Other names: transparency tracker, compliance scorecard.">
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#e7e4df,#171513);--sf:light-dark(#fff,#211e1b);--ink:light-dark(#161412,#f0ece6);--mut:light-dark(#5d5750,#aaa299);--rule:light-dark(#cdc8c0,#3b3631);--red:light-dark(#b8301a,#ff7a5f);--ok:light-dark(#1d6b48,#63c795);--wait:light-dark(#8a5a00,#f0b64a);--tr:light-dark(#cfc9c0,#38332e)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Schibsted Grotesk",system-ui,sans-serif;overflow-x:clip;padding:32px max(4vw,16px) 64px}
+main{max-width:1160px;margin:auto}h1{font-size:clamp(36px,6vw,52px);line-height:1.05;margin:4px 0 12px;letter-spacing:-.02em}
+h2{font-size:24px;line-height:1.2;margin:0 0 8px}h3{font-size:14px;margin:0 0 2px}p{margin:0 0 12px;max-width:70ch}a{color:var(--red);overflow-wrap:anywhere}
+.mut{color:var(--mut);font-size:14px}section{padding:32px 0 0}
+</style></head><body><main>
+<style>
+.top{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:32px;align-items:end;border-bottom:3px solid var(--ink);padding-bottom:24px}
+.late b{display:block;font-size:clamp(72px,13vw,128px);line-height:.9;color:var(--red);letter-spacing:-.04em;font-variant-numeric:tabular-nums}
+.score{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px;padding-top:24px}.score div{border-top:3px solid var(--c);padding-top:6px}.score b{display:block;font-size:36px;line-height:1;font-variant-numeric:tabular-nums}.score span{font-size:14px}
+.bar{display:flex;height:52px;margin:10px 0;background:var(--tr)}.bar i{font-style:normal;font-weight:700;font-size:15px;line-height:1.15;display:flex;align-items:center;padding:0 12px}.bar .a{width:58.33%;background:var(--ink);color:var(--bg)}
+@media(max-width:760px){.top{grid-template-columns:minmax(0,1fr)}.score{grid-template-columns:repeat(3,minmax(0,1fr))}}
+</style>
+<div class="top"><div><p class="mut">Verified 19 December 2026. Companion to <a href="https://canadiansnowmansays.substack.com/p/the-epstein-files-the-attachments" target="_blank" rel="noopener">The Epstein Files</a>.</p><h1>The Compliance Ledger</h1><p>Two laws tell the U.S. Justice Department to open its Epstein files. This ledger tracks what each one requires, what the department has done, and who is making it answer.</p></div><div class="late"><b id="days">365</b>days since the first deadline, 19 December 2025</div></div>
+<div class="score" id="score"></div>
+<section><h2>About 3.5 million pages are out, of roughly 6 million</h2><div class="bar"><i class="a">3.5 million released</i><i>About 2.5 million not</i></div><p>The department has acknowledged that about 6 million pages might qualify, and that it held back more than 2 million. It says it over-collected, and that the rest are duplicates, privileged, unrelated, or covered by the law’s exceptions. About 200,000 pages were withheld or redacted as privileged. The second law takes most of those privileges away.</p><p class="mut">Sources: <a href="https://www.justice.gov/opa/pr/department-justice-publishes-35-million-responsive-pages-compliance-epstein-files" target="_blank" rel="noopener">Justice Department, January 30, 2026</a>; <a href="https://www.dailyherald.com/2026/12/17/epstein-files-justice-department/" target="_blank" rel="noopener">Daily Herald, December 17, 2026</a>; <a href="https://www.ibtimes.co.uk/missing-epstein-records-justice-department-disclosure-1837800" target="_blank" rel="noopener">IBTimes UK, December 2026</a>; <a href="https://en.wikipedia.org/wiki/Epstein_files" target="_blank" rel="noopener">Wikipedia, on the 6 million figure</a>.</p></section>
+<style>
+.ctl{display:flex;flex-wrap:wrap;gap:10px;align-items:end;padding:8px 0 14px}label{font-size:14px;display:grid;gap:3px}input,select{font:inherit;min-height:44px;padding:8px 10px;border:1px solid var(--rule);background:var(--sf);color:var(--ink);border-radius:3px}#c{margin-left:auto;font-size:14px}:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.row{background:var(--sf);border:1px solid var(--rule);margin-bottom:8px}.row summary{cursor:pointer;list-style:none;display:grid;grid-template-columns:34px minmax(0,3fr) minmax(0,1.4fr) 130px;gap:14px;padding:14px 16px;align-items:center}.row summary::-webkit-details-marker{display:none}.row summary:hover{background:color-mix(in srgb,var(--red) 6%,var(--sf))}
+.no{font-size:20px;font-weight:700;color:var(--mut)}.ti{font-weight:700;line-height:1.3}.out{font-weight:700;color:var(--k)}
+.more{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 32px;padding:16px;border-top:1px solid var(--rule)}.more p{margin:0}.w{grid-column:1/-1}
+@media(max-width:760px){.more{grid-template-columns:minmax(0,1fr)}.row summary{grid-template-columns:28px minmax(0,1fr);gap:4px 10px}.row summary>*:nth-child(n+3){grid-column:2}label{flex:1 1 140px}#c{margin:0}}
+</style>
+<section><h2>What the laws require</h2><p>Open any row for the evidence. Statuses are this ledger’s reading of the public record, not court findings, unless the row says so.</p>
+<div class="ctl"><label for="q">Search<input id="q" type="search" placeholder="privilege, survivors"></label><label for="l">Law<select id="l"><option value="">Both</option><option value="1">First, 2025</option><option value="2">Second, 2026</option></select></label><label for="o">Status<select id="o"><option value="">All</option><option>Met</option><option>Missed</option><option>Disputed</option><option>In court</option><option>Clock running</option><option>Waiting</option></select></label><span id="c" aria-live="polite"></span></div><div id="list"></div></section>
+<style>
+.li{display:grid;grid-template-columns:150px minmax(0,1fr);gap:4px 24px;padding:14px 0;border-top:1px solid var(--rule)}.li p{margin:0 0 4px}.li>b{font-variant-numeric:tabular-nums}
+.vs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 32px;padding:16px 0;border-top:1px solid var(--rule)}.vs p{margin:0}
+footer{margin-top:32px;border-top:3px solid var(--ink);padding-top:16px;font-size:14px;color:var(--mut)}
+@media(max-width:760px){.li,.vs{grid-template-columns:minmax(0,1fr)}.vs{gap:12px}}
+</style>
+<style>
+.ft{display:grid;grid-template-columns:150px minmax(0,1fr) 150px;gap:4px 24px;padding:14px 0;border-top:1px solid var(--rule)}.ft p{margin:0 0 4px}.ft .out{order:3}.ft div{order:2}
+@media(max-width:760px){.ft{grid-template-columns:minmax(0,1fr)}.ft .out{order:2}.ft div{order:3}}
+</style>
+<section><h2>The department’s legal fight</h2><p>The main steps the attorney general’s department has taken in court to resist these two laws, or has said it will take. Newest first.</p><p><b id="tally"></b></p><div id="fight"></div></section>
+<section><h2>What to watch next</h2><div id="next"></div></section>
+<section><h2>What they said, and what the record shows</h2><div id="claims"></div></section>
+<section><h2>In the courts</h2><div id="courts"></div></section>
+<section><h2>What has been released</h2><p>Counts mix files, documents and pages, as each was reported, so they cannot be added up.</p><div id="rel"></div></section>
+<section><h2>Oversight</h2><div id="over"></div></section>
+<footer><p>This ledger tracks the government’s conduct. It does not list people who appear in the files, because being mentioned is not an accusation of a crime, and it does not name survivors. For the documents themselves, see the <a href="https://www.cbsnews.com/newyork/live-updates/epstein-files-released-2025" target="_blank" rel="noopener">CBS News</a> and <a href="https://couriernewsroom.com/?p=6017" target="_blank" rel="noopener">Courier</a> databases.</p><p>The laws: <a href="https://www.govinfo.gov/content/pkg/PLAW-119publ38/html/PLAW-119publ38.htm" target="_blank" rel="noopener">Epstein Files Transparency Act, Public Law 119-38</a>; <a href="https://www.govinfo.gov/content/pkg/BILLS-119hr185enr/html/BILLS-119hr185enr.htm" target="_blank" rel="noopener">Epstein Files Transparency Act II, H.R. 185 as enrolled</a>.</p><p>Kept by Stephen Gordon, CanadianSnowmanSays, in open collaboration with Claude.</p></footer>
+</main>
+<script>
+{
+const S={
+ I:["Epstein Files Transparency Act, text","https://www.govinfo.gov/content/pkg/PLAW-119publ38/html/PLAW-119publ38.htm"],
+ II:["Epstein Files Transparency Act II, text","https://www.govinfo.gov/content/pkg/BILLS-119hr185enr/html/BILLS-119hr185enr.htm"],
+ W:["Wikipedia, Epstein Files Transparency Act","https://en.wikipedia.org/wiki/Epstein_Files_Transparency_Act"],
+ DOJ:["Justice Department, January 30, 2026","https://www.justice.gov/opa/pr/department-justice-publishes-35-million-responsive-pages-compliance-epstein-files"],
+ L:["Bondi and Blanche, Section 3 report, February 14, 2026","https://static.foxnews.com/foxnews.com/content/uploads/2026/02/efta-final-letter.pdf"],
+ FOX:["Fox News, February 14, 2026","https://www.foxnews.com/us/ag-pam-bondi-announces-all-epstein-files-released-listing-high-profile-names"],
+ NYT:["The New York Times, via The Seattle Times, December 2026","https://www.seattletimes.com/nation-world/nation-politics/these-documents-are-missing-from-the-epstein-files-analysis/"],
+ AX:["Axios, December 23, 2025","https://www.axios.com/2025/12/23/epstien-files-read-search-doj-library-apps"],
+ CBS:["CBS News, via Yahoo, December 19, 2026","https://www.yahoo.com/news/politics/articles/blanche-says-doj-challenge-epstein-185116846.html"],
+ INQ:["The Philadelphia Inquirer, December 18, 2026","https://www.inquirer.com/news/nation-world/epstein-files-law-trump-lawsuit-victims-blanche-delay-release-redactions-special-master-20261218.html"],
+ BL:["Unusual Whales, citing Bloomberg, December 19, 2026","https://unusualwhales.com/news/epstein-victims-sue-doj-exposed-survivors-names-blanche"],
+ TO:["Truthout, December 18, 2026","https://truthout.org/articles/epstein-survivors-sue-doj-dem-lawmaker-demands-ag-blanche-release-more-files/"],
+ CR:["Congressional Record, December 1, 2026","https://www.govinfo.gov/content/pkg/CREC-2026-12-01/html/CREC-2026-12-01-pt1-PgH6451.htm"],
+ IB:["IBTimes UK, December 2026","https://www.ibtimes.co.uk/missing-epstein-records-justice-department-disclosure-1837800"],
+ FR:["Rep. Friedman’s letter, February 26, 2026","https://friedman.house.gov/sites/evo-subsites/friedman.house.gov/files/evo-media-document/rep-friedman-epstein-files-oversight-letter.pdf"],
+ AP:["Associated Press, via CNBC, March 5, 2026","https://www.cnbc.com/2026/03/05/justice-department-publishes-missing-epstein-files-involving-uncorroborated-claim-about-trump.html"],
+ T:["TIME, December 2, 2026","https://time.com/article/2026/12/02/epstein-files-transparency-act-ii-house-senate-passed/"],
+ H1:["The Hill, June 2026","https://thehill.com/regulation/court-battles/5941665-doj-epstein-files-lawsuit/"],
+ H2:["The Hill, August 2026","https://thehill.com/regulation/court-battles/6047840-doj-appeals-epstein-files-ruling/"],
+ C6:["CBS News, June 2026","https://www.cbsnews.com/news/judge-orders-doj-unredact-more-epstein-files-or-explain-why-blanche/"],
+ EW:["EpsteinWiki, case chronology","https://epsteinwiki.com/knowledge-base/katie-phangs-lawsuit-to-force-release-of-the-epstein-files/"],
+ OIG:["Justice Department Inspector General","https://oig.justice.gov/ongoing-work/audit-department-justices-compliance-epstein-files-transparency-act"],
+ OP:["Inspector General’s announcement, April 23, 2026","https://oig.justice.gov/sites/default/files/2026-04/4-23-2026.pdf"],
+ ABC:["ABC News, December 17, 2026","https://abcnews.com/Politics/trump-vetoes-2nd-epstein-files-transparency-act/story?id=138991561"],
+ HL:["The Hill, December 19, 2026","https://thehill.com/homenews/administration/6292093-epstein-files-law-trump-justice-department-constitutionality/"],
+ NR:["The New Republic, December 2026","https://newrepublic.com/post/219183/justice-department-declares-new-epstein-files-transparency-act-unconstitutional"],
+ WS:["The Washington Sun, December 17, 2026","https://www.washingtonsun.com/whitehouse/trump-veto-epstein-transparency-bill-again"],
+ LP:["Last Page First, December 2026","https://lastpagefirst.substack.com/p/the-epstein-files-have-an-index-whats"],
+ MV:["Martin Vasquez, November 2026","https://martindvasquez.substack.com/p/update-katie-phangs-lawsuit-has-todd"],
+ TS:["Travis Jack Stevens, December 2026","https://travisjackstevens.substack.com/p/epstein-files-transparency-act-ii"],
+ YS:["Yahoo News, January 2026","https://www.yahoo.com/news/articles/justice-department-asks-federal-judge-193129571.html"],
+ CH:["Civil Rights Litigation Clearinghouse, docket","https://clearinghouse.net/case/48180/"],
+ EX:["Wikipedia, table of releases","https://en.wikipedia.org/wiki/EpsteinExposed"]
+};
+const D=[
+{l:1,t:"Publish the files by December 19, 2025",b:"Act I, section 2(a)",s:"Missed",r:"Make all unclassified Epstein records public within 30 days of the law’s signing, subject to its exceptions.",d:"Published a first batch on the deadline and said more would follow. The largest release, more than 3 million pages, came six weeks late, on January 30, 2026.",g:"The date has passed, so this status will not change. What is still open is whether the release is complete, in row 2.",x:["I","W","DOJ"]},
+{l:1,t:"Publish everything the law covers",b:"Act I, section 2(a)",s:"Disputed",r:"Release all covered records, holding back only the parts that fall under a listed exception.",d:"Says it has done so, with about 3.5 million pages. It acknowledges withholding more than 2 million.",g:"A New York Times analysis in December 2026 found emails that refer to attachments missing from the public files, and almost nothing from a years-long Drug Enforcement Administration investigation. The department calls its work “herculean transparency”. In June a judge found that a journalist suing over the files was likely to win.",x:["DOJ","NYT","CBS","C6"]},
+{l:1,t:"Make the files searchable and downloadable",b:"Act I, section 2(a)",s:"Disputed",r:"Publish in a “searchable and downloadable format”.",d:"Built a public library with a search bar.",g:"The site itself warned that some documents may not be searchable or may give unreliable results. That was the position in December 2025 and needs a fresh check.",x:["I","AX"]},
+{l:1,t:"Hide nothing to spare embarrassment",b:"Act I, section 2(b)",s:"Disputed",r:"No withholding, delay or redaction for embarrassment, reputational harm or political sensitivity.",d:"Told Congress in February 2026 that nothing was withheld or redacted on those grounds.",g:"A member of Congress who viewed the files that month reported at least hundreds of pages redacted without enough justification. This ledger has found no final court ruling on the point.",x:["I","FOX","FR"]},
+{l:1,t:"Keep survivors’ identities out",b:"Act I, section 2(c)(1), and a New York court order",s:"In court",r:"The law lets the department redact victims’ personal information. A court order also required certification that none was released unredacted.",d:"Later removed about 9,500 documents containing victim information so they could be redacted and restored.",g:"Survivors sued on December 17, 2026. They say the department was given 350 names to protect and left 180 of them exposed in at least one document. It has not yet answered in court.",x:["DOJ","W","INQ","BL"]},
+{l:1,t:"Explain redactions in the Federal Register",b:"Act I, section 2(c)(2)",s:"Disputed",r:"Publish a written justification for redactions in the Federal Register and send it to Congress.",d:"Published its February report to Congress in the Federal Register on August 27, 2026, eight months after the deadline, and said that satisfied this duty.",g:"Critics say one general report is not a justification for the redactions themselves. Congress has since changed the wording, in row 14.",x:["I",["NYU Undergraduate Law Review","https://ulrnyu.org/epstein-files-release"],["Last Page First, December 2026","https://lastpagefirst.substack.com/p/the-epstein-files-have-an-index-whats"]]},
+{l:1,t:"Report to Congress within 15 days",b:"Act I, section 3",s:"Met",r:"Send the Judiciary Committees a report within 15 days of completing the release.",d:"Sent it on February 14, 2026, 15 days after the January 30 release.",g:"The timing is met only if January 30 counts as completion, which critics dispute. The report’s contents are in row 8.",x:["I","L"]},
+{l:1,t:"Give Congress a full list of officials named",b:"Act I, section 3(3)",s:"Disputed",r:"List every government official and politically exposed person named in the released files.",d:"Listed more than 300 names.",g:"The letter says people whose names were redacted as sensitive to law enforcement are left out. Members of both parties criticised the list for mixing close associates with people mentioned in passing.",x:["I","FOX",["The Dupree Report, February 2026","https://www.thedupreereport.com/30455/"]]},
+{l:2,t:"Open the files to members of Congress in 7 days",b:"Act II, section 4(e)(1)(A)",s:"Clock running",r:"Give any member full, unredacted access within 7 calendar days of a written request.",d:"No response reported yet.",g:"Rep. Robert Garcia wrote on December 17, 2026, the day the law took effect. He asked for interview reports, charging memoranda and every document naming the president, and set the deadline at December 24.",x:["II","TO"]},
+{l:2,t:"Fix or justify alleged violations in 30 days",b:"Act II, section 4(e)(1)(B)",s:"Waiting",r:"When a member alleges a violation in writing, remedy it or justify it within 30 calendar days.",d:"Nothing is due yet.",g:"This ledger has found no formal notice under this section so far.",x:["II"]},
+{l:2,t:"Give survivors their own records",b:"Act II, section 4(b)",s:"Waiting",r:"On request, give a victim the unredacted records about them, including FBI interview reports. Other victims’ details may be redacted.",d:"No request or response reported yet.",g:"The law sets no deadline for a reply, but a victim who is refused can sue and have the case expedited.",x:["II"]},
+{l:2,t:"Open the files to state investigators",b:"Act II, section 4(c)",s:"Waiting",r:"Give state attorneys general, district attorneys and other authorised state officers full access for their investigations.",d:"No request or response reported yet.",g:"The bill’s sponsors named New Mexico’s attorney general as someone who would use it.",x:["II","CR"]},
+{l:2,t:"Stop withholding files as privileged",b:"Act II, amending section 2(b)",s:"Waiting",r:"No use of deliberative-process, attorney-client, work-product or law-enforcement privilege, except as the law permits.",d:"Withheld or redacted about 200,000 pages as privileged under the first law.",g:"Attorney General Todd Blanche says the department will fight parts of the new law in court, but has not said which.",x:["II","IB","CBS"]},
+{l:2,t:"Justify each redaction",b:"Act II, amending section 2(c)(2)",s:"Waiting",r:"Provide a written justification for “each redaction”. The first law said “all redactions”.",d:"Nothing reported since the law took effect.",g:"The change appears to rule out one general explanation covering millions of pages.",x:["II"]}
+];
+const F=[
+["December 17, 2026","Second law","Promised to challenge parts of the new law","Attorney General Todd Blanche called it unconstitutional and said parts of it will have to be fought in court. The objections reported so far are to letting states, survivors and members of Congress sue, and to overriding legal privileges. He and the White House counsel had already put the argument to Republican leaders in a letter before the veto. He has not named the sections he will contest.","Not filed yet",["HL","NR","WS","CBS"]],
+["November 17 and 23, 2026","First law","Appealed the order to post handwritten FBI notes","The appeal came on November 17. The department asked for a pause on November 23, the day the notes were due. The appeals court put a temporary pause in place and joined this appeal to the two earlier ones.","Paused for now",["EW","LP","MV"]],
+["Date not confirmed","First law","Asked for judgment in Phang v. Blanche","A motion asking the trial judge to decide the case in the department’s favour on the written pleadings. The reply is due December 31.","Pending",["EW"]],
+["September 17, 2026","First law","Appealed the orders of September 16","These included an order to start reviewing foreign-language documents. The trial judge refused a partial pause on September 21. The appeals court reportedly refused one on October 28. The appeal itself goes on.","Pause refused",["EW","TS"]],
+["August 24, 2026","First law","Appealed the June injunction","Filed as a protective notice just inside the 60-day limit. Argument is reported for March 2027.","Pending",["H2","EW"]],
+["June 5, 2026","First law","Opposed the injunction","Judge Emmet Sullivan granted it on June 25 and refused to put it on hold.","Lost",["C6","EW"]],
+["January 16, 2026","First law","Opposed an independent monitor","Argued that the two House sponsors of the law were not parties to the case. Judge Paul Engelmayer turned down the request on January 21.","Won",["YS","W"]]];
+const NEXT=[
+["December 24, 2026","Seven days are up on Rep. Garcia’s request for unredacted files.",["TO"]],
+["December 31, 2026","The journalist’s reply is due on the department’s motion for judgment in Phang v. Blanche.",["EW"]],
+["January 2027","The new Congress opens, with Democrats in control of both chambers and their committees.",[]],
+["March 2027","Oral argument is reported for the appeals in Phang v. Blanche.",["EW"]],
+["No date set","The Inspector General’s public report on compliance with the first law.",["OIG"]],
+["No date set","The department’s promised court challenge to parts of the second law.",["ABC"]]];
+const CL=[
+["January 30, 2026","The department said its release complied with the law.","Five weeks later it published more files, which it said had been “incorrectly coded as duplicative”.",["DOJ","AP"]],
+["February 14, 2026","Attorney General Pam Bondi told Congress that all the files had been released.","In December 2026 The New York Times identified dozens of missing attachments and other records it could not match to any exemption.",["FOX","NYT"]],
+["April 2026","Todd Blanche, then acting attorney general, said the department had released all of the files.","In June a federal judge ordered it to remove more redactions or explain them. In November he reportedly ruled that it had unlawfully withheld handwritten FBI notes. The department is appealing.",["T","H1","EW"]]];
+const CO=[
+["Phang v. Blanche","Federal court, Washington. No. 1:26-cv-01417. A journalist’s suit over redactions and missing records. Judge Emmet Sullivan granted a preliminary injunction on June 25, 2026. The department’s three appeals have been joined, and an order to post redacted FBI notes is temporarily on hold.",["C6","CH","LP"]],
+["Survivors’ class action","Federal court, Manhattan. Filed December 17, 2026. Seeks damages, and a court-appointed special master to certify redactions before anything more is released.",["INQ","BL"]],
+["Survivor’s release suit","Federal court, Washington. Filed December 17, 2026. Seeks an order to publish all the remaining files.",["BL","TO"]],
+["Special master request","Federal court, Manhattan. The first law’s two House sponsors asked for an independent monitor in January 2026. Judge Paul Engelmayer refused on January 21.",["W"]]];
+const RE=[
+["December 19, 2025","First batch: 3,965 files. More than a dozen were then taken down, and at least one was restored two days later.",["W"]],
+["December 22, 2025","11,034 documents. Many of the redactions could be undone by readers.",["W"]],
+["December 23, 2025","Nearly 30,000 files.",["W"]],
+["January 30, 2026","More than 3 million pages, 2,000 videos and 180,000 images.",["DOJ"]],
+["After January 30","About 9,500 documents removed because they contained victims’ information.",["W"]],
+["March 5, 2026","Files earlier held back as duplicates: 16 pages, by one count. About 50,000 files that had been taken down were also restored around this time.",["AP","W","EX"]]];
+const OV=[
+["April 23, 2026","The department’s Inspector General opened an audit of how it identified, redacted and released the files. The report will be public.",["OP","OIG"]],
+["March 17, 2026","The House Oversight Committee subpoenaed Pam Bondi. She was fired on April 2 and gave a transcribed interview on May 29.",["W"]],
+["December 17, 2026","Congress overrode the president’s veto of the second law, 415–5 in the House and 98–1 in the Senate.",["ABC"]]];
+const $=i=>document.getElementById(i),e=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const src=a=>a.map(k=>{const s=Array.isArray(k)?k:S[k];return `<a href="${e(s[1])}" target="_blank" rel="noopener">${e(s[0])}</a>`}).join('; ');
+const K={Met:'var(--ok)',Missed:'var(--red)',Disputed:'var(--red)','In court':'var(--ink)','Clock running':'var(--wait)',Waiting:'var(--mut)'};
+const n=s=>D.filter(d=>d.s===s).length;
+D.forEach((d,i)=>d.n=i+1);
+const now=new Date();$('days').textContent=Math.max(365,Math.round((Date.UTC(now.getFullYear(),now.getMonth(),now.getDate())-Date.UTC(2025,11,19))/864e5));
+$('score').innerHTML=[['Met','met'],['Missed','missed'],['Disputed','disputed'],['In court','in court'],['Clock running','clock running']].map(([s,t])=>`<div style="--c:${K[s]}"><b>${n(s)}</b><span>${t}</span></div>`).join('')+`<div style="--c:var(--mut)"><b>${n('Waiting')}</b><span>waiting</span></div>`;
+const li=a=>a.map(r=>`<div class="li"><b>${e(r[0])}</b><div><p>${e(r[1])}</p>${r[2].length?`<p class="mut">${src(r[2])}</p>`:''}</div></div>`).join('');
+$('next').innerHTML=li(NEXT);$('courts').innerHTML=li(CO);$('rel').innerHTML=li(RE);$('over').innerHTML=li(OV);
+const FK={Won:'var(--ok)',Lost:'var(--red)','Pause refused':'var(--red)','Paused for now':'var(--wait)',Pending:'var(--wait)','Not filed yet':'var(--mut)'};
+$('tally').textContent=`${F.filter(f=>f[4]!=='Not filed yet').length} main steps under the first law. No court challenge to the second law found as of December 19, 2026.`;
+$('fight').innerHTML=F.map(f=>`<div class="ft"><b>${e(f[0])}</b><div><h3 style="font-size:16px">${e(f[2])}</h3><p>${e(f[3])}</p><p class="mut">${e(f[1])}. ${src(f[5])}</p></div><span class="out" style="--k:${FK[f[4]]}">${e(f[4])}</span></div>`).join('');
+$('claims').innerHTML=CL.map(r=>`<div class="vs"><div><h3>Said, ${e(r[0])}</h3><p>${e(r[1])}</p></div><div><h3>The record</h3><p>${e(r[2])}</p></div><p class="mut w">${src(r[3])}</p></div>`).join('');
+const draw=()=>{const q=$('q').value.toLowerCase(),l=$('l').value,o=$('o').value,r=D.filter(d=>(!l||d.l==l)&&(!o||d.s===o)&&(!q||[d.t,d.b,d.s,d.r,d.d,d.g].join(' ').toLowerCase().includes(q)));
+$('list').innerHTML=r.map(d=>`<details class="row"${d.s==='Clock running'?' open':''}><summary><span class="no">${d.n}</span><span class="ti">${e(d.t)}</span><span class="mut">${e(d.b)}</span><span class="out" style="--k:${K[d.s]}">${d.s}</span></summary><div class="more"><div><h3>What it requires</h3><p>${e(d.r)}</p></div><div><h3>What the department did</h3><p>${e(d.d)}</p></div><div class="w"><h3>Where it stands</h3><p>${e(d.g)}</p></div><div class="w"><h3>Sources</h3><p>${src(d.x)}</p></div></div></details>`).join('')||'<p>No duties match. Try clearing a filter.</p>';
+$('c').textContent=r.length+' of '+D.length};
+['q','l','o'].forEach(i=>$(i).addEventListener('input',draw));draw();
+}
+</script>
+</body></html>
