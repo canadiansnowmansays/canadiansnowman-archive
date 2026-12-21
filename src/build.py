@@ -266,7 +266,12 @@ document.querySelectorAll('.order button').forEach(b => b.addEventListener('clic
             href, live = f'{l["file"]}/', (f' · <a href="{l.get("live") or "https://claude.ai/artifact/" + l["slug"]}">Live version in Claude</a>' if (l.get("live") or l.get("slug")) else "")
         else:
             href, live = l["external"], ""
-        items.append(f'<li><h3><a href="{e(href)}">{e(l["title"])}</a></h3><p>{e(l["about"])}</p><p class="meta">{ser_link.lstrip(" ·")}{live}</p></li>')
+        vid = ""
+        if l.get("video"):
+            v = f'../assets/{e(l["video"])}'
+            vid = (f'<video controls muted playsinline preload="none" width="1080" height="1080" poster="{v}.jpg" src="{v}.mp4" aria-label="{e(l["title"])}, animated" '
+                   f'style="display:block;width:100%;max-width:480px;height:auto;margin:.8rem 0 .3rem"></video><p class="meta">{e(l.get("video_note", ""))}</p>')
+        items.append(f'<li><h3><a href="{e(href)}">{e(l["title"])}</a></h3><p>{e(l["about"])}</p><p class="meta">{ser_link.lstrip(" ·")}{live}</p>{vid}</li>')
     body = f"""<header class="serieshead"><h1>Public ledgers</h1><p class="meta">The running records behind the series: what was undone, what can be repaired, and the draft bills offered from north of the border. Copies here are refreshed weekly from the live versions.</p></header>
 <ul class="ledgers">{''.join(items)}</ul>"""
     write("ledgers/index.html", page("../", f"Ledgers · {SITE_NAME}", body, active="Ledgers"))
