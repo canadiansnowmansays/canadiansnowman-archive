@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en-CA"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>I Beg Your Pardon</title>
+<meta name="claude:search" content="A public ledger of the pardons and commutations Donald Trump has granted since January 2025. Readers can search and filter every grant by kind of crime, read the sentence and money involved, see reported payments or ties to Trump, and compare him with earlier presidents. Other names: pardon tracker, clemency ledger.">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#121110);--ink:light-dark(#141210,#f3efea);--mut:light-dark(#5c5650,#b0a89f);--rule:light-dark(#d9d4ce,#393531);--org:#f47b20;--lnk:light-dark(#a84300,#ff9d54);--pan:light-dark(#f6f3f0,#1e1b19)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Archivo,system-ui,sans-serif;overflow-x:clip}
+.w{max-width:1160px;margin:auto;padding-inline:18px}h1,h2,h3,p{margin:0}h2{font-size:clamp(25px,4vw,34px);line-height:1.1;font-weight:800;margin-bottom:12px}
+p{max-width:68ch}p+p{margin-top:12px}a{color:var(--lnk)}.s{font-size:14px;color:var(--mut)}section{padding-block:44px}
+:focus-visible{outline:3px solid var(--lnk);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>.hero{background:var(--org);color:#141210;padding-block:34px 40px}.hero .w{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:40px;align-items:end}
+.hero h1{font-size:clamp(40px,7vw,68px);line-height:1;font-weight:800;margin:10px 0 16px;letter-spacing:-.02em}.hero p{font-size:17px}.hero .d{font-size:14px;font-weight:600}
+.hb{display:grid;grid-template-columns:minmax(0,9.5em) minmax(0,1fr);gap:4px 12px;align-items:center;font-size:15px;font-weight:600}.hb i{display:block;height:26px;background:#141210}.hb div{display:flex;align-items:center;gap:8px}.hero h2{font-size:19px}
+@media(max-width:760px){.hero .w{grid-template-columns:minmax(0,1fr);gap:28px}}</style>
+<header class="hero"><div class="w"><div><p class="d">Last updated December 22, 2026</p><h1>I Beg Your Pardon</h1><p>A ledger of the pardons and commutations Donald Trump has granted since returning to office: who got them, for what, and what is on record about how they got them.</p></div>
+<div><h2><span id="tot"></span> named grants, by kind of crime</h2><div class="hb" id="hb"></div></div></div></header>
+<section style="background:var(--pan)" id="compare"><style>.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 24px}.tabs button{font:600 15px Archivo,system-ui,sans-serif;min-height:44px;padding:8px 14px;border:2px solid var(--ink);background:none;color:var(--ink);cursor:pointer}.tabs [aria-selected=true]{background:var(--ink);color:var(--bg)}
+.gr{display:grid;grid-template-columns:minmax(0,10.5em) minmax(0,1fr);gap:10px 14px;align-items:center;font-weight:600;font-size:15px;max-width:900px}.gr div{display:flex;align-items:center;gap:9px}.gr i{display:block;height:30px;min-width:3px;background:var(--ink)}.gr i.t{background:var(--org)}#say{margin:22px 0 10px;font-size:18px}</style>
+<div class="w"><h2>How he compares with other presidents</h2><p>Trump is in orange. Each button changes the graph.</p>
+<div class="tabs" role="tablist" aria-label="Comparison"></div><div id="cp" role="tabpanel"><div class="gr" id="gr"></div><p id="say"></p><p class="s" id="cs"></p></div></div></section>
+<section><style>.big{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin-top:22px}.big b{display:block;font-size:clamp(34px,5vw,50px);line-height:1;font-weight:800;margin-bottom:8px}.big>div{border-top:4px solid var(--org);padding-top:12px}@media(max-width:760px){.big{grid-template-columns:minmax(0,1fr)}}</style>
+<div class="w"><h2>Three big numbers sit outside these graphs</h2><p>The Justice Department’s table names people one at a time. These groups sit outside it, so they are counted here and not in the graphs or the ledger.</p>
+<div class="big"><div><b>Nearly 1,600</b><p>January 6 defendants covered by one proclamation on January 20, 2025. It named only the 14 whose sentences were commuted, and those 14 are in the ledger. <a href="https://www.lawfaremedia.org/article/the-jan-6-pardons--how-many-clemency-recipients-have-faced-other-charges">Lawfare</a> has found at least 97 who were arrested for, charged with or convicted of other crimes. For 19 of them, the case came after the pardon, <a href="https://www.newsweek.com/list-of-felons-accused-of-reoffending-after-donald-trump-pardons-12343378">Newsweek</a> reports.</p></div>
+<div><b>78</b><p>pre-emptive pardons for people who had a part in trying to overturn the 2020 election and were not facing federal charges, including Rudolph Giuliani, Mark Meadows and Sidney Powell. The count is <a href="https://www.nytimes.com/interactive/2026/12/22/us/trump-pardons-clemency-commutations.html">The New York Times</a>’.</p></div>
+<div><b>Nearly 6,000</b><p>applications turned down in July 2026, about a week after the Fourth of July pardons. More than 2,500 of those applicants were Black, according to <a href="https://www.nytimes.com/2026/12/22/us/politics/trump-pardons-black-inmates.html">The New York Times</a>.</p></div></div></div></section>
+<section><style>.cost{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:36px;align-items:start}.cost b{font-size:clamp(44px,8vw,80px);line-height:1;font-weight:800}@media(max-width:760px){.cost{grid-template-columns:minmax(0,1fr);gap:16px}}</style>
+<div class="w cost"><div><b>$1.65 billion</b></div><div><h2>What the pardons are said to have cost victims and taxpayers</h2><p>That is the total in restitution, forfeiture and fines tallied by the Democratic staff of the <a href="https://democrats-judiciary.house.gov/sites/evo-subsites/democrats-judiciary.house.gov/files/evo-media-document/2026-08-hjc-dems-staff-report-pardons-inc.pdf">House Judiciary Committee</a> in August 2026. It is a partisan report, and it predates the September and December grants. About $1.1 billion of it is restitution, the money owed to victims.</p>
+<p>The business of asking has grown too. Lobbying firms reported nearly $5.2 million in clemency work in 2025, about eight times the year before, according to the <a href="https://campaignlegal.org/index%2Ephp/update/inside-pardon-playbook-analysis-president-trumps-clemency-abuses">Campaign Legal Center</a>. In December 2026 Trump told his lawyers to find out who had been paying for access, <a href="https://atlantablackstar.com/2026/12/13/trump-orders-crackdown-on-booming-pardon-business/">The Times reported</a>.</p>
+<p>The White House defends “a robust pardon review process” with the president as the final decider. Few of the grants went through the Justice Department’s own process, <a href="https://www.nytimes.com/interactive/2026/12/22/us/trump-pardons-clemency-commutations.html">The Times</a> found.</p></div></div></section>
+<section id="ledger" style="border-top:4px solid var(--org)"><style>.ctl{display:grid;grid-template-columns:2fr 1.3fr 1.3fr;gap:12px;margin:20px 0 10px}.ctl label{font-size:14px;font-weight:600;display:grid;gap:4px}input,select{font:inherit;min-height:46px;width:100%;padding:8px 10px;border:1px solid var(--mut);border-radius:0;background:var(--bg);color:var(--ink)}
+details,.pl{border-top:1px solid var(--rule)}summary,.pl{display:grid;grid-template-columns:7.5em minmax(0,1.4fr) minmax(0,2fr) 8.5em;gap:16px;padding:13px 4px;align-items:baseline}summary{cursor:pointer;list-style:none}summary::-webkit-details-marker{display:none}summary:hover{background:var(--pan)}summary .n::after{content:" +";color:var(--lnk)}details[open] .n::after{content:" −"}.n{font-weight:800;font-size:17px;line-height:1.3}.pl .n{font-weight:400;font-size:15px;color:var(--mut)}.tie{display:inline-block;background:var(--org);color:#141210;font-size:13px;font-weight:600;padding:1px 7px;margin-top:4px}
+.bd{padding:4px 4px 20px calc(7.5em + 20px)}.bd p{margin:0 0 8px}
+@media(max-width:760px){.ctl{grid-template-columns:repeat(2,minmax(0,1fr))}.ctl label:first-child{grid-column:1/-1}summary,.pl{grid-template-columns:minmax(0,1fr) auto;gap:3px 12px}summary>*,.pl>*{grid-column:1/-1}.dt{grid-column:1!important}.ty{grid-column:2!important;grid-row:1}.bd{padding-left:4px}}</style>
+<div class="w"><h2>The ledger</h2><p>It opens on the grants that named a public figure, a company or someone already in the news. Tap a name for the details. Switch to “Every grant” for the rest.</p>
+<div class="ctl"><label for="q">Search<input id="q" type="search" placeholder="Santos, Clean Air, governor"></label><label for="v">Show<select id="v"><option value="n">Named cases</option><option value="t">Reported money or ties</option><option value="a">Every grant</option></select></label><label for="k">Kind of crime<select id="k"><option value="">All kinds</option></select></label></div>
+<p class="s" id="c" aria-live="polite"></p><div id="list"></div></div></section>
+<footer style="background:var(--pan)"><section class="w"><h2>How this is kept</h2>
+<p>Names, dates, offences and sentences come from the Justice Department’s <a href="https://www.justice.gov/index%2Ephp/pardon/clemency-grants-president-donald-j-trump-2025-present">clemency record</a>, and the count for each date has been checked against its headings. The kinds of crime are this ledger’s own sorting by main offence, so they differ from the Times’ categories. The Times counts 312 people, including the 78 pre-emptive pardons, and leaves out companies.</p>
+<p>Many people on the record are private citizens with old, minor convictions, and a pardon is meant to let them get on with life. They are counted here without their names.</p>
+<p>A reported payment or tie is just that. It does not prove a pardon was bought. Presidents of both parties have been criticized for clemency, including Joe Biden for pardoning his son Hunter and, in advance, other relatives and allies.</p>
+<p>Fines and restitution are the amounts the courts ordered, not proof of what was wiped out. A pardon generally cancels what is still owed, but money already paid is <a href="https://lawandcrime.com/high-profile/not-refundable-judge-swats-down-jan-6-defendants-restitution-and-fine-return-request-reminds-him-that-pardon-does-not-make-ones-conviction-or-exaction-erroneous/">usually not refunded</a>. Some January 6 defendants whose appeals were still open have <a href="https://www.bostonglobe.com/2026/01/21/nation/jan-6-refunds/">won refunds</a>.</p>
+<p>The Justice Department dates the big December round December 2, 2026 and lists 64 grants, two of them posthumous. The White House announced 63 on December 3. Orders amended later are counted once.</p>
+<p class="s">Companion to The Clemency Chronicles. Kept by Stephen Gordon, <a href="https://canadiansnowmansays.substack.com">CanadianSnowmanSays</a>, in open collaboration with Claude.</p></section></footer>
+<script>
+{
+const D=[
+["2025-01-20", "Stewart Rhodes", "C", "J", "Seditious conspiracy and other crimes", "18 years", "", "Founder of the Oath Keepers.", "", "cbs"],
+["2025-01-20", "Kelly Meggs", "C", "J", "January 6 offences", "12 years", "", "Leader of the Oath Keepers’ Florida chapter.", "", "cbs"],
+["2025-01-20", "Kenneth Harrelson", "C", "J", "Obstruction of an official proceeding and other charges", "4 years", "", "Oath Keepers member.", "", "cbs"],
+["2025-01-20", "Thomas Caldwell", "C", "J", "January 6 offences", "Time served", "", "Linked to the Oath Keepers. He was then pardoned on March 20, 2025.", "", "cbs"],
+["2025-01-20", "Jessica Watkins", "C", "J", "January 6 offences", "8.5 years", "", "Oath Keepers member.", "", "cbs"],
+["2025-01-20", "Roberto Minuta", "C", "J", "Seditious conspiracy", "54 months", "", "Oath Keepers member.", "", "cbs"],
+["2025-01-20", "Edward Vallejo", "C", "J", "Seditious conspiracy", "3 years", "", "Oath Keepers member.", "", "cbs"],
+["2025-01-20", "David Moerschel", "C", "J", "Seditious conspiracy", "3 years", "", "Oath Keepers member.", "", "cbs"],
+["2025-01-20", "Joseph Hackett", "C", "J", "Seditious conspiracy", "42 months", "", "Oath Keepers member.", "", "cbs"],
+["2025-01-20", "Ethan Nordean", "C", "J", "Seditious conspiracy", "18 years", "", "Proud Boys leader.", "", "cbs"],
+["2025-01-20", "Joseph Biggs", "C", "J", "January 6 offences", "17 years", "", "Proud Boys leader.", "", "cbs"],
+["2025-01-20", "Zachary Rehl", "C", "J", "January 6 offences", "15 years", "", "Proud Boys leader.", "", "cbs"],
+["2025-01-20", "Dominic Pezzola", "C", "J", "January 6 offences", "10 years", "", "Proud Boys member.", "", "cbs"],
+["2025-01-20", "Jeremy Bertino", "C", "J", "Seditious conspiracy (guilty plea)", "Not stated", "", "Proud Boys member.", "", "cbs"],
+["2025-01-21", "Ross Ulbricht", "P", "D", "Drug distribution online, criminal enterprise, hacking and money-laundering conspiracy", "Life", "", "Founder of the Silk Road online market.", "", ""],
+["2025-01-22", "Terence Sutton Jr.", "P", "V", "Second-degree murder, conspiracy, obstruction", "66 months", "", "Washington, D.C., police officer.", "", ""],
+["2025-01-22", "Andrew Zabavsky", "P", "O", "Conspiracy, obstruction", "48 months", "", "Washington, D.C., police lieutenant, convicted alongside Sutton.", "", ""],
+["2025-01-23", "Lauren Handy", "P", "L", "Conspiracy against rights; blocking a clinic", "57 months", "", "The longest sentence among the 24 people pardoned that day in clinic cases.", "", ""],
+["2025-01-23", "", "P", "L", "Conspiracy against rights; blocking a clinic", "27 months", "", "", "", ""],
+["2025-01-23", "", "P", "L", "Clinic access conspiracy; blocking a clinic", "5 years’ probation", "$10,000 fine", "", "", ""],
+["2025-01-23", "", "P", "L", "Conspiracy against rights; clinic obstruction", "Not yet sentenced", "", "", "", ""],
+["2025-01-23", "", "P", "L", "Conspiracy against rights; blocking a clinic", "34 months", "", "", "", ""],
+["2025-01-23", "", "P", "L", "Clinic access conspiracy and interference", "3 years’ probation", "", "", "", ""],
+["2025-01-23", "", "P", "L", "Blocking a clinic", "3 years’ probation", "", "", "", ""],
+["2025-01-23", "", "P", "L", "Clinic access conspiracy; blocking a clinic", "16 months", "", "", "", ""],
+["2025-01-23", "", "P", "L", "Conspiracy against rights; blocking a clinic", "27 months", "", "", "", ""],
+["2025-01-23", "", "P", "L", "Conspiracy against rights; blocking a clinic", "27 months", "", "", "", ""],
+["2025-01-23", "", "P", "L", "Clinic access conspiracy; blocking a clinic", "Time served", "", "", "", ""],
+["2025-01-23", "", "P", "L", "Conspiracy against rights; blocking a clinic", "24 months", "", "", "", ""],
+["2025-01-23", "", "P", "L", "Conspiracy against rights; blocking a clinic", "21 months", "", "", "", ""],
+["2025-01-23", "", "P", "L", "Conspiracy against rights; blocking a clinic", "24 months", "", "", "", ""],
+["2025-01-23", "", "P", "L", "Conspiracy against rights; blocking a clinic", "24 months", "", "", "", ""],
+["2025-01-23", "", "P", "L", "Interference with access to health services", "6 months", "", "", "", ""],
+["2025-01-23", "", "P", "L", "Conspiracy against rights; clinic obstruction", "Not yet sentenced", "", "", "", ""],
+["2025-01-23", "", "P", "L", "Blocking a clinic", "3 years’ probation", "", "", "", ""],
+["2025-01-23", "", "P", "L", "Blocking a clinic", "10 months", "", "", "", ""],
+["2025-01-23", "", "P", "L", "Clinic access conspiracy; blocking a clinic", "Time served", "", "", "", ""],
+["2025-01-23", "Bevelyn Beatty Williams", "P", "L", "Blocking a clinic", "41 months", "", "Anti-abortion activist. Physically blocked staff and patients at a Manhattan clinic, according to The New York Times.", "", ""],
+["2025-01-23", "", "P", "L", "Clinic access conspiracy; blocking a clinic", "6 months", "", "", "", ""],
+["2025-01-23", "", "P", "L", "Blocking a clinic", "3 years’ probation", "", "", "", ""],
+["2025-01-23", "", "P", "L", "Blocking a clinic", "3 years’ probation", "", "", "", ""],
+["2025-02-10", "Rod Blagojevich", "P", "K", "Wire fraud, attempted extortion, bribery conspiracy, false statements", "168 months", "$20,000 fine", "Former Democratic governor of Illinois. Trump had already commuted his sentence in the first term.", "", ""],
+["2025-03-04", "", "C", "D", "Drug distribution conspiracy", "1 year and 1 day", "", "", "", ""],
+["2025-03-11", "Brian Kelsey", "P", "K", "Conspiracy to defraud the United States; excessive campaign contributions", "21 months", "", "Former Republican state senator in Tennessee.", "", ""],
+["2025-03-20", "Thomas Caldwell", "P", "O", "Tampering with documents", "Time served", "", "A January 6 defendant, pardoned separately from the blanket proclamation.", "", ""],
+["2025-03-25", "Devon Archer", "P", "F", "Securities fraud and conspiracy", "1 year and 1 day", "$43.4 million restitution", "Former business partner of Hunter Biden.", "", ""],
+["2025-03-27", "Trevor Milton", "P", "F", "Securities and wire fraud", "48 months", "", "Founder of the truck maker Nikola.", "He and his wife gave more than $1.8 million to pro-Trump committees, and he hired lawyers with Trump ties. The restitution at stake was between $661 million (Campaign Legal Center) and $695.2 million (the committee’s report).", "hjc,clc"],
+["2025-03-27", "HDR Global Trading (BitMEX)", "P", "F", "Bank Secrecy Act violation", "2 years’ probation", "$100 million fine", "A company. BitMEX is a cryptocurrency exchange.", "The committee’s report says BitMEX promoted the $TRUMP memecoin.", "hjc"],
+["2025-03-27", "Arthur Hayes", "P", "F", "Bank Secrecy Act violation", "2 years’ probation", "", "BitMEX co-founder.", "", ""],
+["2025-03-27", "Benjamin Delo", "P", "F", "Bank Secrecy Act violation", "30 months’ probation", "", "BitMEX co-founder.", "", ""],
+["2025-03-27", "Samuel Reed", "P", "F", "Bank Secrecy Act violation", "18 months’ probation", "", "BitMEX co-founder.", "", ""],
+["2025-03-27", "Gregory Dwyer", "P", "F", "Bank Secrecy Act violation", "1 year’s probation", "$150,000 fine", "BitMEX executive.", "", ""],
+["2025-03-28", "Carlos Watson", "C", "F", "Securities and wire fraud conspiracy; identity theft", "116 months", "$36.8 million restitution", "Co-founder of Ozy Media.", "", ""],
+["2025-03-28", "Ozy Media", "C", "F", "Securities and wire fraud conspiracy", "1 year’s probation", "$36.8 million restitution", "A company.", "", ""],
+["2025-03-28", "Jason Galanis", "C", "F", "Securities fraud and investment adviser fraud (two cases)", "135 and 173 months", "$84.8 million restitution", "Former associate of Hunter Biden’s business partners.", "The committee’s report says he became a witness for House Republicans.", "hjc"],
+["2025-04-23", "Paul Walczak", "P", "F", "Unpaid payroll taxes; failure to file", "18 months", "$4.4 million restitution", "Nursing home executive.", "His mother attended a $1 million-a-plate dinner at Mar-a-Lago shortly before the pardon.", "hjc,abs"],
+["2025-04-23", "Michele Fiore", "P", "F", "Wire fraud and conspiracy", "Not yet sentenced", "$70,000 restitution, per the committee’s report", "Former Las Vegas councilwoman, convicted over money raised for a memorial to fallen police officers.", "", ""],
+["2025-05-27", "Scott Jenkins", "P", "K", "Bribery, honest services fraud", "120 months", "$600 fine", "Former sheriff of Culpeper County, Virginia.", "After the pardon Ed Martin, then the U.S. pardon attorney, posted: “No MAGA left behind.”", "reason"],
+["2025-05-27", "James Callahan", "P", "O", "False union reports", "Not yet sentenced", "", "Union leader.", "", ""],
+["2025-05-28", "Todd Chrisley", "P", "F", "Bank fraud conspiracy, tax evasion", "144 months", "$17.3 million restitution", "Reality television star.", "", ""],
+["2025-05-28", "Julie Chrisley", "P", "F", "Bank fraud conspiracy, tax evasion, obstruction", "84 months", "$4.7 million restitution", "Reality television star.", "", ""],
+["2025-05-28", "Larry Hoover", "C", "D", "Narcotics conspiracy, criminal enterprise, firearm offences", "Life", "", "Founder of the Gangster Disciples. He was also serving a state sentence, which a president cannot commute.", "", ""],
+["2025-05-28", "Lawrence Duran", "C", "F", "Health care fraud, money laundering", "50 years", "$87.5 million restitution", "Miami-area health care company owner.", "", ""],
+["2025-05-28", "Marian Morgan", "C", "F", "Fraud, money laundering, false tax returns", "405 months", "$20.0 million restitution", "", "", ""],
+["2025-05-28", "Imaad Zuberi", "C", "K", "Foreign agent violations, tax evasion, illegal contributions, obstruction", "144 months", "$15.7 million restitution; $1.75 million fine", "Political donor. The order was amended on October 1, 2025.", "", ""],
+["2025-05-28", "Michael Grimm", "P", "F", "Aiding a false tax return", "8 months", "$148,907 restitution", "Former Republican congressman from New York.", "", ""],
+["2025-05-28", "John Rowland", "P", "K", "Conspiracy to defraud the United States; campaign finance offences", "1 year and 1 day; later 30 months", "$117,000 in fines", "Former Republican governor of Connecticut.", "", ""],
+["2025-05-28", "Alexander “P.G.” Sittenfeld", "P", "K", "Bribery, attempted extortion", "16 months", "$40,000 fine", "Former Democratic councilman in Cincinnati.", "", ""],
+["2025-05-28", "Kentrell Gaulden", "P", "G", "Possessing a firearm as a felon", "23 months", "", "The rapper NBA YoungBoy.", "", ""],
+["2025-05-28", "Michael Harris", "P", "D", "Cocaine conspiracy", "235 months", "$80,000 fine", "Co-founder of Death Row Records. Trump commuted his sentence in January 2021.", "", ""],
+["2025-05-28", "", "P", "O", "Shoplifting, theft, bail violation", "Suspended sentences and probation", "$50 fines", "", "", ""],
+["2025-05-28", "", "P", "O", "Violating lawful orders (Army)", "No punishment", "", "", "", ""],
+["2025-05-28", "", "P", "F", "Permitting a felon in the insurance business", "5 years’ probation", "$250,000 fine", "", "", ""],
+["2025-05-28", "", "P", "F", "Permitting a felon in the insurance business", "2 years’ probation", "$182,708 fine", "", "", ""],
+["2025-05-28", "", "P", "O", "Theft at sea", "1 year’s probation", "$3,344 restitution", "", "", ""],
+["2025-05-28", "", "P", "O", "Theft at sea", "1 year’s probation", "$3,344 restitution", "", "", ""],
+["2025-05-28", "", "P", "F", "Securities fraud and conspiracy", "42 months", "$500,000 restitution", "", "", ""],
+["2025-05-28", "", "P", "O", "Theft of government property", "18 months", "$163,330 restitution", "", "", ""],
+["2025-05-28", "", "C", "D", "Cocaine distribution conspiracy", "300 months", "", "", "", ""],
+["2025-05-28", "", "P", "D", "Cocaine conspiracy and attempt", "360 months", "$1,000 fine", "Trump commuted this sentence in October 2020.", "", ""],
+["2025-05-28", "", "C", "D", "Methamphetamine conspiracy, money laundering", "384 months", "", "", "", ""],
+["2025-05-29", "Jeremy Hutchinson", "P", "K", "Bribery conspiracy, false tax return", "18, 28 and 50 months", "$355,535 restitution", "Former Republican state senator in Arkansas.", "", ""],
+["2025-05-29", "", "C", "D", "Drug conspiracy, criminal enterprise, cocaine distribution", "Life", "$50,000 fine", "", "", ""],
+["2025-05-29", "", "C", "D", "Drug conspiracy, cocaine possession", "Life", "", "", "", ""],
+["2025-10-17", "George Santos", "C", "F", "Wire fraud, aggravated identity theft", "87 months", "$373,750 restitution", "Former Republican congressman from New York.", "", ""],
+["2025-10-21", "Changpeng Zhao", "P", "F", "Failing to maintain an anti-money-laundering programme", "4 months", "$50 million fine", "Founder of the cryptocurrency exchange Binance.", "Binance spent $260,000 on lobbying and has business ties to the Trump family’s World Liberty Financial.", "hjc"],
+["2025-11-07", "Glen Casada", "P", "K", "Fraud conspiracy, honest services fraud, money laundering", "36 months", "", "Former Republican speaker of the Tennessee House.", "", ""],
+["2025-11-07", "Cade Cothren", "P", "K", "Fraud conspiracy, honest services fraud, money laundering", "30 months", "$25,000 fine", "Casada’s former chief of staff.", "", ""],
+["2025-11-07", "Robert Harshbarger Jr.", "P", "F", "Misbranded drugs, health care fraud", "48 months", "$848,504 restitution; $25,000 fine", "Pharmacist, husband of Representative Diana Harshbarger, Republican of Tennessee.", "", ""],
+["2025-11-07", "Troy Lake", "P", "E", "Clean Air Act conspiracy", "1 year and 1 day", "$2,500 fine", "Diesel mechanic. The first of the emissions pardons.", "", ""],
+["2025-11-07", "Michael McMahon", "P", "O", "Acting as an unregistered foreign agent, stalking", "18 months", "$11,000 fine", "Former New York police sergeant.", "", ""],
+["2025-11-07", "Darryl Strawberry", "P", "F", "Income tax evasion", "3 years’ probation", "", "Former baseball star.", "", ""],
+["2025-11-07", "Michelino Sunseri", "P", "O", "Leaving a marked trail in a national park", "Not yet sentenced", "", "Mountain runner.", "", ""],
+["2025-11-12", "Joseph Lewis", "P", "F", "Securities fraud and conspiracy", "3 years’ probation", "$5 million fine; $400,000 restitution", "British billionaire investor.", "", ""],
+["2025-11-14", "Joseph Schwartz", "P", "F", "Unpaid employment taxes; benefit plan filing offence", "36 months", "$5 million restitution; $100,000 fine", "Nursing home operator, in a case involving about $38 million in unpaid payroll taxes.", "Spent about $1.1 million on lobbyists, according to the committee’s report.", "hjc,abs"],
+["2025-11-14", "Daniel Wilson", "P", "G", "Illegal possession of firearms", "60 months", "", "A January 6 defendant given a second pardon, for an unrelated weapons conviction.", "", "crew"],
+["2025-11-14", "Suzanne Kaye", "P", "O", "Interstate threats", "18 months", "", "Convicted of threatening FBI agents.", "", ""],
+["2025-11-26", "David Gentile", "C", "F", "Securities and wire fraud conspiracy", "7 years", "$15.6 million, per the committee’s report", "Founder of GPB Capital, freed days into a seven-year sentence in a $1.6 billion case.", "", ""],
+["2025-12-01", "Juan Orlando Hernández", "P", "D", "Cocaine importation conspiracy, machine gun offences", "540 months", "$8 million fine", "Former president of Honduras.", "Roger Stone and Matt Gaetz lobbied for him, according to the committee’s report.", "hjc"],
+["2025-12-02", "Henry Cuellar", "P", "K", "Bribery, honest services fraud, money laundering", "Not tried", "", "Democratic congressman from Texas, pardoned before trial.", "", ""],
+["2025-12-02", "Imelda Cuellar", "P", "K", "Bribery, honest services fraud, money laundering", "Not tried", "", "Married to Henry Cuellar.", "", ""],
+["2025-12-02", "Timothy Leiweke", "P", "F", "Conspiracy to restrain trade", "Not tried", "", "Sports and arena executive, formerly head of Maple Leaf Sports & Entertainment in Toronto.", "His company gave $250,000 to Trump’s inauguration, according to the Campaign Legal Center.", "clc"],
+["2025-12-05", "Tina Peters", "P", "O", "Offences related to the 2020 election", "No federal case", "", "Former county clerk in Colorado. Her conviction was in state court, where a presidential pardon has no power.", "", ""],
+["2026-01-15", "Julio Herrera Velutini", "P", "K", "Conspiracy, bribery, honest services fraud", "Not tried", "", "Venezuelan-born banker. The order was amended on January 20, 2026, to cover a contribution by a foreign national.", "His daughter gave $3.5 million to the pro-Trump group MAGA Inc. while the case was pending, and her company hired Trump’s former lawyer Alina Habba on a contract reported at $40 million, or more than $50 million with bonuses. Habba denies any role in the pardon. The White House says the contributions had no bearing on it. The company ended her contract on November 4, 2026, and she kept about $14.5 million, by The Hill’s account.", "sen,aba,gv,lc"],
+["2026-01-15", "Wanda Vázquez Garced", "P", "K", "Conspiracy, bribery, honest services fraud", "Not tried", "", "Former governor of Puerto Rico and Herrera Velutini’s co-defendant. Amended January 20, 2026.", "The White House cited her endorsement of Trump when defending the pardon.", "clc"],
+["2026-01-15", "Mark Rossini", "P", "K", "Conspiracy, bribery, honest services fraud", "Not tried", "", "Former FBI agent and a co-defendant in the same case. Amended January 20, 2026.", "", ""],
+["2026-01-15", "Adriana Camberos", "P", "F", "Wire and mail fraud conspiracy", "1 year and 1 day", "$48.8 million restitution", "Her second clemency from Trump. He commuted an earlier fraud sentence in January 2021.", "Her brother gave $50,000 to Trump’s 2020 campaign.", "hjc"],
+["2026-01-15", "Andres Camberos", "P", "F", "Wire and mail fraud conspiracy", "3 years’ probation", "$48.8 million restitution", "Brother of Adriana Camberos.", "He gave $50,000 to Trump’s 2020 campaign.", "hjc"],
+["2026-01-15", "Jacob Deutsch", "C", "F", "Mail and wire fraud conspiracy", "62 months", "$10,000 fine", "", "", ""],
+["2026-01-15", "David Levy", "P", "F", "Securities fraud and conspiracy", "Time served", "$5,000 fine", "Hedge fund executive.", "", ""],
+["2026-01-15", "", "C", "D", "Methamphetamine and firearm offences", "480 months", "", "", "", ""],
+["2026-01-15", "", "C", "D", "Crack cocaine distribution", "Life", "", "", "", ""],
+["2026-01-15", "", "C", "D", "Drug conspiracy", "360 months", "", "", "", ""],
+["2026-01-15", "", "C", "D", "Marijuana conspiracy", "240 months", "", "", "", ""],
+["2026-01-15", "", "C", "D", "Drug conspiracy", "275 months", "", "", "", ""],
+["2026-01-15", "", "C", "D", "Cocaine distribution conspiracy", "Life", "", "", "", ""],
+["2026-01-15", "", "C", "D", "Methamphetamine distribution", "96 months", "$1,900 fine", "", "", ""],
+["2026-01-15", "", "P", "F", "Embezzlement by a postal employee", "3 years’ probation", "", "", "", ""],
+["2026-01-15", "", "P", "O", "Conspiracy", "5 months", "$2.25 million restitution; $15,000 fine", "", "", ""],
+["2026-01-15", "", "P", "O", "False Selective Service certificates", "2 years’ probation", "", "", "", ""],
+["2026-01-15", "", "P", "V", "Armed bank robbery, firearm use", "69 months", "", "", "", ""],
+["2026-01-15", "", "P", "G", "Unregistered firearm", "12 months’ probation", "", "", "", ""],
+["2026-01-15", "", "P", "F", "Money laundering and bank fraud conspiracy", "Time served", "$250,000 restitution", "", "", ""],
+["2026-01-16", "Terren Peizer", "P", "F", "Securities fraud, insider trading", "42 months", "$5.25 million fine", "Health care executive.", "", ""],
+["2026-02-12", "Travis Henry", "P", "D", "Cocaine distribution conspiracy", "36 months", "", "Former NFL player.", "", ""],
+["2026-02-12", "Nate Newton", "P", "D", "Marijuana distribution conspiracy", "30 months", "$25,000 fine", "Former NFL player.", "", ""],
+["2026-02-12", "Joe Klecko", "P", "O", "Perjury", "3 months", "", "Former NFL player.", "", ""],
+["2026-02-12", "Jamal Lewis", "P", "D", "Using a telephone in a cocaine offence", "4 months", "", "Former NFL player.", "", ""],
+["2026-02-12", "Billy Cannon", "P", "O", "Conspiracy", "60 months", "$10,000 fine", "Heisman Trophy winner convicted in a counterfeiting case. Pardoned after his death.", "", ""],
+["2026-02-12", "", "P", "F", "Conspiracy to defraud the tax agency", "5 years’ probation", "", "", "", ""],
+["2026-02-12", "Elite Diesel Service", "P", "E", "Clean Air Act conspiracy", "5 years’ probation", "$50,000 fine", "A company.", "", ""],
+["2026-06-04", "Stephen Buyer", "P", "F", "Securities fraud (insider trading)", "22 months", "$765,913 restitution; $10,000 fine", "Former Republican congressman from Indiana.", "", ""],
+["2026-07-03", "Adam Kidan", "P", "F", "Wire and mail fraud conspiracy", "70 months", "$21.7 million restitution", "Former business partner of the lobbyist Jack Abramoff.", "", ""],
+["2026-07-03", "", "P", "F", "False statement to a bank", "2 years", "$100,000 restitution", "", "", ""],
+["2026-07-03", "", "P", "E", "Clean Air Act conspiracy", "4 months", "$25,000 fine", "", "", ""],
+["2026-07-03", "", "P", "E", "Clean Air Act tampering", "3 years’ probation", "$101,510 fine", "", "", ""],
+["2026-07-03", "Clancy Logistics", "P", "E", "Clean Air Act tampering", "3 years’ probation", "$101,510 fine", "A company.", "", ""],
+["2026-07-03", "", "P", "E", "Clean Air Act; conspiracy to defraud the United States", "3 years’ probation", "$50,000 fine", "", "", ""],
+["2026-07-03", "", "P", "E", "Clean Air Act; conspiracy; tax evasion", "1 year and 1 day", "$1.2 million restitution", "", "", ""],
+["2026-07-03", "", "P", "E", "Clean Air Act violation", "1 year’s probation", "$7,500 fine", "", "", ""],
+["2026-07-03", "", "P", "E", "Clean Air Act violation", "1 year’s probation", "$4,000 fine", "", "", ""],
+["2026-07-03", "Accurate Truck Service", "P", "E", "Clean Air Act conspiracy", "1 year’s probation", "$500,000 fine", "A company.", "", ""],
+["2026-07-03", "Diesel Freak", "P", "E", "Clean Air Act conspiracy", "5 years’ probation", "$750,000 fine", "A company.", "", ""],
+["2026-07-03", "Griffin Transportation", "P", "E", "Clean Air Act conspiracy", "1 year’s probation", "$500,000 fine", "A company.", "", ""],
+["2026-07-03", "", "P", "E", "Clean Air Act violation", "4 months", "$1 million fine", "", "", ""],
+["2026-07-03", "Custom Auto of Rexburg", "P", "E", "Clean Air Act tampering", "5 years’ probation", "$1 million fine", "A company.", "", ""],
+["2026-07-03", "GDP Tuning", "P", "E", "Clean Air Act conspiracy", "5 years’ probation", "$1 million fine", "A company.", "", ""],
+["2026-07-03", "", "P", "E", "Clean Air Act conspiracy", "36 months’ probation", "$600,000 fine", "", "", ""],
+["2026-07-03", "Mackenzie Spurlock", "P", "E", "Clean Air Act tampering", "5 years’ probation", "$32,000 fine", "Alaska diesel mechanic and repair shop owner.", "", ""],
+["2026-09-03", "John Dougherty", "C", "K", "Union embezzlement, honest services fraud, tax offences", "72 months", "", "Former Philadelphia union leader.", "", ""],
+["2026-09-03", "Patrick Adamiak", "P", "G", "Unregistered firearms, machine gun, destructive device", "240 months", "", "Former U.S. Navy sailor.", "", ""],
+["2026-09-03", "", "P", "E", "Clean Air Act conspiracy; obstruction", "3 years’ probation", "$40,000 fine", "", "", ""],
+["2026-09-03", "", "P", "E", "Clean Air Act and fraud conspiracy", "3 years’ probation", "$10,000 fine", "", "", ""],
+["2026-09-03", "", "P", "D", "Methamphetamine conspiracy", "1 year; later 18 months", "", "", "", ""],
+["2026-09-03", "", "C", "D", "Drug conspiracy", "148 months", "", "", "", ""],
+["2026-09-03", "", "P", "F", "Making counterfeit currency", "5 years’ probation", "", "", "", ""],
+["2026-09-03", "", "P", "F", "Possessing counterfeit currency", "18 months’ probation", "$4,500 restitution", "", "", ""],
+["2026-09-03", "", "P", "E", "Clean Air Act tampering", "3 years’ probation", "$50,000 fine", "", "", ""],
+["2026-09-03", "", "P", "G", "Unregistered firearms", "2 years’ probation", "", "", "", ""],
+["2026-09-03", "", "P", "F", "Bank embezzlement", "1 day", "$500 fine", "", "", ""],
+["2026-09-03", "", "P", "G", "Selling ammunition to a prohibited person", "2 years’ probation", "", "", "", ""],
+["2026-09-03", "", "C", "D", "Drug conspiracy", "200 months", "", "", "", ""],
+["2026-09-03", "", "P", "E", "Clean Air Act conspiracy", "5 years’ probation", "$66,000 fine", "", "", ""],
+["2026-09-03", "", "C", "D", "Marijuana conspiracy", "360 months", "", "", "", ""],
+["2026-09-03", "", "C", "D", "Marijuana conspiracy", "120 months", "", "", "", ""],
+["2026-09-03", "", "P", "F", "Counterfeit securities conspiracy", "3 years’ probation", "$1,001 restitution", "", "", ""],
+["2026-09-03", "", "P", "E", "Clean Air Act tampering", "3 years’ probation", "$150,000 fine", "", "", ""],
+["2026-09-03", "", "P", "G", "Unregistered firearm", "1 year’s probation", "", "", "", ""],
+["2026-09-03", "", "P", "D", "Cocaine conspiracy", "156 months", "$25,000 fine", "", "", ""],
+["2026-09-03", "", "P", "E", "Accessory to Clean Air Act tampering", "12 months’ probation", "$88,514 fine", "", "", ""],
+["2026-09-03", "", "P", "E", "Clean Air Act conspiracy", "5 years’ probation", "$75,000 fine", "", "", ""],
+["2026-09-03", "", "P", "E", "Clean Air Act conspiracy", "Fine only", "$100,000 fine", "", "", ""],
+["2026-09-03", "", "P", "F", "Money laundering conspiracy", "24 months", "", "", "", ""],
+["2026-09-03", "", "P", "G", "Unregistered silencer", "24 months", "", "", "", ""],
+["2026-09-03", "", "P", "E", "Clean Air Act conspiracy", "1 year’s probation", "$2,000 fine", "", "", ""],
+["2026-09-03", "", "P", "E", "Clean Air Act conspiracy", "1 year’s probation", "$2,000 fine", "", "", ""],
+["2026-09-03", "", "P", "E", "Accessory to Clean Air Act tampering", "6 months", "", "", "", ""],
+["2026-09-03", "", "C", "D", "Methamphetamine conspiracy; firearm offence", "180 months", "", "", "", ""],
+["2026-09-08", "Emory Clash Jones", "P", "D", "Cocaine conspiracy", "151 months", "", "Executive at Roc Nation, the entertainment company of Jay-Z, who pushed for his release, according to The New York Times.", "", ""],
+["2026-10-13", "", "P", "E", "Clean Air Act conspiracy", "5 years’ probation", "$66,000 fine", "", "", ""],
+["2026-10-13", "", "P", "E", "Clean Air Act conspiracy", "5 years’ probation", "$6,000 fine", "", "", ""],
+["2026-11-20", "Pete Rose", "P", "F", "False tax returns (1985 and 1987)", "5 months", "$50,000 fine", "Baseball’s career hits leader. Pardoned after his death.", "", ""],
+["2026-12-02", "Billie Holiday", "P", "D", "Narcotics possession (1947)", "1 year and 1 day", "", "The singer, born Eleanora Fagan. Pardoned after her death.", "", ""],
+["2026-12-02", "Joe Louis", "P", "F", "Tax offences", "None listed", "", "Heavyweight champion. Pardoned after his death.", "", ""],
+["2026-12-02", "Chris Young", "P", "D", "Cocaine and crack conspiracy; firearm offences", "Time served", "", "Trump commuted his sentence in January 2021.", "", ""],
+["2026-12-02", "Judith Negron", "P", "F", "Health care fraud, money laundering", "Time served", "$87.5 million restitution", "Trump commuted her sentence in 2020. Convicted in the same fraud as Lawrence Duran.", "", ""],
+["2026-12-02", "Crystal Munoz", "P", "D", "Marijuana conspiracy", "Time served", "", "Trump commuted her sentence in 2020.", "", ""],
+["2026-12-02", "Tynice Hall", "P", "D", "Crack cocaine and firearm offences", "Time served", "", "Trump commuted her sentence in 2020.", "", ""],
+["2026-12-02", "Ferome Brown", "P", "D", "Crack cocaine possession", "44 months", "", "Founder of a non-profit working against violence.", "", ""],
+["2026-12-02", "Bethany Kendall", "C", "D", "Drug conspiracy; methamphetamine", "188 months", "", "Named by the White House when it announced the December grants.", "", ""],
+["2026-12-02", "Scott Sibella", "P", "F", "Failing to report suspicious casino transactions", "12 months’ probation", "$9,500 fine", "Former president of the MGM Grand in Las Vegas.", "", ""],
+["2026-12-02", "Power Performance Enterprises", "P", "E", "Clean Air Act conspiracy and tampering", "5 years’ probation", "$1.5 million fine", "A company.", "", ""],
+["2026-12-02", "Kory Willis", "P", "E", "Clean Air Act conspiracy and tampering", "36 months’ probation", "$1.55 million fine", "Owner of Power Performance Enterprises.", "", ""],
+["2026-12-02", "", "C", "D", "Crack cocaine conspiracy", "292 months", "", "", "", ""],
+["2026-12-02", "", "C", "D", "Methamphetamine and firearm offences", "180 months", "", "", "", ""],
+["2026-12-02", "", "P", "D", "Methamphetamine distribution", "78 months", "", "", "", ""],
+["2026-12-02", "", "P", "O", "False statements on entering the United States", "None listed", "", "", "", ""],
+["2026-12-02", "", "P", "D", "Marijuana conspiracy", "3 years’ probation", "", "", "", ""],
+["2026-12-02", "", "P", "G", "Carrying a firearm in drug trafficking", "5 years", "", "", "", ""],
+["2026-12-02", "", "P", "O", "Impersonating a federal officer; interfering with a flight crew", "5 months", "$20,000 fine", "", "", ""],
+["2026-12-02", "", "P", "O", "Stolen mail", "5 months", "", "", "", ""],
+["2026-12-02", "", "P", "D", "Marijuana conspiracy; cocaine possession", "3 years’ probation", "", "", "", ""],
+["2026-12-02", "", "P", "D", "MDMA conspiracy", "12 months", "$7,200 fine", "", "", ""],
+["2026-12-02", "", "P", "E", "Clean Air Act tampering", "4 years’ probation", "$10,000 fine", "", "", ""],
+["2026-12-02", "", "P", "E", "Clean Air Act conspiracy and violations", "Judgment vacated", "", "", "", ""],
+["2026-12-02", "", "P", "E", "Clean Air Act and fraud conspiracy", "1 year’s probation", "$50,000 fine", "", "", ""],
+["2026-12-02", "", "P", "F", "False tax return", "3 years’ probation", "", "", "", ""],
+["2026-12-02", "", "P", "F", "Sherman Act (antitrust) violation", "90 days", "$15,000 fine", "", "", ""],
+["2026-12-02", "", "P", "O", "Unauthorized telecommunications use", "2 years’ probation", "$2,000 fine; $51 restitution", "", "", ""],
+["2026-12-02", "", "P", "O", "Stolen mail", "5 years’ probation; later 9 months", "$698 restitution", "", "", ""],
+["2026-12-02", "", "P", "G", "Possessing a firearm as a drug user", "30 months", "$10,000 fine", "", "", ""],
+["2026-12-02", "", "P", "D", "Marijuana conspiracy", "12 months", "", "", "", ""],
+["2026-12-02", "", "P", "F", "False income tax return", "1 year’s probation", "$2,000 fine", "", "", ""],
+["2026-12-02", "", "P", "D", "Cocaine conspiracy", "24 months", "", "", "", ""],
+["2026-12-02", "", "P", "O", "Copyright infringement conspiracy", "1 month", "", "", "", ""],
+["2026-12-02", "", "P", "O", "Defence export and classified document offences", "8 months", "", "", "", ""],
+["2026-12-02", "", "P", "O", "Stolen money order forms", "3 years, mostly suspended", "", "", "", ""],
+["2026-12-02", "", "P", "D", "Cocaine distribution", "2.5 years", "", "", "", ""],
+["2026-12-02", "", "P", "D", "Methamphetamine possession with intent", "60 months", "", "", "", ""],
+["2026-12-02", "", "P", "O", "Trafficking counterfeit goods", "1 year’s probation", "$1,000 fine", "", "", ""],
+["2026-12-02", "", "P", "E", "Clean Air Act tampering", "3 years’ probation", "$34,000 fine", "", "", ""],
+["2026-12-02", "", "P", "D", "Ecstasy conspiracy", "5 years’ probation", "", "", "", ""],
+["2026-12-02", "", "P", "E", "Clean Air Act tampering", "12 months’ probation", "$10,000 fine", "", "", ""],
+["2026-12-02", "", "P", "F", "Income tax evasion", "5 years, mostly suspended", "$10,000 fine", "", "", ""],
+["2026-12-02", "", "P", "E", "Clean Air Act violation and conspiracy", "2 years’ probation", "$500,000 fine", "", "", ""],
+["2026-12-02", "", "P", "O", "Unauthorized satellite decryption", "5 months", "$17,688 fine", "", "", ""],
+["2026-12-02", "", "P", "F", "Mail fraud", "2 years’ probation", "$1,000 fine", "", "", ""],
+["2026-12-02", "", "P", "D", "Obtaining a controlled substance by fraud", "30 days", "$5,000 fine", "", "", ""],
+["2026-12-02", "", "P", "O", "Satellite interception device", "3 years’ probation", "$500 fine; $1,257 restitution", "", "", ""],
+["2026-12-02", "", "P", "E", "Clean Air Act tampering", "5 years’ probation", "$250,000 fine", "", "", ""],
+["2026-12-02", "", "P", "F", "Unlicensed money transmitting", "1 year’s probation", "$250 fine", "", "", ""],
+["2026-12-02", "", "P", "F", "Bank fraud; identity theft", "48 months", "$302,321 restitution", "", "", ""],
+["2026-12-02", "", "P", "O", "Unauthorized live recordings", "5 years’ probation", "$82,284 restitution", "", "", ""],
+["2026-12-02", "", "P", "F", "Unlicensed money transmitting", "3 years’ probation", "$4,500 fine", "", "", ""],
+["2026-12-02", "", "P", "D", "Methamphetamine offence", "60 months", "", "", "", ""],
+["2026-12-02", "", "P", "F", "False loan statement", "1 year’s probation", "", "", "", ""],
+["2026-12-02", "", "P", "D", "Cocaine distribution near a university", "24 months", "", "", "", ""],
+["2026-12-02", "", "P", "D", "Methamphetamine conspiracy", "60 months’ probation", "$1,000 fine", "", "", ""],
+["2026-12-02", "", "P", "F", "Mail fraud conspiracy", "2 years’ probation", "$65,689 restitution; $1,000 fine", "", "", ""],
+["2026-12-02", "", "P", "D", "Controlled substance with intent", "27 months", "", "", "", ""],
+["2026-12-02", "", "P", "D", "Methamphetamine conspiracy", "18 months", "$5,208 restitution", "", "", ""],
+["2026-12-02", "", "P", "E", "Fraud and Clean Air Act conspiracy", "3 years’ probation", "", "", "", ""],
+["2026-12-02", "", "P", "O", "Altering vehicle identification numbers", "3 years’ probation", "", "", "", ""],
+["2026-12-02", "", "P", "D", "Methamphetamine distribution", "37 months", "", "", "", ""],
+["2026-12-02", "", "P", "F", "Counterfeit currency", "24 months’ probation", "$500 restitution", "", "", ""],
+["2026-12-02", "", "P", "O", "Obstructing a health care investigation", "5 years’ probation", "$4,000 fine", "", "", ""]
+];
+const K={F:'Fraud and financial',D:'Drugs',E:'Clean Air Act',L:'Clinic blockades',J:'January 6, by name',K:'Public corruption',G:'Firearms',V:'Violence',O:'Everything else'};
+const S={hjc:['House Judiciary Democrats, August 2026','https://democrats-judiciary.house.gov/sites/evo-subsites/democrats-judiciary.house.gov/files/evo-media-document/2026-08-hjc-dems-staff-report-pardons-inc.pdf'],abs:['Atlanta Black Star, December 13, 2026','https://atlantablackstar.com/2026/12/13/trump-orders-crackdown-on-booming-pardon-business/'],reason:['Reason, July 26, 2026','https://reason.com/2026/07/26/trump-says-he-believes-in-giving-people-a-second-chance-for-6000-people-the-answer-was-no/'],crew:['CREW','https://www.citizensforethics.org/reports-investigations/crew-reports/at-least-33-pardoned-insurrectionists-face-other-criminal-charges-but-many-are-now-going-free/'],cbs:['CBS News','https://www.cbsnews.com/news/trump-jan-6-pardons'],clc:['Campaign Legal Center','https://campaignlegal.org/index%2Ephp/update/inside-pardon-playbook-analysis-president-trumps-clemency-abuses'],sen:['Senate Democrats, February 20, 2026','https://www.democrats.senate.gov/02/20/2026/trump-pardons'],aba:['ABA Journal','https://www.abajournal.com/news/article/billionaire-received-pardon-after-family-company-hired-former-trump-lawyer-alina-habba'],gv:['The New York Times, via GV Wire, October 21, 2026','https://gvwire.com/2026/10/21/a-billionaire-wanted-a-trump-pardon-his-family-gave-alina-habba-a-50-million-deal/'],lc:['Law Commentary, October 20, 2026','https://www.lawcommentary.com/articles/trump-pardon-alina-habba-50-million-deal']};
+const $=i=>document.getElementById(i),e=s=>String(s).replace(/[&<>"]/g,c=>'&#'+c.charCodeAt(0)+';');
+const M=['Jan','Feb','Mar','Apr','May','June','July','Aug','Sept','Oct','Nov','Dec'],dt=s=>{const[y,m,d]=s.split('-');return M[m-1]+' '+ +d+', '+y};
+const cnt=k=>D.filter(r=>r[3]===k).length,ks=Object.keys(K).sort((a,b)=>(a==='O')-(b==='O')||cnt(b)-cnt(a)),mx=Math.max(...ks.map(cnt));
+$('tot').textContent=D.length;
+$('hb').innerHTML=ks.map(k=>`<span>${K[k]}</span><div><i style="width:${cnt(k)/mx*82}%"></i>${cnt(k)}</div>`).join('');
+$('k').innerHTML+=ks.map(k=>`<option value="${k}">${K[k]}</option>`).join('');
+const DOJ='<a href="https://www.justice.gov/pardon/clemency-statistics">Justice Department clemency statistics</a>',NYT='<a href="https://www.nytimes.com/interactive/2026/12/22/us/trump-pardons-clemency-commutations.html">The New York Times, December 22, 2026</a>';
+const P2=D.filter(r=>r[2]==='P').length,P=[['Clinton',396,61,2],['George W. Bush',189,11,0],['Obama',212,1715,0],['Trump, first term',144,94,0],['Biden',80,4165,0],['Trump, since 2025',P2,D.length-P2,0]],sum=r=>r[1]+r[2]+r[3],num=n=>n.toLocaleString('en-CA');
+const C=[['How many',P.map(r=>[r[0],sum(r),num(sum(r))]),'By the count alone, Trump looks modest. Obama and Biden granted far more, almost all of it shorter sentences for drug offenders. The January 6 proclamation, covering nearly 1,600 people, adds only 14 names to his bar.','Named grants only. Clinton, Bush and Obama served eight years, Biden and Trump’s first term four, and Trump’s second is not yet two. Source: '+DOJ+'; this ledger for Trump since 2025.'],
+['Full pardons',P.map(r=>[r[0],r[1]/sum(r)*100,Math.round(r[1]/sum(r)*100)+'%']),'A commutation shortens a sentence. A pardon forgives the crime. Most of Trump’s grants are pardons, which is a sharp break from Obama and Biden but not from Clinton or Bush.','Pardons as a share of each president’s named grants. Source: '+DOJ+'; this ledger for Trump since 2025.'],
+['Drug offenders',[['Obama and Biden',90,'more than 90%'],['Trump, first term',35,'35%'],['Trump, since 2025',17,'17%']],'This is the real change. Mercy used to go mostly to people serving time for non-violent drug crimes. Now fewer than one grant in five does.','Share of grants going to non-violent drug offenders. Source: '+NYT+'.'],
+['Black recipients',[['Obama',70,'70%'],['Biden',67,'67%'],['Trump, both terms',21,'21%'],['Federal prisoners',40,'about 40%']],'Black Americans received about two-thirds of the grants under Obama and Biden, and about one in five under Trump.','Race is known only for people who were in federal custody, which leaves out nearly 60% of Trump’s recipients since 2025. Source: '+NYT+'.']];
+const tb=document.querySelector('.tabs');tb.innerHTML=C.map((c,i)=>`<button role="tab" id="tab${i}" aria-controls="cp">${c[0]}</button>`).join('');
+const pick=n=>{const c=C[n],m=Math.max(...c[1].map(r=>r[1])),z=n?100:m;[...tb.children].forEach((b,i)=>{b.setAttribute('aria-selected',i===n);b.tabIndex=i===n?0:-1});$('cp').setAttribute('aria-labelledby','tab'+n);
+$('gr').innerHTML=c[1].map(r=>`<span>${r[0]}</span><div><i class="${r[0].startsWith('Trump')?'t':''}" style="width:${r[1]/z*72}%"></i>${r[2]}</div>`).join('');$('say').textContent=c[2];$('cs').innerHTML=c[3]};
+[...tb.children].forEach((b,i)=>b.addEventListener('click',()=>pick(i)));tb.addEventListener('keydown',x=>{const d={ArrowRight:1,ArrowLeft:-1}[x.key];if(d){const n=([...tb.children].indexOf(document.activeElement)+d+4)%4;pick(n);tb.children[n].focus()}});pick(0);
+const src=r=>r[9]?`<p class="s">Sources: ${r[9].split(',').map(x=>`<a href="${S[x][1]}">${S[x][0]}</a>`).join('; ')}</p>`:'';
+const row=r=>{const h=`<span class="s dt">${dt(r[0])}</span><span><span class="n">${e(r[1]||'Private individual')}</span>${r[8]?'<br><span class="tie">Reported money or tie</span>':''}</span><span>${e(r[4])}<br><span class="s">${e(r[5])}${r[6]?' · '+e(r[6]):''}</span></span><span class="s ty">${r[2]==='P'?'Pardon':'Commutation'}</span>`;
+return r[7]||r[8]?`<details><summary>${h}</summary><div class="bd">${r[7]?`<p>${e(r[7])}</p>`:''}${r[8]?`<p><b>On record:</b> ${e(r[8])}</p>`:''}${src(r)}</div></details>`:`<div class="pl">${h}</div>`};
+const A=[...D].sort((a,b)=>b[0].localeCompare(a[0]));
+const draw=()=>{const q=$('q').value.trim().toLowerCase(),v=$('v').value,k=$('k').value;
+const r=A.filter(x=>(v==='a'||(v==='n'?x[1]:x[8]))&&(!k||x[3]===k)&&(!q||(x.join(' ')+' '+K[x[3]]).toLowerCase().includes(q)));
+$('list').innerHTML=r.map(row).join('')||'<p style="padding:20px 0">Nothing matches. Try “Every grant” or clear the search.</p>';$('c').textContent=`Showing ${r.length} of ${D.length}, newest first`};
+['q','v','k'].forEach(i=>$(i).addEventListener('input',draw));draw();
+addEventListener('claude:export',x=>x.detail.setRows('#list',A.map(r=>({Date:dt(r[0]),Name:r[1]||'Private individual',Action:r[2]==='P'?'Pardon':'Commutation',Kind:K[r[3]],Offence:r[4],Sentence:r[5],Money:r[6],About:r[7],'Reported tie':r[8]}))));
+}
+</script></body></html>
