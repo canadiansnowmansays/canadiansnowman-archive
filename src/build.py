@@ -29,6 +29,34 @@ ROMAN = {"I": 1, "V": 5, "X": 10, "L": 50, "C": 100}
 e = html.escape
 
 
+def link_id(url):
+    """The part of a ledger's address that identifies it, however the link is written."""
+    return re.sub(r"[?#].*$", "", url).replace("/edit", "").rstrip("/").rsplit("/", 1)[-1]
+
+
+def ledger_art(posts, slug="keeping-count-the-ledgers"):
+    """Pictures in the ledgers index essay: ({ledger id: picture}, lead picture)."""
+    from bs4 import BeautifulSoup
+    p = next((p for p in posts if p["slug"] == slug), None)
+    f = os.path.join(HERE, "data", "posts", p["num"] + ".html") if p else ""
+    if not os.path.exists(f):
+        return {}, None
+    art, lead, current = {}, None, None
+    for t in BeautifulSoup(open(f, encoding="utf-8").read(), "html.parser").find_all(["h2", "h3", "h4", "img"]):
+        if t.name != "img":
+            current = link_id(t.a["href"]) if t.a and t.a.get("href") else t.get_text(strip=True)
+            continue
+        fig = t.find_parent("figure")
+        cap = fig.find("figcaption") if fig else None
+        cap = cap.get_text(" ", strip=True).rstrip(".") if cap else ""
+        pic = {"src": t["src"], "alt": t.get("alt") or cap, "caption": cap}
+        if current is None:
+            lead = lead or pic
+        else:
+            art.setdefault(current, pic)
+    return art, lead
+
+
 def fmt_date(iso, long=True):
     d = dt.datetime.fromisoformat(iso.replace("Z", "+00:00")).astimezone(dt.timezone(dt.timedelta(hours=-5)))
     return d.strftime("%-d %B %Y") if long else d.strftime("%-d %b %Y")
@@ -258,6 +286,9 @@ document.querySelectorAll('.order button').forEach(b => b.addEventListener('clic
     write("sections/index.html", page(rel, f"All series · {SITE_NAME}", body, active="Series"))
 
     # ---------- ledgers index ----------
+    # Pictures come from the index essay, "Keeping Count: The Ledgers": each one sits
+    # under its ledger's heading there, so a picture changed on Substack changes here too.
+    art, lead_art = ledger_art(posts)
     items = []
     for l in ledgers:
         ser = l.get("series")
@@ -273,8 +304,14 @@ document.querySelectorAll('.order button').forEach(b => b.addEventListener('clic
                    f'<details><summary style="cursor:pointer;font:600 .88rem var(--sans)">Watch the 31-second video summary</summary>'
                    f'<video controls muted playsinline preload="none" width="1080" height="1080" poster="{v}.jpg" src="{v}.mp4" aria-label="{e(l["title"])}, animated" '
                    f'style="display:block;width:100%;max-width:480px;height:auto;margin:.8rem 0 .3rem"></video><p class="meta">{e(l.get("video_note", ""))}</p></details>')
-        items.append(f'<li><h3><a href="{e(href)}">{e(l["title"])}</a></h3><p>{e(l["about"])}</p><p class="meta">{ser_link.lstrip(" ·")}{live}</p>{vid}</li>')
+        a = art.get(link_id(l.get("slug") or l.get("live") or l.get("external") or ""))
+        fig = (f'<figure><a href="{e(href)}"><img src="{e(a["src"])}" alt="{e(a["alt"])}" loading="lazy"></a>'
+               f'<figcaption>{e(a["caption"])}</figcaption></figure>') if a else ""
+        items.append(f'<li{" class=pic" if fig else ""}>{fig}<div><h3><a href="{e(href)}">{e(l["title"])}</a></h3><p>{e(l["about"])}</p><p class="meta">{ser_link.lstrip(" ·")}{live}</p>{vid}</div></li>')
+    top_fig = (f'<figure class="ledgerlead"><img src="{e(lead_art["src"])}" alt="{e(lead_art["alt"])}">'
+               f'<figcaption>{e(lead_art["caption"])}</figcaption></figure>') if lead_art else ""
     body = f"""<header class="serieshead"><h1>Public ledgers</h1><p class="meta">The running records behind the series: what was undone, what can be repaired, and the draft bills offered from north of the border. Copies here are refreshed weekly from the live versions.</p></header>
+{top_fig}
 <ul class="ledgers">{''.join(items)}</ul>"""
     write("ledgers/index.html", page("../", f"Ledgers · {SITE_NAME}", body, active="Ledgers"))
 
