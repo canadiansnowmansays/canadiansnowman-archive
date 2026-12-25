@@ -1,8 +1,10 @@
 name: Update and publish the archive
 
 on:
-  # Substack refuses requests from GitHub's servers, so new essays are fetched by a
-  # weekly Claude scheduled task (Sundays, 12:39 p.m. Toronto), which pushes them here; each push rebuilds the site.
+  # Every day this fetches new essays and any essay revised on Substack. Substack sometimes
+  # refuses GitHub's servers; the Sunday Claude scheduled task double-checks and fills any gap.
+  schedule:
+    - cron: "17 18 * * *"     # 1:17 p.m. Toronto in winter, 2:17 p.m. in summer
   workflow_dispatch:          # "Run workflow" button on the Actions tab
   push:
     branches: [main]
@@ -21,6 +23,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main             # a run that waited in line must start from the newest copy
 
       - uses: actions/setup-python@v5
         with:
@@ -33,11 +37,12 @@ jobs:
       - name: Install
         run: pip install beautifulsoup4
 
-      - name: Fetch new essays from Substack
+      - name: Fetch new and revised essays from Substack
+        timeout-minutes: 30
         continue-on-error: true   # if Substack is unreachable, still publish what we have
         run: |
-          # Once a week (Sunday's first run) re-check every essay's title and series
-          if [ "$(date -u +%u)" = "7" ] && [ "$(date -u +%H)" -lt "06" ]; then
+          # Daily and hand-started runs also pick up edits; a push only looks for new essays
+          if [ "${{ github.event_name }}" != "push" ]; then
             python src/update.py --full
           else
             python src/update.py
@@ -49,7 +54,8 @@ jobs:
           git config user.email "archive-bot@users.noreply.github.com"
           git add src
           if ! git diff --cached --quiet; then
-            git commit -m "Add new essays from Substack"
+            git commit -m "Update essays from Substack"
+            git pull --rebase origin main
             git push
           fi
 
