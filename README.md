@@ -11,7 +11,7 @@ Nothing needs doing by hand. Every day in the early afternoon (Toronto time),
 saves new essays into `src/data/`, re-copies any essay revised on Substack, picks up
 new series, then rebuilds the site and its full-text search and publishes it.
 
-Substack sometimes refuses requests from GitHub's servers. If so, the site stays as it
+Substack usually refuses requests from GitHub's servers. When it does, the site stays as it
 was, and the weekly Claude scheduled task (Sunday mornings) catches up. That task also
 checks GitHub's work and refreshes the public ledgers. Every push to `main` rebuilds
 the site too.
