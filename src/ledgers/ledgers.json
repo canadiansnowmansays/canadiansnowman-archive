@@ -84,6 +84,7 @@
     "title": "The Precedent Ledger",
     "slug": "D5zL9gDobEd64dje5AbtGZ",
     "series": "The Rule of Five",
+    "series_url": "https://canadiansnowmansays.substack.com/s/the-rule-of-five",
     "about": "The precedents the Roberts Court has overruled or hollowed out, the cases pending this term, and the emergency orders decided without argument."
   },
   {
@@ -91,10 +92,12 @@
     "title": "The Missing Workers: The Break-Even Ledger",
     "slug": "JqFHu6hFBxrLc7wozmJoX3",
     "series": "The Missing Workers",
+    "series_url": "https://canadiansnowmansays.substack.com/s/the-missing-workers",
     "about": "How many jobs the U.S. economy needs each month to hold unemployment steady, set against what it is actually adding."
   },
   {
     "title": "The Overlord Ledger",
+    "series": "An Oligarch Review",
     "external": "https://claude.ai/artifact/V6AP713EhiGr3QdKzzQKDL",
     "about": "Kept as a live page in Claude; opens there."
   },

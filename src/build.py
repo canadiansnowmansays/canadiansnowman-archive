@@ -291,7 +291,10 @@ document.querySelectorAll('.order button').forEach(b => b.addEventListener('clic
     items = []
     for l in ledgers:
         ser = l.get("series")
-        ser_link = f' · <a href="../sections/{sslug(ser)}/">{e(meta.get(ser, {}).get("short", ser))}</a>' if ser in by else ""
+        # A series with no essays yet has no page here: link its Substack landing page
+        # until its first essay arrives, then this switches to the archive's own page.
+        ser_href = f"../sections/{sslug(ser)}/" if ser in by else l.get("series_url")
+        ser_link = f' · <a href="{e(ser_href)}">{e(meta.get(ser, {}).get("short", ser))}</a>' if ser and ser_href else ""
         if l.get("file"):
             href, live = f'{l["file"]}/', (f' · <a href="{l.get("live") or "https://claude.ai/artifact/" + l["slug"]}">Live version in Claude</a>' if (l.get("live") or l.get("slug")) else "")
         else:
