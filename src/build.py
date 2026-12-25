@@ -161,7 +161,10 @@ def build(out):
     # ---------- public ledgers ----------
     ldir = os.path.join(HERE, "ledgers")
     ledgers = json.load(open(os.path.join(ldir, "ledgers.json"), encoding="utf-8")) if os.path.isdir(ldir) else []
-    ledger_for = {l["series"]: l for l in ledgers if l.get("series") and l.get("file")}
+    ledgers_for = defaultdict(list)  # a series can have more than one
+    for l in ledgers:
+        if l.get("series") and (l.get("file") or "/artifact/" in l.get("external", "")):
+            ledgers_for[l["series"]].append(l)
     bar = ('<div style="position:sticky;top:0;z-index:99999;display:flex;gap:1rem;justify-content:space-between;align-items:center;'
            'padding:.45rem 1rem;background:#1b2430;color:#fff;font:600 13px/1.4 system-ui,-apple-system,Segoe UI,sans-serif">'
            '<a href="../../" style="color:#fff;text-decoration:none">❄ Canadian Snowman Says · The Archive</a>'
@@ -247,9 +250,11 @@ def build(out):
         art = f'<img class="landing-img" src="{e(cdn(pic, 600))}" alt="">' if pic else ""
         n = len(ps)
         toggle = "" if n < 3 else f"""<div class="order" role="group" aria-label="Order"><button data-o="old"{' aria-pressed="true"' if not newest else ''}>Oldest first</button><button data-o="new"{' aria-pressed="true"' if newest else ''}>Newest first</button></div>"""
-        led = ledger_for.get(name)
-        if led:
-            paras += f'<p class="ledgerlink">Companion ledger: <a href="{rel}ledgers/{led["file"]}/">{e(led["title"])}</a></p>'
+        leds = ledgers_for.get(name)
+        if leds:
+            links = " · ".join(
+                f'<a href="{e(rel + "ledgers/" + l["file"] + "/" if l.get("file") else l["external"])}">{e(l["title"])}</a>' for l in leds)
+            paras += f'<p class="ledgerlink">Companion ledger{"s" if len(leds) > 1 else ""}: {links}</p>'
         body = f"""<p class="crumbs">{crumbs}</p>
 <header class="landing">{art}<div><h1>{e(name)}</h1>{paras}
 <p class="meta">{n} essay{'s' if n != 1 else ''} · <a href="{e(s.get('substack') or SUBSTACK + '/s/' + sslug(name))}">This series on Substack</a></p></div></header>
