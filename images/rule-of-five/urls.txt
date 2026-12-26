@@ -5,3 +5,14 @@ part2-harriet-scott.jpg https://commons.wikimedia.org/wiki/Special:FilePath/Harr
 part2-st-louis-courthouse.jpg https://commons.wikimedia.org/wiki/Special:FilePath/Old_Saint_Louis_Courthouse_-_Saint_Louis,_Missouri_-_March_31,_2014.jpg?width=1400
 part2-taney.jpg https://commons.wikimedia.org/wiki/Special:FilePath/Roger_B._Taney_-_Brady-Handy.jpg?width=900
 part2-curtis.jpg https://commons.wikimedia.org/wiki/Special:FilePath/B.R._Curtis_LCCN2018697006.jpg?width=900
+part3-hughes-court.jpg https://commons.wikimedia.org/wiki/Special:FilePath/Supreme_Court_1932%E2%80%931937.jpg?width=1280
+part3-roosevelt-fireside.jpg https://commons.wikimedia.org/wiki/Special:FilePath/Roosevelt_Fireside_Chat_1937_cropped.jpg?width=1280
+part3-owen-roberts.jpg https://commons.wikimedia.org/wiki/Special:FilePath/Justice_Owen_J._Roberts_LCCN2016874087.jpg?width=960
+part3-hughes.jpg https://commons.wikimedia.org/wiki/Special:FilePath/Chief_Justice_Charles_Evans_Hughes_LCCN2016877164.jpg?width=960
+part3-robinson.jpg https://commons.wikimedia.org/wiki/Special:FilePath/Sen._Joseph_T._Robinson_(portrait_crop).jpg?width=960
+part4-warren-court.png https://commons.wikimedia.org/wiki/Special:FilePath/Warren_Court_(1953_-_1954).png?width=1280
+part4-marshall-brown.jpg https://commons.wikimedia.org/wiki/Special:FilePath/George_Edward_Chalmer_Hayes,_Thurgood_Marshall,_and_James_Nabrit_in_1954_winning_Brown_case.jpg
+part4-little-rock.jpg https://commons.wikimedia.org/wiki/Special:FilePath/Operation_Arkansas,_Little_Rock_Nine.jpg?width=1280
+part4-gideon-petition.jpg https://commons.wikimedia.org/wiki/Special:FilePath/Gideon_petition_for_certiorari.jpg?width=960
+part4-impeach-warren.png https://commons.wikimedia.org/wiki/Special:FilePath/Impeach_Warren.png?width=960
+part4-fortas-johnson.jpg https://commons.wikimedia.org/wiki/Special:FilePath/Abe_Fortas_with_Lyndon_B._Johnson.jpg?width=960
