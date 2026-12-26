@@ -1,0 +1,7 @@
+part1-madison.jpg https://commons.wikimedia.org/wiki/Special:FilePath/James_Madison.jpg?width=900
+part1-old-chamber.jpg https://commons.wikimedia.org/wiki/Special:FilePath/Old_Supreme_Court_Chambers_-_Capitol_Building_-_Washington_-_DC_-_USA_(32817208487).jpg?width=1400
+part2-dred-scott.jpg https://commons.wikimedia.org/wiki/Special:FilePath/Dred_Scott_photograph_(circa_1857).jpg?width=900
+part2-harriet-scott.jpg https://commons.wikimedia.org/wiki/Special:FilePath/Harriet_Robinson_Scott.jpg
+part2-st-louis-courthouse.jpg https://commons.wikimedia.org/wiki/Special:FilePath/Old_Saint_Louis_Courthouse_-_Saint_Louis,_Missouri_-_March_31,_2014.jpg?width=1400
+part2-taney.jpg https://commons.wikimedia.org/wiki/Special:FilePath/Roger_B._Taney_-_Brady-Handy.jpg?width=900
+part2-curtis.jpg https://commons.wikimedia.org/wiki/Special:FilePath/B.R._Curtis_LCCN2018697006.jpg?width=900
