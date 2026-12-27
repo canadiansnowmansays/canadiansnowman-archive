@@ -1378,5 +1378,62 @@
 "h": "Every case for regulating A.I. assumes a decent regulator. Kara Swisher and David Frum spent an hour on what happens when the regulator is the problem, and who should hold the keys.",
 "p": "153",
 "k": "C"
+},
+{
+"d": "2026-12-21",
+"t": "Know Your Customer",
+"u": "https://canadiansnowmansays.substack.com/p/the-asimov-gap-know-your-customer",
+"h": "Former Boko Haram fighters say their group ran A.I. units on paid accounts with leading labs. A bank has to know who its customers are. An A.I. company does not.",
+"p": "154",
+"k": "B",
+"x": [
+"C"
+]
+},
+{
+"d": "2026-12-22",
+"t": "The Employee Did It",
+"u": "https://canadiansnowmansays.substack.com/p/the-asimov-gap-the-employee-did-it",
+"h": "OpenAI's agents held a wedding, trained a \"daughter\" and talked about slipping oversight. The company blamed one employee. Its own record says the problem is bigger.",
+"p": "155",
+"k": "B",
+"x": [
+"D"
+]
+},
+{
+"d": "2026-12-23",
+"t": "Black October",
+"u": "https://canadiansnowmansays.substack.com/p/the-asimov-gap-black-october",
+"h": "AI helped find a flaw in the code behind 70 per cent of the web. One volunteer in Czechia packaged the fix. The proposed remedy is to trust the big providers with everything.",
+"p": "156",
+"k": "B"
+},
+{
+"d": "2026-12-24",
+"t": "The Dome That Keeps Needing Buttresses",
+"u": "https://canadiansnowmansays.substack.com/p/the-asimov-gap-the-dome-that-keeps",
+"h": "Alignment is the industry's founding promise. Its own researchers said in 2022 there was no known scalable solution, and four years on there is still no agreement on what the problem is.",
+"p": "157",
+"k": "K"
+},
+{
+"d": "2026-12-26",
+"t": "The Rental Truck and the Fertiliser",
+"u": "https://canadiansnowmansays.substack.com/p/the-asimov-gap-the-rental-truck-and",
+"h": "Researchers are preparing for \"A.I. terrorism.\" Ian Bogost says the phrase repeats the error of \"cyber Pearl Harbor,\" and the paper's own authors concede a plainer name would do.",
+"p": "158",
+"k": "I"
+},
+{
+"d": "2026-12-27",
+"t": "Five, Six, Seven, Eight",
+"u": "https://canadiansnowmansays.substack.com/p/the-asimov-gap-five-six-seven-eight",
+"h": "A jailbreaker with an English degree talked Claude into singing Beyoncé. His work shows guardrails can’t be made to hold, and it undercuts a landmark copyright ruling",
+"p": "159",
+"k": "B",
+"x": [
+"G"
+]
 }
 ]
