@@ -169,7 +169,7 @@ def build(out):
     bar = ('<div style="position:sticky;top:0;z-index:99999;display:flex;gap:1rem;justify-content:space-between;align-items:center;'
            'padding:.45rem 1rem;background:#1b2430;color:#fff;font:600 13px/1.4 system-ui,-apple-system,Segoe UI,sans-serif">'
            '<a href="../../" style="color:#fff;text-decoration:none">❄ Canadian Snowman Says · The Archive</a>'
-           '<a href="../" style="color:#f3c2c5;text-decoration:none">All ledgers →</a></div>')
+           '<a href="../" style="color:#a9dcb8;text-decoration:none">All ledgers →</a></div>')
     for l in ledgers:
         if not l.get("file"):
             continue

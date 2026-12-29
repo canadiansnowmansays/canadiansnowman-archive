@@ -4,7 +4,7 @@
   --ink: #1b2430;
   --muted: #5e6875;
   --rule: #e4e1da;
-  --accent: #b3262e;
+  --accent: #1f7a3d;
   --frost: #e9eef3;
   --serif: Charter, "Iowan Old Style", "Palatino Linotype", Georgia, serif;
   --sans: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
@@ -108,7 +108,7 @@ ul.chrono .ser { font: .74rem var(--sans); color: var(--muted); margin-left: .4r
 @media (max-width: 560px) { .prevnext { grid-template-columns: 1fr; } .prevnext .next { grid-column: 1; } }
 
 /* search */
-#search { max-width: 820px; --pagefind-ui-primary: #b3262e; --pagefind-ui-text: #1b2430; --pagefind-ui-border: #cfcac0;
+#search { max-width: 820px; --pagefind-ui-primary: #1f7a3d; --pagefind-ui-text: #1b2430; --pagefind-ui-border: #cfcac0;
   --pagefind-ui-font: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; --pagefind-ui-border-radius: 8px; }
 
 /* series landing header */
