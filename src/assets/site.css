@@ -20,6 +20,8 @@ img { max-width: 100%; height: auto; }
   border-bottom: 1px solid var(--rule); font-family: var(--sans); }
 .brand { display: flex; align-items: center; gap: .55rem; text-decoration: none; font-weight: 700; font-size: 1.05rem; letter-spacing: -.01em; }
 .brand small { font-weight: 500; color: var(--muted); font-size: .8rem; border-left: 1px solid var(--rule); padding-left: .55rem; }
+.brand img { height: 58px; width: auto; display: block; }
+@media (max-width: 560px) { .brand img { height: 46px; } }
 .masthead nav { display: flex; gap: 1.2rem; font-size: .92rem; }
 .masthead nav a { text-decoration: none; color: var(--muted); padding: .2rem 0; border-bottom: 2px solid transparent; }
 .masthead nav a:hover, .masthead nav a.active { color: var(--ink); border-bottom-color: var(--accent); }
@@ -33,7 +35,7 @@ main { max-width: 1180px; margin: 0 auto; padding: 1.5rem clamp(1rem, 4vw, 2.5re
 .hero h1 { font-size: clamp(2rem, 5vw, 3.1rem); line-height: 1.1; margin: 0 0 .8rem; letter-spacing: -.02em; }
 .hero p { color: var(--muted); font-size: 1.12rem; margin: 0 0 1.4rem; }
 .homesearch { display: flex; gap: .5rem; max-width: 560px; }
-.homesearch input { flex: 1; font: 1rem var(--sans); padding: .75rem 1rem; border: 1px solid #cfcac0; border-radius: 8px; background: #fff; }
+.homesearch input { flex: 1; min-width: 0; font: 1rem var(--sans); padding: .75rem 1rem; border: 1px solid #cfcac0; border-radius: 8px; background: #fff; }
 .homesearch button, .homesearch input:focus { outline-color: var(--accent); }
 .homesearch button { font: 600 .95rem var(--sans); padding: 0 1.2rem; border: 0; border-radius: 8px; background: var(--ink); color: #fff; cursor: pointer; }
 

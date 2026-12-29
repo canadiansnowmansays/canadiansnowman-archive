@@ -88,13 +88,14 @@ def page(rel, title, body, desc="", extra_head="", active=""):
 <title>{e(title)}</title>
 <meta name="description" content="{e(desc)}">
 <link rel="stylesheet" href="{rel}assets/site.css">
-<link rel="icon" href="{rel}assets/snowflake.svg" type="image/svg+xml">
+<link rel="icon" href="{rel}assets/icon-64.png" type="image/png">
+<link rel="apple-touch-icon" href="{rel}assets/icon-180.png">
 {extra_head}
 {GOATCOUNTER}
 </head>
 <body>
 <header class="masthead">
-  <a class="brand" href="{rel}"><img src="{rel}assets/snowflake.svg" alt="" width="26" height="26"><span>{SITE_NAME}</span><small>The Archive</small></a>
+  <a class="brand" href="{rel}"><img src="{rel}assets/masthead.png" alt="{SITE_NAME}" width="292" height="58"><small>The Archive</small></a>
   <nav>{links}</nav>
 </header>
 <main>
