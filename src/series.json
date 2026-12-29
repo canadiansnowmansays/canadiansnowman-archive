@@ -716,6 +716,19 @@
   "image": "https://substack-post-media.s3.amazonaws.com/public/images/951f708b-f944-44da-878b-8602fe3358f3_566x566.png"
  },
  {
+  "name": "The Bullies",
+  "short": "The Bullies",
+  "sections": [
+   "The Bullies"
+  ],
+  "aliases": [],
+  "parent": null,
+  "order": "oldest",
+  "slug": "",
+  "description": "",
+  "image": ""
+ },
+ {
   "name": "The Capex Ledger",
   "short": "The Capex Ledger",
   "sections": [
