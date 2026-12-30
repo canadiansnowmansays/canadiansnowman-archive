@@ -33,7 +33,7 @@ To force an update now, edits included: **Actions** tab → *Update and publish 
 Series come from the section each essay is filed under on Substack. Essays filed
 under no section fall back to the May 2026 assignments, then the title prefix, then
 *Essays & Dispatches*. Grouped sections (The Middle Kingdom, The Opera Cycle,
-The AI Trials and Tribulations) are set with `"parent"` in `series.json`.
+The AI Trials and Tribulations, The Bullies) are set with `"parent"` in `series.json`.
 
 Photos are still served from Substack's image servers; the text, titles, dates and
 series structure live here.

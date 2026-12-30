@@ -296,6 +296,19 @@
   "image": "https://substack-post-media.s3.amazonaws.com/public/images/d0713211-9486-4b52-86c4-a520abe588de_586x586.png"
  },
  {
+  "name": "Licence to Bully",
+  "short": "Licence to Bully",
+  "sections": [
+   "Licence to Bully"
+  ],
+  "aliases": [],
+  "parent": "The Bullies",
+  "order": "oldest",
+  "slug": "licence-to-bully",
+  "description": "Sub series of The Bullies\n\nIn the films, the spy saves the world and is home in time for a martini. In the record, the spies overthrew elected governments, poisoned exiles, sank ships in friendly harbours and lied about all of it for decades.\n\nThis series follows the agencies that did the work their governments could deny: the CIA, the KGB and its heirs, MI6, the Stasi, Mossad, the DGSE, Pakistan's ISI, China's MSS, India's RAW, and the services of Riyadh and Tehran. Each is scored for deniability, sovereignty, body count, bullying at home and accountability.\n\nShaken, not accountable.",
+  "image": "https://substack-post-media.s3.amazonaws.com/public/images/65eeabab-2582-4887-b9f5-61024af0d254_784x784.png"
+ },
+ {
   "name": "Loyal Opposition",
   "short": "Loyal Opposition",
   "sections": [
@@ -366,7 +379,7 @@
   "aliases": [
    "Nation Bullies"
   ],
-  "parent": null,
+  "parent": "The Bullies",
   "order": "oldest",
   "slug": "nation-bullies",
   "description": "Every empire likes to believe its own bullying was different: necessary, civilising, a burden reluctantly carried. Nation Bullies tests that belief against the historical record. Across fifteen essays, the series holds the great powers to a single five-point test (overwhelming asymmetry, coercion as first resort, extraction, self-justifying rhetoric and punishment of resistance), from Rome's subjugation of its neighbours to Britain's long run of gunboat diplomacy (Ireland, the Opium Wars, the Raj, the Boer War, Suez), through the Scramble for Africa, Wilhelmine and Nazi Germany, the Soviet Union, and three eras of American power: Roosevelt's Big Stick, the Cold War coups and the invasion of Iraq. It closes with Trump's second term, scored on exactly the same terms, and a final essay tallying the results side by side, with an interactive scorecard of every case. The question isn't whether America is a bully nation. It's whether it's an unusually honest one about it.",
@@ -1692,7 +1705,7 @@
    "The Strongmen"
   ],
   "aliases": [],
-  "parent": null,
+  "parent": "The Bullies",
   "order": "oldest",
   "slug": "the-strongmen",
   "description": "Sub series of The Bullies\n\nThe Tyrantosaurus Rex: enormous appetite, loud roar, tiny arms, and a strong preference for being photographed from below. This series is a field guide to the species, from a Belgian king who owned the Congo outright to a Baghdad statue that took a US Marine recovery vehicle to bring down.\n\nEach strongman is scored on how he seized power, the terror he used to keep it, his personality cult, what he stole and how it ended. Each essay closes with Field Notes: range, diet, distinguishing features and cause of extinction.",

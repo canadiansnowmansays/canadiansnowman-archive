@@ -286,7 +286,7 @@ document.querySelectorAll('.order button').forEach(b => b.addEventListener('clic
     az = "".join(series_card(n, rel) for n in top)
     if CATCH_ALL in by:
         az += series_card(CATCH_ALL, rel)
-    body = f"""<header class="serieshead"><h1>All series</h1><p class="meta">{len(by)} series and sections, A to Z. Grouped sections (The Middle Kingdom, The Opera Cycle, The AI Trials and Tribulations) open onto their own series.</p></header>
+    body = f"""<header class="serieshead"><h1>All series</h1><p class="meta">{len(by)} series and sections, A to Z. Grouped sections (The Middle Kingdom, The Opera Cycle, The AI Trials and Tribulations, The Bullies) open onto their own series.</p></header>
 <div class="grid">{az}</div>"""
     write("sections/index.html", page(rel, f"All series · {SITE_NAME}", body, active="Series"))
 
