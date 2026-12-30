@@ -724,9 +724,9 @@
   "aliases": [],
   "parent": null,
   "order": "oldest",
-  "slug": "",
-  "description": "",
-  "image": ""
+  "slug": "the-bullies",
+  "description": "Nations, Agencies, Strongmen\n\nEvery schoolyard has one. So does every century. The Bullies brings together three series about power used to push others around.\n\nNation Bullies follows the great powers, from Rome to Washington, and scores each one against a five-point rubric.\n\nLicence to Bully follows the spies: the CIA, KGB, MI6, Mossad and others who did the work their governments could deny, with considerably less charm than 007.\n\nThe Strongmen follows the individuals, from Leopold II to Saddam Hussein. Think of it as a field guide to the Tyrantosaurus Rex: enormous appetite, tiny arms, and a weakness for bronze statues of itself.\n\nEach series stands on its own. Read together, they show the bully's three faces, the flag, the hidden hand and the strongman, and how often they turn out to be one face.",
+  "image": "https://substack-post-media.s3.amazonaws.com/public/images/bd63fda0-b2a0-483d-b547-6c2d7d0bf4b5_644x644.png"
  },
  {
   "name": "The Capex Ledger",
@@ -1684,6 +1684,19 @@
   "slug": "the-sovereign-country",
   "description": "Mark Carney told Davos in January that the US-led order was \"over.\" Eight months later, at the UN, he said it again — broadened this time to name China alongside the US, and backed by an actual initiative, \"Partners for Multilateralism,\" rather than only a warning. Part I follows the word from a standing ovation in Switzerland to a press scrum in New York, including the sharpest thing Carney said all week: asked about Trump's threat to annihilate Iran, he replied simply that \"he's speaking the language of war.\" Part II sets the rhetoric aside and checks the numbers directly against the United States — GDP, interest rates, per-capita job creation, inflation, tariff exposure, and government debt. Some of it backs Carney's case. Some of it, honestly, doesn't. Both halves are here, without the boosterism either extreme would prefer.",
   "image": "https://substack-post-media.s3.amazonaws.com/public/images/c2bbc141-3230-414b-8ff9-488fdbd2f951_672x672.png"
+ },
+ {
+  "name": "The Strongmen",
+  "short": "The Strongmen",
+  "sections": [
+   "The Strongmen"
+  ],
+  "aliases": [],
+  "parent": null,
+  "order": "oldest",
+  "slug": "the-strongmen",
+  "description": "Sub series of The Bullies\n\nThe Tyrantosaurus Rex: enormous appetite, loud roar, tiny arms, and a strong preference for being photographed from below. This series is a field guide to the species, from a Belgian king who owned the Congo outright to a Baghdad statue that took a US Marine recovery vehicle to bring down.\n\nEach strongman is scored on how he seized power, the terror he used to keep it, his personality cult, what he stole and how it ended. Each essay closes with Field Notes: range, diet, distinguishing features and cause of extinction.",
+  "image": "https://substack-post-media.s3.amazonaws.com/public/images/118413e8-3723-41c3-b2ae-6cd729894f56_1152x1152.png"
  },
  {
   "name": "The Third Rail",
