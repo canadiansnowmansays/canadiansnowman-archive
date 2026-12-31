@@ -1,7 +1,8 @@
 """Decide which series each essay belongs to.
 
 Order of authority, first match wins:
-  1. src/series_overrides.json   - hand corrections: {"<post number>": "Series Name"}
+  1. src/series_overrides.json   - hand corrections: {"<post number>": "Series Name"},
+     or "title:<how the title starts>" for an essay not yet posted
   2. the Substack section the post was filed under (posts.json "section")
   3. the May 2026 archive's assignments (src/data/may_map.json)
   4. the title prefix before the colon, matched against series.json names/aliases
@@ -53,6 +54,9 @@ def assign(p):
     num = p["num"]
     if num in OVERRIDES:
         return OVERRIDES[num]
+    for key, name in OVERRIDES.items():
+        if key.startswith("title:") and (norm(p["title"]) + " ").startswith(norm(key[6:]) + " "):
+            return name
     sec = p.get("section")
     if sec:
         return SECTION.get(norm(sec), sec)

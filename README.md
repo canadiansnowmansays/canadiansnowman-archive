@@ -25,7 +25,7 @@ To force an update now, edits included: **Actions** tab → *Update and publish 
 | `src/data/posts.json` | One record per essay: title, subtitle, date, Substack section, cover image |
 | `src/data/posts/<number>.html` | The cleaned text of each essay (the actual backup) |
 | `src/series.json` | Every series: name, short name, description, image, grouping, sort order |
-| `src/series_overrides.json` | Optional hand corrections: `{"<essay number>": "Series Name"}` |
+| `src/series_overrides.json` | Optional hand corrections: `{"<essay number>": "Series Name"}`, or `"title:<start of title>"` for an essay not yet posted |
 | `src/build.py` | Builds the site into `_site/` |
 | `src/update.py` | Fetches new essays from Substack |
 | `src/import_export.py` | One-time import from a Substack export zip |
