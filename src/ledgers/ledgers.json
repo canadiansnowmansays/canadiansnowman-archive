@@ -1,118 +1,125 @@
 [
-  {
-    "file": "reversal-ledger",
-    "title": "The Reversal Ledger",
-    "slug": "Q1hSa51htHaaJfg2UHWP4x",
-    "series": "The Pendulum and the Ratchet",
-    "about": "Every policy, law, institution and commitment the Trump administrations (2017–21 and 2025–) undid or tried to undo, and whether each can be restored.",
-    "video": "reversal-ledger-timeline",
-    "video_note": "The ledger in 31 seconds, as of 21 December 2026. No sound."
-  },
-  {
-    "file": "seed-corn-ledger",
-    "title": "The Seed Corn Ledger",
-    "slug": "JvMFpWgndVnJW3ChRtg9o8",
-    "series": "The Endless Frontier",
-    "about": "What American federally funded science produced, the good it did and how it was paid for, set against what is now under strain."
-  },
-  {
-    "file": "recovery-ledger",
-    "title": "The Recovery Ledger",
-    "slug": "4nPQUa1cuX1nkrZ912KTWQ",
-    "series": "RFK Jr Files",
-    "about": "Which of Robert F. Kennedy Jr.'s health decisions the new Congress can reverse, and how."
-  },
-  {
-    "file": "reckoning-ledger",
-    "title": "The Reckoning Ledger",
-    "slug": "5gZ6DvDVtsoiGFbtoiUH78",
-    "series": "He Loves War: The Hegseth Files",
-    "about": "The record of Pete Hegseth's tenure at the Pentagon, entry by entry."
-  },
-  {
-    "file": "code-blue-ledger",
-    "title": "The Code Blue Ledger",
-    "slug": "AL1ocXWMNYLWQEypbksfpC",
-    "series": "Code Blue: America's 80-Year Failure to Solve Healthcare",
-    "about": "The revised American Health Security Act of 2027: section by section, with an indicative fiscal tally and what changed from the December 2025 version."
-  },
-  {
-    "file": "third-rail-ledger",
-    "title": "The Third Rail Ledger",
-    "slug": "2UDkGoBGepHBL3VEfbxPiM",
-    "series": "The Third Rail",
-    "about": "The Social Security Solvency and Fairness Act of 2027: a neighbour's draft bill, section by section, with estimates."
-  },
-  {
-    "file": "asimov-gap-ledger",
-    "title": "The Asimov Gap: A Thematic Ledger",
-    "series": "The Asimov Gap",
-    "about": "Every essay in The Asimov Gap, sorted by the question it asks rather than the day it appeared, with a start-here list and a search box.",
-    "live": "https://claude.ai/artifact/G2iLM5dGNtDd3W7n2mDTxq",
-    "built": "src/ledgers/asimov/build_ledger.py"
-  },
-  {
-    "file": "ban-asi-act-ledger",
-    "title": "The Ban Artificial Superintelligence Act: A Ledger",
-    "slug": "79RmDZsJQyrMjRZiNpmFcY",
-    "series": "The Asimov Gap",
-    "about": "The Sanders–Casar bill (S. 5493 / H.R. 10538) read section by section, with the author's proposed amendments: contained and capped, not paused."
-  },
-  {
-    "file": "veto-ledger",
-    "title": "The Veto Ledger",
-    "slug": "4TJwvBFBdLsLq5MUu838VQ",
-    "series": "When Democracy Fights Back",
-    "about": "Every bill Donald Trump has vetoed in both terms: what it did, why he said no, and how close Congress came to overruling him."
-  },
-  {
-    "file": "compliance-ledger",
-    "title": "The Compliance Ledger",
-    "slug": "MCAJxMk8JTvMXmeyhuH6Br",
-    "series": "The Epstein Files",
-    "about": "What the two Epstein files laws require of the U.S. Justice Department, what it has done, and who is making it answer."
-  },
-  {
-    "file": "pardon-ledger",
-    "title": "I Beg Your Pardon",
-    "slug": "7Z2A6HN9LbX7ocbYD35wFF",
-    "series": "The Clemency Chronicles",
-    "about": "Every named pardon and commutation Donald Trump has granted since January 2025: who got it, for what, and any money or connection reported, set beside the presidents before him."
-  },
-  {
-    "file": "precedent-ledger",
-    "title": "The Precedent Ledger",
-    "slug": "D5zL9gDobEd64dje5AbtGZ",
-    "series": "The Rule of Five",
-    "series_url": "https://canadiansnowmansays.substack.com/s/the-rule-of-five",
-    "about": "The precedents the Roberts Court has overruled or hollowed out, the cases pending this term, and the emergency orders decided without argument."
-  },
-  {
-    "file": "break-even-ledger",
-    "title": "The Missing Workers: The Break-Even Ledger",
-    "slug": "JqFHu6hFBxrLc7wozmJoX3",
-    "series": "The Missing Workers",
-    "series_url": "https://canadiansnowmansays.substack.com/s/the-missing-workers",
-    "about": "How many jobs the U.S. economy needs each month to hold unemployment steady, set against what it is actually adding."
-  },
-  {
-    "file": "door-ledger",
-    "title": "The Door Ledger",
-    "slug": "SvwUGo1vB2aetsTv8xBMTD",
-    "series": "The Deal That Never Comes",
-    "series_url": "https://canadiansnowmansays.substack.com/s/the-deal-that-never-comes",
-    "about": "Every major opening and closing in U.S. immigration law since 1882: who wanted it, how long it was meant to last, and whether it is still there."
-  },
-  {
-    "title": "The Overlord Ledger",
-    "series": "An Oligarch Review",
-    "external": "https://claude.ai/artifact/V6AP713EhiGr3QdKzzQKDL",
-    "about": "Kept as a live page in Claude; opens there."
-  },
-  {
-    "title": "My CRTC intervention: advance billing",
-    "series": "Your Phone Bill and Mine",
-    "external": "https://docs.google.com/document/d/1fvaqwA0NJdzoaJZNXXvNuLXDv0f1sLo4by8H6MTQD7g/edit?usp=sharing",
-    "about": "The intervention and supplementary submission filed in CRTC proceeding 2026-134 (case 337673), asking the Commission to end advance billing. Opens in Google Docs."
-  }
+ {
+  "file": "reversal-ledger",
+  "title": "The Reversal Ledger",
+  "slug": "Q1hSa51htHaaJfg2UHWP4x",
+  "series": "The Pendulum and the Ratchet",
+  "about": "Every policy, law, institution and commitment the Trump administrations (2017–21 and 2025–) undid or tried to undo, and whether each can be restored.",
+  "video": "reversal-ledger-timeline",
+  "video_note": "The ledger in 31 seconds, as of 21 December 2026. No sound."
+ },
+ {
+  "file": "seed-corn-ledger",
+  "title": "The Seed Corn Ledger",
+  "slug": "JvMFpWgndVnJW3ChRtg9o8",
+  "series": "The Endless Frontier",
+  "about": "What American federally funded science produced, the good it did and how it was paid for, set against what is now under strain."
+ },
+ {
+  "file": "recovery-ledger",
+  "title": "The Recovery Ledger",
+  "slug": "4nPQUa1cuX1nkrZ912KTWQ",
+  "series": "RFK Jr Files",
+  "about": "Which of Robert F. Kennedy Jr.'s health decisions the new Congress can reverse, and how."
+ },
+ {
+  "file": "reckoning-ledger",
+  "title": "The Reckoning Ledger",
+  "slug": "5gZ6DvDVtsoiGFbtoiUH78",
+  "series": "He Loves War: The Hegseth Files",
+  "about": "The record of Pete Hegseth's tenure at the Pentagon, entry by entry."
+ },
+ {
+  "file": "code-blue-ledger",
+  "title": "The Code Blue Ledger",
+  "slug": "AL1ocXWMNYLWQEypbksfpC",
+  "series": "Code Blue: America's 80-Year Failure to Solve Healthcare",
+  "about": "The revised American Health Security Act of 2027: section by section, with an indicative fiscal tally and what changed from the December 2025 version."
+ },
+ {
+  "file": "third-rail-ledger",
+  "title": "The Third Rail Ledger",
+  "slug": "2UDkGoBGepHBL3VEfbxPiM",
+  "series": "The Third Rail",
+  "about": "The Social Security Solvency and Fairness Act of 2027: a neighbour's draft bill, section by section, with estimates."
+ },
+ {
+  "file": "asimov-gap-ledger",
+  "title": "The Asimov Gap: A Thematic Ledger",
+  "series": "The Asimov Gap",
+  "about": "Every essay in The Asimov Gap, sorted by the question it asks rather than the day it appeared, with a start-here list and a search box.",
+  "live": "https://claude.ai/artifact/G2iLM5dGNtDd3W7n2mDTxq",
+  "built": "src/ledgers/asimov/build_ledger.py"
+ },
+ {
+  "file": "ban-asi-act-ledger",
+  "title": "The Ban Artificial Superintelligence Act: A Ledger",
+  "slug": "79RmDZsJQyrMjRZiNpmFcY",
+  "series": "The Asimov Gap",
+  "about": "The Sanders–Casar bill (S. 5493 / H.R. 10538) read section by section, with the author's proposed amendments: contained and capped, not paused."
+ },
+ {
+  "file": "veto-ledger",
+  "title": "The Veto Ledger",
+  "slug": "4TJwvBFBdLsLq5MUu838VQ",
+  "series": "When Democracy Fights Back",
+  "about": "Every bill Donald Trump has vetoed in both terms: what it did, why he said no, and how close Congress came to overruling him."
+ },
+ {
+  "file": "compliance-ledger",
+  "title": "The Compliance Ledger",
+  "slug": "MCAJxMk8JTvMXmeyhuH6Br",
+  "series": "The Epstein Files",
+  "about": "What the two Epstein files laws require of the U.S. Justice Department, what it has done, and who is making it answer."
+ },
+ {
+  "file": "pardon-ledger",
+  "title": "I Beg Your Pardon",
+  "slug": "7Z2A6HN9LbX7ocbYD35wFF",
+  "series": "The Clemency Chronicles",
+  "about": "Every named pardon and commutation Donald Trump has granted since January 2025: who got it, for what, and any money or connection reported, set beside the presidents before him."
+ },
+ {
+  "file": "precedent-ledger",
+  "title": "The Precedent Ledger",
+  "slug": "D5zL9gDobEd64dje5AbtGZ",
+  "series": "The Rule of Five",
+  "series_url": "https://canadiansnowmansays.substack.com/s/the-rule-of-five",
+  "about": "The precedents the Roberts Court has overruled or hollowed out, the cases pending this term, and the emergency orders decided without argument."
+ },
+ {
+  "file": "break-even-ledger",
+  "title": "The Missing Workers: The Break-Even Ledger",
+  "slug": "JqFHu6hFBxrLc7wozmJoX3",
+  "series": "The Missing Workers",
+  "series_url": "https://canadiansnowmansays.substack.com/s/the-missing-workers",
+  "about": "How many jobs the U.S. economy needs each month to hold unemployment steady, set against what it is actually adding."
+ },
+ {
+  "file": "door-ledger",
+  "title": "The Door Ledger",
+  "slug": "SvwUGo1vB2aetsTv8xBMTD",
+  "series": "The Deal That Never Comes",
+  "series_url": "https://canadiansnowmansays.substack.com/s/the-deal-that-never-comes",
+  "about": "Every major opening and closing in U.S. immigration law since 1882: who wanted it, how long it was meant to last, and whether it is still there."
+ },
+ {
+  "file": "chicken-egg-ledger",
+  "title": "The Chicken and the Egg",
+  "slug": "BE9uHvsvnhrvLhnkvk29vX",
+  "series": "The Great Canadian Trade War",
+  "about": "Who moved first in each round of the Canada–U.S. trade war since 2018, how the other side answered, and the long quarrels underneath: dairy, softwood lumber, cars, fentanyl and liquor."
+ },
+ {
+  "title": "The Overlord Ledger",
+  "series": "An Oligarch Review",
+  "external": "https://claude.ai/artifact/V6AP713EhiGr3QdKzzQKDL",
+  "about": "Kept as a live page in Claude; opens there."
+ },
+ {
+  "title": "My CRTC intervention: advance billing",
+  "series": "Your Phone Bill and Mine",
+  "external": "https://docs.google.com/document/d/1fvaqwA0NJdzoaJZNXXvNuLXDv0f1sLo4by8H6MTQD7g/edit?usp=sharing",
+  "about": "The intervention and supplementary submission filed in CRTC proceeding 2026-134 (case 337673), asking the Commission to end advance billing. Opens in Google Docs."
+ }
 ]
