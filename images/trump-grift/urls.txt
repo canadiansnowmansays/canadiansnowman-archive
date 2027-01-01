@@ -1,0 +1,6 @@
+taj-boardwalk.jpg https://commons.wikimedia.org/wiki/Special:FilePath/Boardwalk_at_Trump_Taj_Mahal,_Atlantic_City,_2007.jpg?width=960
+taj-pacific.jpg https://commons.wikimedia.org/wiki/Special:FilePath/20060627_Trump_Taj_Mahal_from_Pacific_Avenue.jpg?width=960
+trump-village.jpg https://commons.wikimedia.org/wiki/Special:FilePath/Trump_Village_Brooklyn.jpg?width=960
+white-house.jpg https://commons.wikimedia.org/wiki/Special:FilePath/White_House_lawn.jpg?width=960
+hanoi.jpg https://commons.wikimedia.org/wiki/Special:FilePath/Hanoi_Skyline_-_NKS.jpg?width=960
+piggy.jpg https://commons.wikimedia.org/wiki/Special:FilePath/Münster,_Domplatz,_Sparschwein_--_2022_--_0863.jpg?width=960
